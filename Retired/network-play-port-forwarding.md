@@ -1,0 +1,102 @@
+# Internal
+
+The first is to ensure that the hosting system isn't blocking connectivity.  To do this you'll need some other device/system (another computer, cell phone, etc) on the same network as the host system.
+
+## Android Phone
+### Setup
+*  Install [**PortDroid**](https://play.google.com/store/apps/details?id=com.stealthcopter.portdroid)
+*  Open **PortDroid**
+*  From the menu in the upper left, select *Port Scanner*
+*  Select the three dot menu in the upper right.
+*  Select *Port Scanner Settings*
+*  At the bottom under *Port Lists*, select *Add New Scan*
+*  Enter *Forge* for the *Scan Title*
+*  Enter *36743* for the ports to scan.
+*  Select *ADD SCAN*
+
+### Scanning
+*  Open **PortDroid**
+*  From the menu in the upper left, select *Port Scanner*
+*  In the first field on the left, enter the internal IP of the host system.
+*  From the middle drop down, select *Forge*
+*  Select *SCAN*
+
+If all goes well, you'll receive an indication that 1 port is open.
+
+## Windows System
+### Installing telnet
+Follow the instructions found [here](https://social.technet.microsoft.com/wiki/contents/articles/38433.windows-10-enabling-telnet-client.aspx).
+
+Note: on my Windows 10 system, I did not have *Programs and Features* at the top of my menu, but instead *Apps and Features*.  To get to *Programs and Features*, I had to open *Apps and Features* and then select *Programs and Features* from the right side.
+
+### Scanning
+*  Open a **command prompt**
+*  Type: *telnet INTERNALIP 36743* (where INTERNALIP is your forge host's internal IP address)
+*  Press *Enter*
+
+If all goes well, your command prompt title bar will change to *Telnet* followed by the host system's IP address.  At this point you can close the window.
+
+If it doesn't you'll see something like the following:
+```
+Could not open connection to the host, on port 36743: Connect failed
+```
+
+## Mac
+**To be written**
+*Likely the same as (or very similar to) Linux*
+
+## Linux
+### Installing telnet
+Most Linux systems will already have **telnet** installed.  However, if they don't, please consult your distribution's documentation for installing packages.
+
+### Scanning
+*  Open a terminal
+*  Type: *telnet INTERNALIP 36743* (where INTERNALIP is your forge host's internal IP address)
+*  Press *Enter*
+
+If all goes well, you should (almost immediately) see something like the following:
+```
+Trying xxx.xxx.xxx.xxx...
+Connected to xxx.xxx.xxx.xxx.
+Escape character is '^]'.
+```
+Pressing CTRL+] should get you to something like:
+```
+^]
+telnet> 
+```
+Type *quit* and press *Enter*.
+
+If things don't go well, you should see something like:
+...
+
+
+# External
+
+## Setup
+### Theory
+Each firewall/router is different.  So, instead of specific step by step instructions here, I'll give some general theory.
+
+You'll need to find the admin interface for your router.  On most consumer models, this is a web page that can be accessed at `http://_._._.1` where the first three parts of the address are the same as your system's internal IP address (as reported by Forge).  For example, if your internal IP address is 192.168.0.54, the admin page would likely be at: `http://192.168.0.1/`.
+
+Once inside the interface, you'll need to look for "port forwarding".  This is sometimes buried under different menu options, like "advanced".  Once located, you'll want to add a new port forward.  The interface will likely ask for several bits of information:
+
+* remote or external IP 
+* external port
+* internal host or IP
+* internal port
+
+Both port values should be set to **36743**.
+The remote or external IP should be left **blank** or set to **any**.
+The internal host or IP would be the machine running Forge.
+
+### Possible Steps
+https://portforward.com/router.htm
+
+## Scanning
+
+For the external testing use a site like: [CanYouSeeMe.org](http://canyouseeme.org)
+
+Your external IP should already be detected by the site.  Simply enter **36743** for the port to check and click *Check Port*.
+
+If all goes well, you'll get a *Success* message back.
