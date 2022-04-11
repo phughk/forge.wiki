@@ -17,3 +17,8 @@
   - [IntelliJ Setup](IntelliJ-setup)
   - [Android Builds](android-builds)
   - [Ownership](ownership)
+
+- [Adventure](Adventure-Mode)
+  - [Create Enemies](Create-Enemies)
+  - [Create Rewards](Create-Rewards)
+  - [Create Maps](Create-new-Maps)
