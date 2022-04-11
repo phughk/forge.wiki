@@ -14,6 +14,6 @@
   - [Restrictions](Card-scripting-API/Restrictions)
 
 - [Development]((SM-autoconverted)-how-to-get-started-developing-forge)
-  - [IntelliJ Setup](Development/intellij-setup)
-  - [Android Builds](Development/android-builds)
-  - [Ownership](Development/ownership)
+  - [IntelliJ Setup](IntelliJ-setup)
+  - [Android Builds](android-builds)
+  - [Ownership](ownership)
