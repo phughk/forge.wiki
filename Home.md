@@ -12,8 +12,4 @@ Unpack "forge....SNAPSHOT.tar.bz2" with any unpacking/unzipping app (e.g. 7-zip,
 You'll end up with "forge....SNAPSHOT.tar". Unpack that file once more (into a folder) and get the Forge app/exe
 ```
 
-[Join the Discord](https://discord.gg/JqjchUw9f5)! 
-
-
-
-For a full list of all pages see the [Table of Contents](pages).
+[Join the Discord](https://discord.gg/JqjchUw9f5)!
