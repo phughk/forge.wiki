@@ -22,3 +22,4 @@
   - [Create Enemies](Create-Enemies)
   - [Create Rewards](Create-Rewards)
   - [Create Maps](Create-new-Maps)
+  - [Configure Planes](Configure-Planes)
