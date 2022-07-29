@@ -12,7 +12,9 @@ By default Forge (when running as a server) will listen on port 36743.  For remo
 
 * Some points were the game is waiting on an opponent's decision/action do not properly indicate this. #158
 
-- On mobile, if you are in the same room without WiFi access, try personal hotspot/WiFi-Direct option first, you don't need a port forward that way.
+- On mobile, if you are in the same room without WiFi access, try "personal hotspot"/"WiFi-Direct" options first, you don't need a port forward that way.
+* * If you are on the same private WiFi, you do not need to worry about this.
+* * If you are on a public WiFi or Hotspot, you will probably be separated from each other, and above would be a better option.
 
 - Due to the lack of traffic optimizations, playing over network feels choppy/laggy. A single game can transfer hundreds of Mbytes between both clients(!)
 
