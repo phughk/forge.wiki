@@ -12,11 +12,11 @@ By default Forge (when running as a server) will listen on port 36743.  For remo
 
 * Some points were the game is waiting on an opponent's decision/action do not properly indicate this. #158
 
-- On mobile, if you are in the same room, try personal hotspot/WiFi-Direct option first, you don't need a port forward that way.
+- On mobile, if you are in the same room without WiFi access, try personal hotspot/WiFi-Direct option first, you don't need a port forward that way.
 
-- Due to the lack of traffic optimisations, playing over network feels choppy/laggy. A single game can transfer hundreds of Mbytes between both clients(!)
+- Due to the lack of traffic optimizations, playing over network feels choppy/laggy. A single game can transfer hundreds of Mbytes between both clients(!)
 
-- If your ISP uses IPv6 but uses something called Dual Stack lite, network play won't work. It needs IPv4 adressing or IPv6 using (full) Dual Stack! 
+- If your ISP uses IPv6 but uses something called Dual Stack lite, network play won't work. It needs IPv4 addressing or IPv6 using (full) Dual Stack! 
 
 #### Disconnect From Lobby
 A common cause for this is that the client and server resource (**res**) folder content differs.  This can be verified by checking the game log and looking for an IOException referring to a "Card ... not found". #175
