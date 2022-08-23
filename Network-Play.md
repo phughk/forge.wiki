@@ -65,6 +65,9 @@ If all goes well, you'll receive an indication that 1 port is open.
 Follow the instructions found [here](https://social.technet.microsoft.com/wiki/contents/articles/38433.windows-10-enabling-telnet-client.aspx).
 
 ##### Scanning
+
+_(Telnet is not available in windows by default anymore, and this section needs to be updated.)_
+
 *  Open a **command prompt**
 *  Type: *telnet INTERNALIP 36743* (where INTERNALIP is your forge host's internal IP address)
 *  Press *Enter*
