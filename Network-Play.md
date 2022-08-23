@@ -33,18 +33,18 @@ By default Forge (when running as a server) will listen on port 36743. For clien
    * Toggle the ready switch to signal you're ready.
    * When all players are ready to start, the host can start the match.
 
-
-### Current Network-based Multiplayer Issues
+### Troubleshooting
+#### Current Network-based Multiplayer Issues
 
 * Some points were the game is waiting on an opponent's decision/action do not properly indicate this. #158
 
-- On mobile, if you are in the same room without WiFi access, try "personal hotspot"/"WiFi-Direct" options first, you don't need a port forward that way.
+* On mobile, if you are in the same room without WiFi access, try "personal hotspot"/"WiFi-Direct" options first, you don't need a port forward that way.
   * If you are on the same private WiFi, you do not need to worry about this.
   * If you are on a public WiFi or Hotspot, you will probably be separated from each other, and above would be a better option.
 
-- Due to the lack of traffic optimizations, playing over network feels choppy/laggy. A single game can transfer hundreds of Mbytes between both clients(!)
+* Due to the lack of traffic optimizations, playing over network feels choppy/laggy. A single game can transfer hundreds of Mbytes between both clients(!)
 
-- If your ISP uses IPv6 but uses something called Dual Stack lite, network play won't work. It needs IPv4 addressing or IPv6 using (full) Dual Stack! 
+* If your ISP uses IPv6 but uses something called Dual Stack lite, network play won't work. Network play requires IPv4 addressing or IPv6 using (full) Dual Stack! 
 
 #### Disconnect From Lobby
 A common cause for this is that the client and server resource (**res**) folder content differs.  This can be verified by checking the game log and looking for an IOException referring to a "Card ... not found". #175
