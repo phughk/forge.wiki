@@ -18,6 +18,22 @@ We have a discord channel for network play related matters: https://discord.gg/n
 
 By default Forge (when running as a server) will listen on port 36743. For clients to be able to connect to the server, this port will need to be allowed through the server host's local firewall (Windows Security Firewall, Ubuntu/Linux UFW, etc.).  Additionally, if the client is "remote" or outside your local network, the above port will need to be forwarded through the **host's router's firewall** (see below) and through the **host's local firewall**.
 
+### Quick Set-Up
+
+* Start Forge on Both devices; confirm versions numbers are the same.
+* Go to Network play
+* Decide who will "Host" the game, that person will not put anything in the IP box, and click OK.
+* Forge will attempt to show the IP Address of the Host's machine verify before providing to the other player: 
+   * For local play, your IP address would probably start with 192.168... verify with your system's network settings.
+   * For remote play, the IP address should be verified with https://canyouseeme.org/
+* The person not hosting is the "client", they will need to put the IP address from the above step into the IP box.
+* You can then start the network match;
+   * The host can select the type of match.
+   * Players can select their decks.
+   * Toggle the ready switch to signal you're ready.
+   * When all players are ready to start, the host can start the match.
+
+
 ### Current Network-based Multiplayer Issues
 
 * Some points were the game is waiting on an opponent's decision/action do not properly indicate this. #158
