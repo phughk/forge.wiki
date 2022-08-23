@@ -4,6 +4,9 @@ While multiplayer over a network *does* currently work, and complete games *have
 
 This means you **will** find bugs.  When these appear, they will likely be mid-game.  They will likely make it impossible to complete the current game.  When this happens, you **will** need to restart both the client and server.
 
+### Support
+We have a discord channel for network play related matters: https://discord.gg/nsAhGwD
+
 ### Requirements
 
 * At least two devices running the same version of forge.
@@ -30,8 +33,6 @@ By default Forge (when running as a server) will listen on port 36743. For clien
 #### Disconnect From Lobby
 A common cause for this is that the client and server resource (**res**) folder content differs.  This can be verified by checking the game log and looking for an IOException referring to a "Card ... not found". #175
 
-### Chat
-We have a discord channel for network play related matters: https://discord.gg/nsAhGwD
 
 ### Port forwarding
 
