@@ -9,7 +9,7 @@ We have a discord channel for network play related matters: https://discord.gg/n
 
 ### Requirements
 
-* **At least two devices** running the same version of forge.
+* **At least two devices**, all devices must be running the same version of forge.
    * Host: The device running forge as the "server."
    * Client: The device connecting to the forge server.
 * **A Network**; 
