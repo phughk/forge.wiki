@@ -9,10 +9,10 @@ We have a discord channel for network play related matters: https://discord.gg/n
 
 ### Requirements
 
-* At least two devices running the same version of forge.
+* **At least two devices** running the same version of forge.
    * Host: The device running forge as the "server."
    * Client: The device connecting to the forge server.
-* A Network; 
+* **A Network**; 
    * Local: Wi-Fi in the same home, "Wi-Fi Direct" between two devices, or Ethernet for PC
    * Remote: IPv4 Internet (Home Wi-Fi Router to the internet, Ethernet to Router to internet)
 
