@@ -2,10 +2,15 @@
 
 While multiplayer over a network *does* currently work, and complete games *have* been played, it is still very much a "*work in progress*".
 
-This means you **will** find bugs.  When these appear, they will likely be mid-game.  They will likely make it impossible to complete the current game.  When this happens, you **will** need to restart both the client and server.
+* This means you **will** find bugs. 
+* When they appear, they will likely be mid-game.  
+* They will likely make it impossible to complete the current game. 
+* When this happens, you **will** need to restart both the client and server.
+
+You've been warned!
 
 ### Support
-We have a discord channel for network play related matters: https://discord.gg/nsAhGwD
+**We have a discord channel for network play related matters: https://discord.gg/nsAhGwD**
 
 ### Requirements
 
