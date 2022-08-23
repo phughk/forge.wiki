@@ -63,7 +63,8 @@ If all goes well, you'll receive an indication that 1 port is open.
 ##### Windows System
 ##### Setup
 
-Install Telnet - As telnet is no longer available in Windows by default, [please follow the instructions found here](https://social.technet.microsoft.com/wiki/contents/articles/38433.windows-10-enabling-telnet-client.aspx) before continuing.
+*  Install Telnet 
+As telnet is no longer available in Windows by default, [please follow the instructions found here](https://social.technet.microsoft.com/wiki/contents/articles/38433.windows-10-enabling-telnet-client.aspx) before continuing.
 
 ##### Scanning
 
