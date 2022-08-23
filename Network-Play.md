@@ -34,27 +34,30 @@ By default Forge (when running as a server) will listen on port 36743. For clien
    * When all players are ready to start, the host can start the match.
 
 ### Troubleshooting
-#### Current Network-based Multiplayer Issues
+#### Current Network-based Multiplayer Known Issues
 
-* Some points were the game is waiting on an opponent's decision/action do not properly indicate this. #158
+* Some points where the game is waiting on an opponent's decision/action do not properly indicate this. #158
 
-* On mobile, if you are in the same room without WiFi access, try "personal hotspot"/"WiFi-Direct" options first, you don't need a port forward that way.
-  * If you are on the same private WiFi, you do not need to worry about this.
-  * If you are on a public WiFi or Hotspot, you will probably be separated from each other, and above would be a better option.
+* On mobile, if you are in the same room without Wi-Fi access, try "personal hotspot"/"WiFi-Direct" options first, you don't need a port forward that way.
+  * If you are on the same Private Wi-Fi, you do not need to do this.
+  * If you are on a Public Wi-Fi or Hotspot, you will probably not be able to communicate, using a "personal hotspot" would be a better option.
 
-* Due to the lack of traffic optimizations, playing over network feels choppy/laggy. A single game can transfer hundreds of Mbytes between both clients(!)
+* Due to the lack of traffic optimizations, playing over network feels choppy/laggy. A single game can transfer hundreds of megabytes between all clients! _Slow networks will be slow._
 
-* If your ISP uses IPv6 but uses something called Dual Stack lite, network play won't work. Network play requires IPv4 addressing or IPv6 using (full) Dual Stack! 
+* If your ISP uses IPv6 but uses something called Dual Stack lite, network play won't work. Network play **requires IPv4 addressing** or IPv6 using (full) Dual Stack! 
 
 #### Disconnect From Lobby
-A common cause for this is that the client and server resource (**res**) folder content differs.  This can be verified by checking the game log and looking for an IOException referring to a "Card ... not found". #175
+* A common cause for this is that the client and server resource (**res**) folder content differs.  This can be verified by checking the game log and looking for an IOException referring to a "Card ... not found". #175
 
 
-### Port forwarding
+### Network Configuration 
+(I'm working on this section now, it might be out of order or confusing for a day or so.)
 
-#### Internal
+#### Port Forwarding
 
-The first is to ensure that the hosting system isn't blocking connectivity.  To do this you'll need some other device/system (another computer, cell phone, etc) on the same network as the host system.
+##### Firewalls
+
+The first is to ensure that the hosting system's firewall isn't blocking connectivity.  To do this you'll need some other device/system (another computer, cell phone, etc) on the same network as the host system.
 
 ##### Android Phone
 ##### Setup
@@ -130,7 +133,7 @@ If things don't go well, you should see something like:
 #### External
 
 ##### Setup
-Each firewall/router is different.  So, instead of specific step by step instructions here, I'll give some general theory.
+Each router is different, so instead of specific step by step instructions here, this is general theory.
 
 You'll need to find the admin interface for your router.  On most consumer models, this is a web page that can be accessed at `http://_._._.1` where the first three parts of the address are the same as your system's internal IP address (as reported by Forge).  For example, if your internal IP address is 192.168.0.54, the admin page would likely be at: `http://192.168.0.1/`.
 
