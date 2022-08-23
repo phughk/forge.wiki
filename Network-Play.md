@@ -20,16 +20,16 @@ By default Forge (when running as a server) will listen on port 36743. For clien
 
 ### Quick Set-Up
 
-* Start Forge on Both devices; confirm versions numbers are the same.
+* Start Forge on both devices; please confirm versions numbers are the same before continuing.
 * Go to Network play
-* Decide who will "Host" the game, that person will not put anything in the IP box, and click OK.
+* Decide who will "host" the game, that person will **not put anything in the IP box**, and click OK.
 * Forge will attempt to show the IP Address of the Host's machine verify before providing to the other player: 
-   * For local play, your IP address would probably start with 192.168... verify with your system's network settings.
-   * For remote play, the IP address should be verified with https://canyouseeme.org/
-* The person not hosting is the "client", they will need to put the IP address from the above step into the IP box.
-* You can then start the network match;
-   * The host can select the type of match.
-   * Players can select their decks.
+   * **For local play,** the IP address would probably start with 192.168... verify with your system's network settings.
+   * **For remote play,** the IP address should be verified with https://canyouseeme.org/
+* The person **not** hosting is the "client", they will need to put the IP address from the above step into the IP box.
+* You can then start a network match;
+   * The host can select the type of match, and other settings.
+   * Players can select their decks, their "sleeves", and avatar.
    * Toggle the ready switch to signal you're ready.
    * When all players are ready to start, the host can start the match.
 
