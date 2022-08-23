@@ -7,7 +7,7 @@ While multiplayer over a network *does* currently work, and complete games *have
    * They will likely make it impossible to complete the current game. 
    * When this happens, you **will** need to restart both the client and server.
 
-You've been warned!
+You've been warned! But have fun.
 
 ### Support
 **We have a discord channel for network play related matters: https://discord.gg/nsAhGwD**
