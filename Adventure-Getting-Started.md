@@ -1,0 +1,1 @@
+This is where I'm going to outline how to start a game in adventure mode.
