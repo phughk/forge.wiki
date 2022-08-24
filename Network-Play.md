@@ -67,12 +67,12 @@ _Please consider reading "Hosting a Server" section for the concepts behind the 
 
 #### Local Network
 
-- **Host Based Firewall**
+    **Host Based Firewall**
 
 * Mobile Device: There shouldn't be much you need to do, start Forge, host a server. Anyone else on the same local network should be able to connect.
 * Desktop Device: Depending on your OS, you may need to allow Forge through the host based firewall. Windows Defender Firewall, Ubuntu would have UFW. Either allow the app or the default port of 36743. Then provide the IP address of the host machine to the client.
 
-- **Validate**
+    **Validate**
 * Mobile Device: You can test from your mobile device with PortDroid, to scan if the port is open:
    * Setup
       *  Install [**PortDroid**](https://play.google.com/store/apps/details?id=com.stealthcopter.portdroid)
