@@ -20,7 +20,7 @@
   - [Ownership](ownership)
 
 - [Adventure](Adventure-Mode)
-  - [Playing](Adventure-Mode)
+  - [Getting Started](Adventure-Mode)
   - Modding and Development:
     - [Create Enemies](Create-Enemies)
     - [Create Rewards](Create-Rewards)
