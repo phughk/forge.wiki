@@ -60,17 +60,16 @@ By default Forge (when running as a server) will listen on port 36743. For clien
 
 
 ### Network Configuration - Setup and Testing  
-_Please read "Hosting a Server" section for the details behind the setup and testing, and terminology._
+_Please consider reading "Hosting a Server" section for the concepts behind the setup and testing, and terminology._
 
 #### Local Network
 
-*Host Based Firewall*
+**Host Based Firewall**
 
 * Mobile Device: There shouldn't be much you need to do, start Forge, host a server. Anyone else on the same local network should be able to connect.
 * Desktop Device: Depending on your OS, you may need to allow Forge through the host based firewall. Windows Defender Firewall, Ubuntu would have UFW. Either allow the app or the default port of 36743. Then provide the IP address of the host machine to the client.
 
-*Test*
-
+**Validate**
 * Mobile Device: You can test from your mobile device with PortDroid, to scan if the port is open:
    * Setup
       *  Install [**PortDroid**](https://play.google.com/store/apps/details?id=com.stealthcopter.portdroid)
@@ -101,13 +100,13 @@ _Please read "Hosting a Server" section for the details behind the setup and tes
 * Mac OSX Device: I'll quote Apple "Telnet is insecure and you should move to more secure communications methods." You can't be trusted to test this on your own. Check the app store for a "port scanner" follow the instructions for scanning for port "36743" on "localhost".
 * Linux Device: You probably don't need our help. Install telnet from your package distro and run telnet similar to Windows.
 
-If you've passed the testing, then your configuration should be good and you can provide your partner the IP address of your device. Please confirm your IP address with your devices' network configuration settings.
+If you've passed the validation, then your configuration should be good and you can provide your partner the IP address of your device. Please confirm your IP address with your devices' network configuration settings.
 
 #### Remote Network
 
-A Remote Network setup *MUST* pass the local network setup above.
+A Remote Network setup **MUST** pass the local network setup above.
 
-*Port Forwarding or "NAT"*
+**Port Forwarding or "NAT"**
 
 _Each router is different, so instead of specific step by step instructions here, this is general theory._
 
@@ -136,10 +135,12 @@ If you've passed both of the testing, then your configuration should be good and
 
 
 ### Network Configuration - Hosting a Server
+
    Welcome to hosting a server, this is a more detailed view as to what's going on when you host a server. These concepts can be applied to most server set ups, but we will focus on forge in three different configurations:
-* *Local Networks (Over your local network)*
+
+* **Local Networks (Over your local network)**
    * Local Private Wi-Fi, "Wi-Fi Direct", or "Hotspot" from a mobile device, also wired networks for PC players.
-* *Remote Networks (Over the Internet)*
+* **Remote Networks (Over the Internet)**
    * Networks you don't control. (Cell to Cell, or Public Hotspots.)
    * Network you do control. (Home internet.)
 
