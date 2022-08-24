@@ -194,3 +194,5 @@ Here's how your typical network topology and network flow will look, when connec
 * Typical Remote Network Connection
    * A Figure of Remote Game Connection through Firewall and Port Forward in Router.
 ![image](https://user-images.githubusercontent.com/1243145/186310365-55175276-7ff6-48ae-851e-2381f81104e0.png)
+![image](https://user-images.githubusercontent.com/1243145/186335351-c2c670bd-599e-497a-a210-ab866d7ebd95.png)
+
