@@ -24,7 +24,7 @@ Adventure is baked into the Android/Mobile release of Forge, and as a separate e
 
 # Install and Run
 
-Pro Tip: Don't mix _release_ and snapshot _downloads_. Download and unpack snapshots to their own folder!
+Pro Tip: Don't mix _release_ and _snapshot_ downloads. Download and unpack snapshots to their own folder!
 
 * Desktop Windows:
   * Unpack "forge..SNAPSHOT.tar.**bz2**" with any unpacking/unzipping app (e.g. 7-zip, winrar, etc) 
