@@ -24,8 +24,10 @@ While multiplayer over a network *does* currently work, and complete games *have
 * **A Network**; 
    * Local: Wi-Fi in the same home, "Wi-Fi Direct" between two devices, or Ethernet for PC
    * Remote: IPv4 Internet (Home Wi-Fi Router to the internet, Ethernet to Router to internet)
-
-By default Forge (when running as a server) will listen on port 36743. For clients to be able to connect to the server, this port will need to be allowed through the server host's local firewall (Windows Security Firewall, Ubuntu/Linux UFW, etc.).  Additionally, if the client is "remote" or outside your local network, the above port will need to be forwarded through the **host's router's firewall** (see below) and through the **host's local firewall**.
+* **Firewall Exclusions and Port Forwards**
+   * By default Forge (when running as a server) will listen on port 36743. 
+      * For clients to be able to connect to the server, this port will need to be allowed through the server host's local firewall (Windows Defender Firewall, Ubuntu/Linux UFW, etc.).  
+      * Additionally, if the client is "remote" or outside your local network, the above port will need to be forwarded through the *host's router's firewall* (see below) **and** through the *host's local firewall*.
 
 ***
 
