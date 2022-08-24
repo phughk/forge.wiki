@@ -2,10 +2,10 @@
 
 While multiplayer over a network *does* currently work, and complete games *have* been played, it is still very much a "*work in progress*". This means;
 
-* You **will** find bugs. 
-   * When they appear, they will likely be mid-game.  
+* You **will** find bugs. When they appear;
+   * They will likely be mid-game.  
    * They will likely make it impossible to complete the current game. 
-   * When this happens, you **will** need to restart both the client and server.
+   * You **will** need to restart both the client and server games.
 
 You've been warned! But have fun.
 
