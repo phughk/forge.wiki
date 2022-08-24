@@ -8,11 +8,10 @@ On the right sidebar you will find the most common topics.
 
 ## Download
 * Select the most recent version here for full releases
-[Full Release For Desktop](https://releases.cardforge.org/forge/forge-gui-desktop/)
-[Full Release For Android](https://releases.cardforge.org/forge/forge-gui-android/)
-
+  * [Full Release For Desktop](https://releases.cardforge.org/forge/forge-gui-desktop/)
+  * [Full Release For Android](https://releases.cardforge.org/forge/forge-gui-android/)
 * For bleeding edge snapshots that may contain more bugs (but definitely gets newest cards faster)
-[Daily Snapshots](https://downloads.cardforge.org/dailysnapshots/)
+  * [Daily Snapshots](https://downloads.cardforge.org/dailysnapshots/)
 
 ## Install and Run
 * Desktop Windows:
