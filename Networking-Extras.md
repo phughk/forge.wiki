@@ -30,7 +30,11 @@ Today, VPNs providers provide a secure channel to the internet for "legitimate r
 If you know of other VPN software (NOT SERVICE PROVIDERS), please expand this list.
 
 + OpenVPN
+  - VPN Software you can run on a router or a server.
 + IPSec Tunnel (?)
+  - A part of VPN that you typically run on a router?
++ [RadminVPN](radmin-vpn.com)
+  - A VPN provider but not for "completely legitimate" internet access.
 
 ### Notes:
 
@@ -48,7 +52,7 @@ Some VPN service providers may allow you to have port forwards through their net
 A software defined network is similar to a VPN, but without the encryption and stuff that can slow and prevent a connection out. A Software Defined Network by a provider means you don't need to have your own server, they provide the remote access. Therefore you only need to configure the basic network settings like; IP Schema, and allow access. Once you've configured the "virtual switch" users can connect with the provider's software, you can accept their access, then assign an IP address, and connect to each other.
 
 ### Providers:
-I'm only aware of one provider at the moment, please expand this list if you know of others!
+Please expand this list if you know of others!
 
 + [ZeroTier One](https://www.zerotier.com/download/) - It's free for personal use.
 
