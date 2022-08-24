@@ -27,7 +27,7 @@ If you know of other VPN software (NOT SERVICE PROVIDERS), please expand this li
 
 ### Notes:
 
-VPN Software will require control of a network, or a place to install the VPN, and have remote access to it. So this is where complexity is introduced, you'll either need to set up the VPN on a home network you can control, or on a server that you can rent from a provider. Once this is done, both players can install the VPN software on their devices, and connect to the server. 
+VPN Software will still require control of **a network**, a place to install the VPN, and have remote access to it. So this is where complexity is introduced, you'll either need to set up the VPN on a home network you can control, or on a server that you can rent from a provider with a public IP address you can access. Once this is done, both players can install the VPN software on their devices, and connect to that server. 
 
 Once you've connected to a VPN Server, you can return to the Network Play guide and test your connections as a "Local Private Network". 
 
@@ -38,7 +38,7 @@ Some VPN service providers, may allow you to have port forwards through their ne
 
 ## Software Defined Networks
 
-A software defined network, is similar to a VPN, but without the encryption and stuff that can slow and prevent a connection out. Therefore you only need to configure the basic network settings like; IP Schema, and allow access. Once you've configured the "virtual switch" users can connect with the provider's software, you can accept their access, then assign an IP address, and connect to each other.
+A software defined network is similar to a VPN, but without the encryption and stuff that can slow and prevent a connection out. A Software Defined Network by a provider means you don't need to have your own server, they provide the remote access. Therefore you only need to configure the basic network settings like; IP Schema, and allow access. Once you've configured the "virtual switch" users can connect with the provider's software, you can accept their access, then assign an IP address, and connect to each other.
 
 ### Providers:
 I'm only aware of one provider at the moment, please expand this list if you know of others!
@@ -50,3 +50,9 @@ I'm only aware of one provider at the moment, please expand this list if you kno
 Configuring a network can get complex, however a simple network should already be configured by the provider. You should be able to follow the instructions from the provider to stand up your first network, provide your friend the link to the software, the code to the network, and accept their access. 
 
 Once you've done this, you can return to the Network Play guide and test your connections as a "Local Private Network".
+
+## Security
+
+As a general note, if you use a provider for network traffic, including a VPN provider; They have access to **everything** you do on their network! They may not see the data if you use HTTPS for encryption, but they can see where you go, and can collect that meta data. 
+
+Secondly, being on a private network (VPN or SDN) with anyone else does put your device at risk, if your device has security vulnerabilities that aren't patched. It is recommended to only provide access to people you TRUST on these private networks you stand up, and disconnect when you're not using them. **Don't create a network and provide access to hundreds of people, and stay connected, you're asking for trouble.**
