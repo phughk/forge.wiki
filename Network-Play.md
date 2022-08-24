@@ -67,7 +67,7 @@ _Please consider reading "Hosting a Server" section for the concepts behind the 
 
 #### Local Network
 
-    **Host Based Firewall**
+##### **Host Based Firewall**
 
 * Mobile Device: There shouldn't be much you need to do, start Forge, host a server. Anyone else on the same local network should be able to connect.
 * Desktop Device: Depending on your OS, you may need to allow Forge through the host based firewall. Windows Defender Firewall, Ubuntu would have UFW. Either allow the app or the default port of 36743. Then provide the IP address of the host machine to the client.
@@ -109,7 +109,7 @@ If you've passed the validation, then your configuration should be good and you 
 
 A Remote Network setup **MUST** pass the local network setup above.
 
-- **Port Forwarding or "NAT"**
+##### **Port Forwarding or "NAT"**
 
 _Each router is different, so instead of specific step by step instructions here, this is general theory._
 
@@ -135,7 +135,6 @@ Help for your specific router may be here: https://portforward.com/router.htm
    * If all goes well, you'll get a *Success* message back.
 
 If you've passed both of the testing, then your configuration should be good and you can provide your partner the IP address of your network. Please confirm your IP address with [CanYouSeeMe.org](http://canyouseeme.org).
-
 
 ***
 
