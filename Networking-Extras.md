@@ -12,7 +12,9 @@ These connections don't allow you to forward ports to your device's IP address, 
 
 ## Virtual Private Networks
 
-VPNs were not designed to subvert security, but to provide a secure communication path on less secure networks. Allowing enterprise or work computers the ability to remotely connect to the work network. Today, VPNs providers provide a secure channel to the internet for "legitimate reasons." However going back to the original intent, you can stand up a private network that you and friends can access using VPN software. **Don't confuse a VPN provider (PIA, Nord, Etc.) as a VPN software or service (OpenVPN).**
+VPNs were not designed to subvert security, but to provide a secure communication path on less secure networks. Allowing enterprise or work computers the ability to remotely connect to the work network.  
+Today, VPNs providers provide a secure channel to the internet for "legitimate reasons." However going back to the original intent, you can stand up a private network that you and friends can access using VPN software.  
+**Don't confuse a VPN provider (PIA, Nord, Etc.) as a VPN Software or service you run (OpenVPN).**
 
 ### Software:
 If you know of other VPN software (NOT SERVICE PROVIDERS), please expand this list.
