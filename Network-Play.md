@@ -82,7 +82,7 @@ _Please consider reading "Hosting a Server" section for the concepts behind the 
 
 #### **Validate**
 
-* Mobile Device: You can test from your mobile device with PortDroid, to scan if the port is open:
+* Android Device: You can test from your mobile device with PortDroid, to scan if the port is open:
    * Setup
       *  Install [**PortDroid**](https://play.google.com/store/apps/details?id=com.stealthcopter.portdroid)
       *  Open **PortDroid**
@@ -100,7 +100,6 @@ _Please consider reading "Hosting a Server" section for the concepts behind the 
       *  Select *SCAN*
    * If all goes well, you'll receive an indication that 1 port is open.
 
-
 * Windows Device: You can run telnet to test if the port is open.
    * Setup
       * Install Telnet: As telnet is no longer available in Windows by default, [please follow the instructions found here](https://social.technet.microsoft.com/wiki/contents/articles/38433.windows-10-enabling-telnet-client.aspx) before continuing.
@@ -108,13 +107,13 @@ _Please consider reading "Hosting a Server" section for the concepts behind the 
       * Open a **command prompt**
       * Type: *telnet INTERNALIP 36743* (where INTERNALIP is your forge host's internal IP address)
       * Press *Enter*
-   * If all goes well, your command prompt title bar will change to *Telnet* followed by the host system's IP address.  At this point you can close the window.
+   * If all goes well, your command prompt title bar will change to *Telnet* followed by the host system's IP address. At this point you can close the window.
    * If it doesn't you'll see something like the following: ```Could not open connection to the host, on port 36743: Connect failed```
 
-* Mac OSX Device: I'll quote Apple "Telnet is insecure and you should move to more secure communications methods, like HTTPS." 
-  * You can't be trusted to use this on your own. 
-  * Check the app store for a "port scanner" follow the instructions for scanning for port "36743" on "localhost".
-
+* Mac OSX Device: 
+   * I'll quote Apple "Telnet is insecure and you should move to more secure communications methods, like HTTPS." 
+   * You can't be trusted to use this on your own. 
+   * Maybe check the app store for a "port scanner" follow their instructions for scanning for port "36743" on "localhost".
 
 * Linux Device: You probably don't need our help. Install telnet from your package distro and run telnet similar to Windows.
 
