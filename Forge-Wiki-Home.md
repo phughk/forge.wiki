@@ -1,5 +1,9 @@
 # Welcome
 
+Forge is a Rules Engine for the game "Magic: the Gathering".  
+Forge is not related in any way with Wizards of the Coast.  
+Forge is open source software released under the GNU Public License.
+
 On the right sidebar you will find the most common topics.
 
 ## Download
@@ -27,4 +31,5 @@ On the right sidebar you will find the most common topics.
 
 ## Support
 [Join the Discord](https://discord.gg/JqjchUw9f5)!
-Check the sideboard for additional help!
+
+Check the sidebar for additional help!
