@@ -6,7 +6,12 @@ Forge is open source software released under the GNU Public License.
 
 On the right sidebar you will find the most common topics.
 
-## Adventure Mode!
+# Support
+[Join the Discord](https://discord.gg/JqjchUw9f5)!
+
+Check the sidebar for the FAQ!
+
+# Adventure Mode
 Forge now has an Adventure Mode, along with the Classic deckbuilding and match games with AI.
 
 Adventure mode is a work-in-progress game mode where you explore the landscape of Shandalar, and duel creatures to gain gold and new cards ~~to become the best and collect them all!~~ to battle the bosses in the castles for each color. You can visit towns to buy equipment and cards, and find artifacts to help you on your journey. Adventure mode is a reimagining of the original "Shandalar" 90's PC Game in Forge.
@@ -45,7 +50,3 @@ Pro Tip: Don't mix _release_ and _snapshot_ downloads. Download and unpack snaps
 * Run the Adventure Mode EXE or Script in the Folder you extracted.
 * The game will start with an option for Adventure or Classic Mobile UI
 
-# Support
-[Join the Discord](https://discord.gg/JqjchUw9f5)!
-
-Check the sidebar for the FAQ!
