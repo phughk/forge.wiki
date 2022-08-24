@@ -62,19 +62,19 @@ By default Forge (when running as a server) will listen on port 36743. For clien
 
 ***
 
-### Network Configuration - Setup and Testing  
+## Network Configuration - Setup and Testing  
 _Please consider reading "Hosting a Server" section for the concepts behind the setup and testing, and terminology._
 
-#### Local Network
+### Local Network
 
-##### **Host Based Firewall**
+#### **Host Based Firewall**
 
 * Mobile Device: There shouldn't be much you need to do, start Forge, host a server. Anyone else on the same local network should be able to connect.
 * Desktop Device: Depending on your OS, you may need to allow Forge through the host based firewall. Windows Defender Firewall, Ubuntu would have UFW. 
    * Either allow the app itself.
    * or the default port of 36743. 
 
-##### **Validate**
+#### **Validate**
 * Mobile Device: You can test from your mobile device with PortDroid, to scan if the port is open:
    * Setup
       *  Install [**PortDroid**](https://play.google.com/store/apps/details?id=com.stealthcopter.portdroid)
@@ -107,11 +107,11 @@ _Please consider reading "Hosting a Server" section for the concepts behind the 
 
 If you've passed the validation, then your configuration should be good and you can provide your partner the IP address of your device. Please confirm your IP address with your devices' network configuration settings.
 
-#### Remote Network
+### Remote Network
 
 A Remote Network setup **MUST** pass the local network setup above.
 
-##### **Port Forwarding or "NAT"**
+#### **Port Forwarding or "NAT"**
 
 _Each router is different, so instead of specific step by step instructions here, this is general theory._
 
@@ -139,7 +139,7 @@ If you've passed both of the local and remote testing, then your configuration s
 
 ***
 
-### Network Configuration - Hosting a Server
+## Network Configuration - Hosting a Server
 
    Welcome to hosting a server, this is a more detailed view as to what's going on when you host a server. These concepts can be applied to most server set ups, but we will focus on forge in three different configurations:
 
@@ -163,7 +163,7 @@ If you do not control your internet connection, like a public hotspot or a cell 
 
 If you control your internet connection's network, such as it's your home network and can access the router configuration, you can host a game by opening the ports on your network, and allowing the game through the router's firewall. This allows the remote player, on practically any other internet connected network to connect through your router to your server.
 
-#### Firewalls
+### Firewalls
 
 Firewalls are kind of archaic, but are still implemented, and are designed to block your connection. A quick history; Computer OS's used to respond with a port being "closed" if no service was available on it, and "Open" if a connection was able to be opened. Security wasn't a huge concern at this time, but attackers were able to identify if a computer was "alive" if it responded with a "closed" port, and moved on if it didn't get a response at all. Any response triggered a deeper attack to find which ports were "open."
 
@@ -171,7 +171,7 @@ Firewalls were implemented to prevent open ports from talking to any random devi
 
 In most computer devices you need to open a port to allow a service through the host based firewall. You'll also need to do this on your router for remote games as well for the network based firewall. However, I believe, most Linux devices (Including Android) no longer report "closed" for ports without services, and firewalls are typically not needed. In Windows this is not the case, and is why Windows Security Firewall is implemented. You should be able to connect to a mobile device without concerns of a firewall.
 
-#### Port Forwarding
+### Port Forwarding
 
 In routers, just after the firewall is a routing function Network Address Translation. "NAT" allows a computer behind the router (from the internet perspective) to provide its service as if it is the router itself. In most routers, when you enable NAT/Port Forward, it also allows the Port through the Firewall.
 
@@ -181,7 +181,7 @@ Once this initial communication is started, the two devices will talk over their
 
 If you've used PlayStation systems you might recognize the term "NAT"; level 1, 2, or 3. This naming is not part of the standard, and is bad and confusing. (I believe) "Level 1" meant no NAT'ing all traffic was through PlayStation servers, "Level 2" meant Half Open or Static NAT (which is what we will do with Forge), and "Level 3" mean the use of UPnP/DLNA which was automatic NAT services and allows ALL software to control your firewall for you. (Slightly concerning from a security perspective.)
 
-#### Network Topology
+### Network Topology
 
 Here's how your typical network topology and network flow will look, when connecting a playing with Forge.
 
