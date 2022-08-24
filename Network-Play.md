@@ -33,14 +33,14 @@ By default Forge (when running as a server) will listen on port 36743. For clien
    * Mobile: "Play Online"
    * Desktop: "Online Multiplayer" > "Lobby" > Click "Connect to Server"
 * Decide who will "host" the game.
-   * That person will **not** put anything in the "Connect to Server" popup box, and click OK.
+   * That person must **not** put anything in the "Connect to Server" popup box, and click OK.
    * Forge will attempt to show the IP Address of the Host's machine verify before providing to the other player: 
-      * **For local play,** the IP address would probably start with 192.168... verify with your device's network settings. ```Forge may recommend to use the word "localhost", ignore this. (I suspect this is a java issue with naming the network address.)```
+      * **For local play,** the IP address would probably start with 192.168... verify with your device's network settings. ```Forge may recommend to use the word "localhost", ignore this. I suspect this is a java issue with naming the network address.```
       * **For remote play,** the IP address should be verified with https://canyouseeme.org/
-* The person **not** hosting is the "client" and MUST to put the IP Address determined from the above step into the "Connect to Server" box.
+* The person **not** hosting is a "client" and MUST to put the IP Address determined from the above step into the "Connect to Server" popup.
 * You can then start a network match;
    * The host can select the type of match, team configuration, number of matches per game, and other settings.
-   * All Players can select their decks, their "sleeves", and avatar.
+   * All Players can select their decks, their sleeves (if mobile), and avatar.
    * Toggle the ready switch to signal you're ready.
    * When all players are ready to start, the host can start the match.
 
