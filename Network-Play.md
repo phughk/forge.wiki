@@ -187,5 +187,7 @@ Here's how your typical network topology and network flow will look, when connec
 
 * Typical Wi-Fi Home Network 2 Player Game
    * A Figure of Local Game through Wi-Fi
+![image](https://user-images.githubusercontent.com/1243145/186308954-930e2db5-e428-401f-8117-d223141a5037.png)
+
 * Typical Remote Network Connection
    * A Figure of Remote Game through Firewall.
