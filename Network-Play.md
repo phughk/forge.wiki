@@ -96,9 +96,9 @@ _Please consider reading "Hosting a Server" section for the concepts behind the 
    * Setup
       * Install Telnet: As telnet is no longer available in Windows by default, [please follow the instructions found here](https://social.technet.microsoft.com/wiki/contents/articles/38433.windows-10-enabling-telnet-client.aspx) before continuing.
    * Test
-      *  Open a **command prompt**
-      *  Type: *telnet INTERNALIP 36743* (where INTERNALIP is your forge host's internal IP address)
-      *  Press *Enter*
+      * Open a **command prompt**
+      * Type: *telnet INTERNALIP 36743* (where INTERNALIP is your forge host's internal IP address)
+      * Press *Enter*
    * If all goes well, your command prompt title bar will change to *Telnet* followed by the host system's IP address.  At this point you can close the window.
    * If it doesn't you'll see something like the following:
 ```Could not open connection to the host, on port 36743: Connect failed```
@@ -122,7 +122,6 @@ _Each router is different, so instead of specific step by step instructions here
       * external port
       * internal host or IP
       * internal port
-
    * Both port values should be set to **36743**.
    * The remote or external IP should be left **blank** or set to **any**.
    * The internal host or IP would be the machine running Forge.
