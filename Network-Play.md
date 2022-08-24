@@ -186,8 +186,9 @@ If you've used PlayStation systems you might recognize the term "NAT"; level 1, 
 Here's how your typical network topology and network flow will look, when connecting a playing with Forge.
 
 * Typical Wi-Fi Home Network 2 Player Game
-   * A Figure of Local Game through Wi-Fi
+   * A Figure of Local Game Connection through Wi-Fi
 ![image](https://user-images.githubusercontent.com/1243145/186308954-930e2db5-e428-401f-8117-d223141a5037.png)
 
 * Typical Remote Network Connection
-   * A Figure of Remote Game through Firewall.
+   * A Figure of Remote Game Connection through Firewall and Port Forward in Router.
+![image](https://user-images.githubusercontent.com/1243145/186310365-55175276-7ff6-48ae-851e-2381f81104e0.png)
