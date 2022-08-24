@@ -1,4 +1,4 @@
-### [Home](home)
+### [Forge Wiki Home](Forge-Wiki-Home)
 - [User Guide](Forge)
   - [FAQ](Frequently-Asked-Questions)
   - [AI](ai)
