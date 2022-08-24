@@ -14,14 +14,18 @@ On the right sidebar you will find the most common topics.
   * [Daily Snapshots](https://downloads.cardforge.org/dailysnapshots/)
 
 # Install and Run
+
+Pro Tip: Don't mix _release_ and snapshot _downloads_. Download and unpack snapshots to their own folder!
+
 * Desktop Windows:
-  * Unpack "forge..SNAPSHOT.**tar.bz2**" with any unpacking/unzipping app (e.g. 7-zip, winrar, etc) 
-    * You'll end up with "forge....SNAPSHOT**.tar**".
+  * Unpack "forge..SNAPSHOT.tar.**bz2**" with any unpacking/unzipping app (e.g. 7-zip, winrar, etc) 
+    * You'll end up with "forge....SNAPSHOT.**tar**".
   * Unpack that ".tar" file once more into its own folder. 
   * Run Forge app/exe
 * Desktop Linux/Mac:
-  * Unpack "forge..SNAPSHOT.**tar.bz2**" with any unpacking/unzipping app (e.g. 7-zip, winrar, etc) 
-    * You'll probably end up with just a folder.
+  * Unpack "forge..SNAPSHOT.**tar.bz2**" with any an unpacking app. (Check your package repository, or app store.)
+    * You'll probably end up with just a folder fully extracted.
+    * If you have a ".tar" file, unpack that file into it's own folder.
   * Run Forge script; ".sh" or ".command"
 * Android:
   * Sideload/Install "forge...apk"
