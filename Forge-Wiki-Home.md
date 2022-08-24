@@ -1,4 +1,4 @@
-# Welcome
+# What is Forge
 
 Forge is a Rules Engine for the game "Magic: the Gathering".  
 Forge is not related in any way with Wizards of the Coast.  
@@ -6,14 +6,14 @@ Forge is open source software released under the GNU Public License.
 
 On the right sidebar you will find the most common topics.
 
-## Download
+# Downloads
 * Select the most recent version here for full releases
   * [Full Release For Desktop](https://releases.cardforge.org/forge/forge-gui-desktop/)
   * [Full Release For Android](https://releases.cardforge.org/forge/forge-gui-android/)
 * For bleeding edge snapshots that may contain more bugs (but definitely gets newest cards faster)
   * [Daily Snapshots](https://downloads.cardforge.org/dailysnapshots/)
 
-## Install and Run
+# Install and Run
 * Desktop Windows:
   * Unpack "forge..SNAPSHOT.**tar.bz2**" with any unpacking/unzipping app (e.g. 7-zip, winrar, etc) 
     * You'll end up with "forge....SNAPSHOT**.tar**".
@@ -23,12 +23,11 @@ On the right sidebar you will find the most common topics.
   * Unpack "forge..SNAPSHOT.**tar.bz2**" with any unpacking/unzipping app (e.g. 7-zip, winrar, etc) 
     * You'll probably end up with just a folder.
   * Run Forge script; ".sh" or ".command"
-
 * Android:
   * Sideload/Install "forge...apk"
   * Run Forge
 
-## Support
+# Support
 [Join the Discord](https://discord.gg/JqjchUw9f5)!
 
 Check the sidebar for additional help!
