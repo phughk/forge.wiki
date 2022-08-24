@@ -111,7 +111,9 @@ _Please consider reading "Hosting a Server" section for the concepts behind the 
    * If all goes well, your command prompt title bar will change to *Telnet* followed by the host system's IP address.  At this point you can close the window.
    * If it doesn't you'll see something like the following: ```Could not open connection to the host, on port 36743: Connect failed```
 
-* Mac OSX Device: I'll quote Apple "Telnet is insecure and you should move to more secure communications methods, like HTTPS." You can't be trusted to use this on your own. Check the app store for a "port scanner" follow the instructions for scanning for port "36743" on "localhost".
+* Mac OSX Device: I'll quote Apple "Telnet is insecure and you should move to more secure communications methods, like HTTPS." 
+  * You can't be trusted to use this on your own. 
+  * Check the app store for a "port scanner" follow the instructions for scanning for port "36743" on "localhost".
 
 
 * Linux Device: You probably don't need our help. Install telnet from your package distro and run telnet similar to Windows.
