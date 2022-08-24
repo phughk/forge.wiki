@@ -24,14 +24,14 @@ While multiplayer over a network *does* currently work, and complete games *have
 * **A Network**; 
    * Local: Wi-Fi in the same home, "Wi-Fi Direct" between two devices, or Ethernet for PC
    * Remote: IPv4 Internet (Home Wi-Fi Router to the internet, Ethernet to Router to internet)
-* **Firewall Exclusions and Port Forwards**
+* **Firewall Exclusions and Port Forwards**;
    * By default Forge (when running as a server) will listen on port **36743**. 
       * For clients to be able to connect to the server, this port will need to be allowed through the server host's local firewall (Windows Defender Firewall, Ubuntu/Linux UFW, etc.).  
       * Additionally, if the client is "remote" or outside your local network, the above port will need to be forwarded through the *host's router's firewall* (see below) **and** through the *host's local firewall*.
 
 ***
 
-### Quick Set-Up:
+### Quick Start:
 
 * Start Forge on both devices; please confirm versions numbers are the same before continuing.
    * Mobile players: Choose "Classic Mode"
@@ -53,19 +53,17 @@ While multiplayer over a network *does* currently work, and complete games *have
 ***
 
 ### Troubleshooting:
+Folks in discord are there to help you get your game going!
 #### Current Network-based Multiplayer Known Issues
 
 * Some points where the game is waiting on an opponent's decision/action do not properly indicate this. #158
-
 * On mobile, if you are in the same room without Wi-Fi access, try "personal hotspot"/"WiFi-Direct" options first, you don't need a port forward that way.
   * If you are on the same Private Wi-Fi, you do not need to do this.
   * If you are on a Public Wi-Fi or Hotspot, you will probably not be able to communicate, using a "personal hotspot" would be a better option.
-
 * Due to the lack of traffic optimizations, playing over network feels choppy/laggy. A single game can transfer hundreds of megabytes between all clients! _Slow networks will be slow._
-
 * If your ISP uses IPv6 but uses something called Dual Stack lite, network play won't work. Network play **requires IPv4 addressing** or IPv6 using (full) Dual Stack! 
 
-#### Disconnect From Lobby
+#### "Disconnected From Lobby"
 * A common cause for this is that the client and server resource (**res**) folder content differs.  This can be verified by checking the game log and looking for an IOException referring to a "Card ... not found". #175
 
 ***
