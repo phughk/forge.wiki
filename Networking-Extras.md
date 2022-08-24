@@ -20,7 +20,7 @@ Some scenarios where this may be;
 
 These connections don't allow you to forward ports to your device's IP address, and that's a problem with Forge for remote connections. You'll need to be able to communicate with a server or service outside of the network first to set up a line of communication, which then allows you to make direct connections to another device. The most common concept is a Virtual Private Network or VPN, allowing a virtual network to be instantiated, and connected to. Additionally newer concepts such as Software Defined Networks can provide similar functions, without the layers of security/encryption a VPN would.
 
-## Virtual Private Networks
+## Virtual Private Network Software
 
 VPNs were not designed to subvert security, but to provide a secure communication path on less secure networks. Allowing enterprise or work computers the ability to remotely connect to the work network.  
 Today, VPNs providers provide a secure channel to the internet for "legitimate reasons." However going back to the original intent, you can stand up a private network that you and friends can access using VPN software.  
@@ -41,7 +41,7 @@ VPN Software will still require control of **a network**, a place to install the
 
 Once you've connected to a VPN Server, you can return to the Network Play guide and test your connections as a "Local Private Network". 
 
-## VPN Service Providers:
+## Virtual Private Network Service Providers
 
 Some VPN Service Providers provide an actual VPN service, and not just a pipe for "completely legitimate internet access" purposes. Please only put these types of VPN providers here, everyone can google the others.
 
@@ -51,7 +51,7 @@ Some VPN Service Providers provide an actual VPN service, and not just a pipe fo
   - A free VPN provider for actual Private Networking Access.
 
 ### Note: 
-Some "completely legitimate internet access" VPN Service providers may allow you to have port forwards through their networks. Check with the provider before signing up, however both players might need the same provider but might not. You can search google for those VPN providers, we don't need to list them here.
+Some "completely legitimate internet access" VPN Service providers may allow you to have port forwards through their networks. Check with the provider before signing up, however both players might need the same provider but might not. You can search google for those VPN providers, **we don't need to list them here.**
 
 
 ## Software Defined Networks
