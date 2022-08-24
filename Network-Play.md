@@ -137,6 +137,8 @@ Help for your specific router may be here: https://portforward.com/router.htm
 If you've passed both of the testing, then your configuration should be good and you can provide your partner the IP address of your network. Please confirm your IP address with [CanYouSeeMe.org](http://canyouseeme.org).
 
 
+***
+
 ### Network Configuration - Hosting a Server
 
    Welcome to hosting a server, this is a more detailed view as to what's going on when you host a server. These concepts can be applied to most server set ups, but we will focus on forge in three different configurations:
