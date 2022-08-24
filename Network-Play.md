@@ -165,19 +165,21 @@ If you control your internet connection's network, such as it's your home networ
 
 ### Firewalls:
 
-Firewalls are kind of archaic, but are still implemented, and are designed to block your connection. A quick history; Computer OS's used to respond with a port being "closed" if no service was available on it, and "Open" if a connection was able to be opened. Security wasn't a huge concern at this time, but attackers were able to identify if a computer was "alive" if it responded with a "closed" port, and moved on if it didn't get a response at all. Any response triggered a deeper attack to find which ports were "open."
+Firewalls are kind of archaic, but are still implemented, and are designed to block your connection intentionally. 
 
-Firewalls were implemented to prevent open ports from talking to any random device, limiting attackers from gaining access, but ports were still reporting as "closed." Firewalls were then implemented to prevent ports without services on them from reporting "closed" and just ignored the traffic instead. 
+A quick history; Computer OS's used to respond with a port being "closed" if no service was available on it, and "Open" if a connection was able to be opened. An OS should not report a port as "closed", just ignore the request. Reporting a port as "closed" is like hearing a knock on the door, opening the door and slamming it shut. This wasn't a security concern at the time, but attackers were able to identify if a computer was "alive" if it responded with a "closed" port, and would moved on if it didn't get a response at all. Any response triggered a deeper attack to find which ports were actually "open."
 
-In most computer devices you need to open a port to allow a service through the host based firewall. You'll also need to do this on your router for remote games as well for the network based firewall. However, I believe, most Linux devices (Including Android) no longer report "closed" for ports without services, and firewalls are typically not needed. In Windows this is not the case, and is why Windows Security Firewall is implemented. You should be able to connect to a mobile device without concerns of a firewall.
+Firewalls were implemented to prevent open ports from talking to any random device limiting access to only approved connection requests, limiting attackers from gaining access, but ports were still reporting as "closed" in the early days. Firewalls then implemented a function to prevent ports without services on them from reporting "closed" at all and just ignored the traffic instead. 
+
+In devices with firewalls you need to allow a port for a service through the Host Based Firewall. You'll also need to do this on your router for remote games as well for the Network Based Firewall. However, I believe, most Linux devices (including Android) no longer report "closed" for ports without services, and firewalls are typically not needed (as the only ports that should be open are ones with services needing ports open). In Windows this is not the case, and is why Windows Defender Firewall is implemented. You should however be able to connect to a mobile device without concerns of a firewall blocking you.
 
 ### Port Forwarding:
 
-In routers, just after the firewall is a routing function Network Address Translation. "NAT" allows a computer behind the router (from the internet perspective) to provide its service as if it is the router itself. In most routers, when you enable NAT/Port Forward, it also allows the Port through the Firewall.
+In routers, just after the firewall is a routing function called Network Address Translation. "NAT" allows a computer behind the router (from the internet perspective) to provide its service as if it is the router itself. In most routers, when you enable a NAT/Port Forward, it will also allow the Port through the Firewall.
 
 ```[Device](Internet) ---> 36743{Router} ---> 36743[Host]```
 
-Once this initial communication is started, the two devices will talk over their designated ports and have a TCP "conversation" until the connection is completed.
+Once this initial communication is started, the two devices will talk over their designated and determined ports and have a TCP "conversation" (called a stream) until the connection is completed or closed. Once the TCP stream is closed, another device can connect.
 
 If you've used PlayStation systems you might recognize the term "NAT"; level 1, 2, or 3. This naming is not part of the standard, and is bad and confusing. (I believe) "Level 1" meant no NAT'ing all traffic was through PlayStation servers, "Level 2" meant Half Open or Static NAT (which is what we will do with Forge), and "Level 3" mean the use of UPnP/DLNA which was automatic NAT services and allows ALL software to control your firewall for you. (Slightly concerning from a security perspective.)
 
