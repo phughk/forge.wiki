@@ -36,6 +36,7 @@ By default Forge (when running as a server) will listen on port 36743. For clien
    * That person will **not** put anything in the "Connect to Server" popup box, and click OK.
    * Forge will attempt to show the IP Address of the Host's machine verify before providing to the other player: 
       * **For local play,** the IP address would probably start with 192.168... verify with your device's network settings.
+         * Forge may recommend to use the word "localhost", ignore this. (I suspect this is a java issue with naming the network address.)
       * **For remote play,** the IP address should be verified with https://canyouseeme.org/
 * The person **not** hosting is the "client" and MUST to put the IP Address determined from the above step into the "Connect to Server" box.
 * You can then start a network match;
