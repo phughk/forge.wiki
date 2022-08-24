@@ -41,13 +41,17 @@ VPN Software will still require control of **a network**, a place to install the
 
 Once you've connected to a VPN Server, you can return to the Network Play guide and test your connections as a "Local Private Network". 
 
-### Service Providers:
+## VPN Service Providers:
+
 Some VPN Service Providers provide an actual VPN service, and not just a pipe for "completely legitimate internet access" purposes. Please only put these types of VPN providers here, everyone can google the others.
+
+### Providers:
 
 + [RadminVPN](radmin-vpn.com)
   - A free VPN provider for actual Private Networking Access.
 
-Note: Some "completely legitimate internet access" VPN Service providers may allow you to have port forwards through their networks. Check with the provider before signing up, however both players might need the same provider but might not. You can search google for those VPN providers, we don't need to list them here.
+### Note: 
+Some "completely legitimate internet access" VPN Service providers may allow you to have port forwards through their networks. Check with the provider before signing up, however both players might need the same provider but might not. You can search google for those VPN providers, we don't need to list them here.
 
 
 ## Software Defined Networks
