@@ -155,7 +155,7 @@ If you've passed both of the local and remote testing, then your configuration s
 
 ## Network Configuration - Hosting a Server
 
-   Welcome to hosting a server, this is a more detailed view as to what's going on when you host a server. These concepts can be applied to most server set ups, but we will focus on forge in three different configurations:
+   Welcome to hosting a server, this is a more descriptive view as to what's going on when you host a server. These concepts can be applied to most server set ups, but we will focus on Forge in three different configurations:
 
 * **Local Networks (Over your local network)**
    * Local Private Wi-Fi, "Wi-Fi Direct", or "Hotspot" from a mobile device, also wired networks for PC players.
@@ -181,11 +181,11 @@ If you control your internet connection's network, such as it's your home networ
 
 Firewalls are kind of archaic, but are still implemented, and are designed to block your connection intentionally. 
 
-A quick history; Computer OS's used to respond with a port being "closed" if no service was available on it, and "Open" if a connection was able to be opened. An OS should not report a port as "closed", just ignore the request. Reporting a port as "closed" is like hearing a knock on the door, opening the door and slamming it shut. This wasn't a security concern at the time, but attackers were able to identify if a computer was "alive" if it responded with a "closed" port, and would moved on if it didn't get a response at all. Any response triggered a deeper attack to find which ports were actually "open."
+A quick history; Computer OS's used to respond with a port being "closed" if no service was available on it, and "open" if a connection was able to be opened. An OS should not report a port as "closed", just ignore the request. (Reporting a port as "closed" is like hearing a knock on the door, opening the door and slamming it shut.) This wasn't a security concern at the time, so attackers were able to identify if a computer was "alive" if it responded with a "closed" port, and would moved on if it didn't get a response at all. Any response from a computer triggered a deeper attack to find which ports were actually "open." Thus firewalls were born...
 
-Firewalls were implemented to prevent open ports from talking to any random device limiting access to only approved connection requests, limiting attackers from gaining access, but ports were still reporting as "closed" in the early days. Firewalls then implemented a function to prevent ports without services on them from reporting "closed" at all and just ignored the traffic instead. 
+Firewalls were initially implemented to prevent open ports from talking to just any random device, limiting access to only approved connection requests and limiting attackers from gaining access, however ports were still reporting as "closed" in the early days. Firewalls then implemented a function to prevent ports without services on them from reporting "closed" at all and just ignored the traffic instead, making it appear as there was no computer at that address. 
 
-In devices with firewalls you need to allow a port for a service through the Host Based Firewall. You'll also need to do this on your router for remote games as well for the Network Based Firewall. However, I believe, most Linux devices (including Android) no longer report "closed" for ports without services, and firewalls are typically not needed (as the only ports that should be open are ones with services needing ports open). In Windows this is not the case, and is why Windows Defender Firewall is implemented. You should however be able to connect to a mobile device without concerns of a firewall blocking you.
+In devices with firewalls you need to allow a port for a service through the Host Based Firewall. You'll also need to do this on your router for remote games as well for the Network Based Firewall. I believe, most Linux devices (including Android) no longer report "closed" for ports without services, and firewalls are typically not needed as the only ports that should be open are ones with services needing ports open. In Windows this is not the case, and is why Windows Defender Firewall is implemented and ports will need to be opened to allow Forge to accept a connection. You should however be able to connect to a mobile device without concerns of a firewall blocking you.
 
 ### Port Forwarding:
 
@@ -195,18 +195,18 @@ In routers, just after the firewall is a routing function called Network Address
 
 Once this initial communication is started, the two devices will talk over their designated and determined ports and have a TCP "conversation" (called a stream) until the connection is completed or closed. Once the TCP stream is closed, another device can connect.
 
-If you've used PlayStation systems you might recognize the term "NAT"; level 1, 2, or 3. This naming is not part of the standard, and is bad and confusing. (I believe) "Level 1" meant no NAT'ing all traffic was through PlayStation servers, "Level 2" meant Half Open or Static NAT (which is what we will do with Forge), and "Level 3" mean the use of UPnP/DLNA which was automatic NAT services and allows ALL software to control your firewall for you. (Slightly concerning from a security perspective.)
+If you've used PlayStation systems you might recognize the term "NAT"; level 1, 2, or 3. This naming is not part of the standard, and is bad and confusing; (I believe) "Level 1" meant no NAT'ing all traffic was redirected through PlayStation servers, "Level 2" meant Half Open or Static NAT (which is what we will do for Forge), and "Level 3" mean the use of UPnP/DLNA which was automatic NAT services and allows ALL software to control your firewall for you. (UPnP should be concerning from a security perspective.)
 
 ### Network Topology:
 
-Here's how your typical network topology and network flow will look, when connecting a playing with Forge.
+Here's how your typical network topology and network flow will look, when connecting and playing with Forge.
 
-* Typical Wi-Fi Home Network 2 Player Game
+* Typical Wi-Fi Home Network with 2 devices
    * A Figure of Local Game Connection through Wi-Fi with PC Host.
 ![image](https://user-images.githubusercontent.com/1243145/186308954-930e2db5-e428-401f-8117-d223141a5037.png)
    * Mobile/Android would be similar, but without the firewall on the host. (Personally, I believe this may change because of how stupid android "security" is becoming, and you'll have a firewall you can't tune, or make exceptions.)
 
-* Typical Remote Network Connection
+* Typical Remote Network Connection with 2 devices
    * A Figure of Remote Game Connection through Firewall and Port Forward on Router.
 ![image](https://user-images.githubusercontent.com/1243145/186335351-c2c670bd-599e-497a-a210-ab866d7ebd95.png)
 
