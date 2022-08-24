@@ -34,7 +34,7 @@ If you know of other VPN software (NOT SERVICE PROVIDERS), please expand this li
 + IPSec Tunnel (?)
   - A part of VPN that you typically run on a router?
 + [RadminVPN](radmin-vpn.com)
-  - A VPN provider but not for "completely legitimate" internet access.
+  - A VPN provider but for private networking, not "completely legitimate" internet access purposes.
 
 ### Notes:
 
