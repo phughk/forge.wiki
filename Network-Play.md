@@ -146,31 +146,40 @@ If you've passed both of the testing, then your configuration should be good and
 #### Local Private Network
 
 A local network's IP addresses are typically self managed by your router, with what is called the DHCP server. These addresses are assigned to your devices automatically and are what you would use to connect to each other device. These devices will talk to each other over the Wi-Fi Access Point (which is typically your router.) In a wired environment they will talk across the wire through a switch (also typically your router.)
+
 When you do a "Wi-Fi direct" in Android, this allows one device to be the Wi-Fi access point, other devices can connect to this network as a local private network.
 
 #### Remote Network
 
 Remote networks are two networks separated by the internet, or by what is called VLANs. On public hotspots, two devices on that "same Wi-Fi" will be separated by these VLANs, and can not talk to each other directly. Similarly, two cell phones on the same provider will be separated by VLANs, or just by given an IPv6 address.
+
 If you do not control your internet connection, like a public hotspot or a cell provided internet you'll need to do a software defined network (SDN), or a virtual private network (VPN) which is outside the scope of this wiki and any discord help. It is recommended to connect via "Wi-Fi Direct" if you are near each other instead.
+
 If you control your internet connection's network, such as it's your home network and can access the router configuration, you can host a game by opening the ports on your network, and allowing the game through the router's firewall. This allows the remote player, on practically any other internet connected network to connect through your router to your server.
 
 #### Firewalls
 
 Firewalls are kind of archaic, but are still implemented, and are designed to block your connection. A quick history; Computer OS's used to respond with a port being "closed" if no service was available on it, and "Open" if a connection was able to be opened. Security wasn't a huge concern at this time, but attackers were able to identify if a computer was "alive" if it responded with a "closed" port, and moved on if it didn't get a response at all. Any response triggered a deeper attack to find which ports were "open."
+
 Firewalls were implemented to prevent open ports from talking to any random device, limiting attackers from gaining access, but ports were still reporting as "closed." Firewalls were then implemented to prevent ports without services on them from reporting "closed" and just ignored the traffic instead. 
+
 In most computer devices you need to open a port to allow a service through the host based firewall. You'll also need to do this on your router for remote games as well for the network based firewall. However, I believe, most Linux devices (Including Android) no longer report "closed" for ports without services, and firewalls are typically not needed. In Windows this is not the case, and is why Windows Security Firewall is implemented. You should be able to connect to a mobile device without concerns of a firewall.
 
 #### Port Forwarding
 
 In routers, just after the firewall is a routing function Network Address Translation. "NAT" allows a computer behind the router (from the internet perspective) to provide its service as if it is the router itself. In most routers, when you enable NAT/Port Forward, it also allows the Port through the Firewall.
+
 ```[Device](Internet) ---> 36743{Router} ---> 36743[Host]```
+
 Once this initial communication is started, the two devices will talk over their designated ports and have a TCP "conversation" until the connection is completed.
+
 If you've used PlayStation systems you might recognize the term "NAT"; level 1, 2, or 3. This naming is not part of the standard, and is bad and confusing. (I believe) "Level 1" meant no NAT'ing all traffic was through PlayStation servers, "Level 2" meant Half Open or Static NAT (which is what we will do with Forge), and "Level 3" mean the use of UPnP/DLNA which was automatic NAT services and allows ALL software to control your firewall for you. (Slightly concerning from a security perspective.)
 
 #### Network Topology
 
 Here's how your typical network topology and network flow will look, when connecting a playing with Forge.
+
 * Typical Wi-Fi Home Network 2 Player Game
-   * Figure of Local Game through Wi-Fi
+   * A Figure of Local Game through Wi-Fi
 * Typical Remote Network Connection
-   * Figure of Remote Game through Firewall.
+   * A Figure of Remote Game through Firewall.
