@@ -51,6 +51,8 @@ Some VPN Service Providers provide an actual VPN service, and not just a pipe fo
 
 + [RadminVPN](radmin-vpn.com)
   - A free VPN provider for actual Private Networking Access.
++ [Hamachi by LogMeIn](https://www.vpn.net/)
+  - Free for up to 5 computers.
 
 ### Note: 
 Some "completely legitimate internet access" VPN Service providers may allow you to have port forwards through their networks. Check with the provider before signing up, however both players might need the same provider but might not. You can search google for those VPN providers, **we don't need to list them here.**
