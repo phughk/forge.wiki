@@ -59,110 +59,118 @@ By default Forge (when running as a server) will listen on port 36743. For clien
 * A common cause for this is that the client and server resource (**res**) folder content differs.  This can be verified by checking the game log and looking for an IOException referring to a "Card ... not found". #175
 
 
-### Network Configuration 
-(I'm working on this section now, it might be out of order or confusing for a day or so.)
+### Network Configuration - Setup and Testing  
+_Please read "Hosting a Server" section for the details behind the setup and testing, and terminology._
+
+#### Local Network
+
+*Host Based Firewall*
+
+* Mobile Device: There shouldn't be much you need to do, start Forge, host a server. Anyone else on the same local network should be able to connect.
+* Desktop Device: Depending on your OS, you may need to allow Forge through the host based firewall. Windows Defender Firewall, Ubuntu would have UFW. Either allow the app or the default port of 36743. Then provide the IP address of the host machine to the client.
+
+*Test*
+
+* Mobile Device: You can test from your mobile device with PortDroid, to scan if the port is open:
+   * Setup
+      *  Install [**PortDroid**](https://play.google.com/store/apps/details?id=com.stealthcopter.portdroid)
+      *  Open **PortDroid**
+      *  From the menu in the upper left, select *Port Scanner*
+      *  Select the three dot menu in the upper right.
+      *  Select *Port Scanner Settings*
+      *  At the bottom under *Port Lists*, select *Add New Scan*
+      *  Enter *Forge* for the *Scan Title*
+      *  Enter *36743* for the ports to scan.
+      *  Select *ADD SCAN*
+   * Test
+      *  From the menu in the upper left, select *Port Scanner*
+      *  In the first field on the left, enter the internal IP of the host system.
+      *  From the middle drop down, select *Forge*
+      *  Select *SCAN*
+   * If all goes well, you'll receive an indication that 1 port is open.
+* Windows Device: You can run telnet to test if the port is open.
+   * Setup
+      * Install Telnet: As telnet is no longer available in Windows by default, [please follow the instructions found here](https://social.technet.microsoft.com/wiki/contents/articles/38433.windows-10-enabling-telnet-client.aspx) before continuing.
+   * Test
+      *  Open a **command prompt**
+      *  Type: *telnet INTERNALIP 36743* (where INTERNALIP is your forge host's internal IP address)
+      *  Press *Enter*
+   * If all goes well, your command prompt title bar will change to *Telnet* followed by the host system's IP address.  At this point you can close the window.
+   * If it doesn't you'll see something like the following:
+```Could not open connection to the host, on port 36743: Connect failed```
+* Mac OSX Device: I'll quote Apple "Telnet is insecure and you should move to more secure communications methods." You can't be trusted to test this on your own. Check the app store for a "port scanner" follow the instructions for scanning for port "36743" on "localhost".
+* Linux Device: You probably don't need our help. Install telnet from your package distro and run telnet similar to Windows.
+
+If you've passed the testing, then your configuration should be good and you can provide your partner the IP address of your device. Please confirm your IP address with your devices' network configuration settings.
+
+#### Remote Network
+
+A Remote Network setup *MUST* pass the local network setup above.
+
+*Port Forwarding or "NAT"*
+
+_Each router is different, so instead of specific step by step instructions here, this is general theory._
+
+* Setup
+   * You'll need to find the admin interface for your router.  On most consumer models, this is a web page that can be accessed at `http://_._._.1` where the first three parts of the address are the same as your system's internal IP address (as reported by Forge).  For example, if your internal IP address is 192.168.0.54, the admin page would likely be at: `http://192.168.0.1/`.
+   * Once inside the interface, you'll need to look for "port forwarding".  This is sometimes buried under different menu options, like "advanced".  Once located, you'll want to add a new port forward.  The interface will likely ask for several bits of information:
+      * remote or external IP 
+      * external port
+      * internal host or IP
+      * internal port
+
+   * Both port values should be set to **36743**.
+   * The remote or external IP should be left **blank** or set to **any**.
+   * The internal host or IP would be the machine running Forge.
+
+Help for your specific router may be here: https://portforward.com/router.htm 
+*Don't download software you don't know what it does, that website's software is NOT recommended to be used, just use the guides they provide.*
+
+* Testing
+   * For the external testing use a site like: [CanYouSeeMe.org](http://canyouseeme.org)
+   * Your external IP should already be detected by the site.  
+   * Simply enter **36743** for the port to check and click *Check Port*.
+   * If all goes well, you'll get a *Success* message back.
+
+If you've passed both of the testing, then your configuration should be good and you can provide your partner the IP address of your network. Please confirm your IP address with [CanYouSeeMe.org](http://canyouseeme.org).
+
+
+### Network Configuration - Hosting a Server
+   Welcome to hosting a server, this is a more detailed view as to what's going on when you host a server. These concepts can be applied to most server set ups, but we will focus on forge in three different configurations:
+* *Local Networks (Over your local network)*
+   * Local Private Wi-Fi, "Wi-Fi Direct", or "Hotspot" from a mobile device, also wired networks for PC players.
+* *Remote Networks (Over the Internet)*
+   * Networks you don't control. (Cell to Cell, or Public Hotspots.)
+   * Network you do control. (Home internet.)
+
+#### Local Private Network
+
+	A local network's IP addresses are typically self managed by your router, with what is called the DHCP server. These addresses are assigned to your devices automatically and are what you would use to connect to each other device. These devices will talk to each other over the Wi-Fi Access Point (which is typically your router.) In a wired environment they will talk across the wire through a switch (also typically your router.)
+	When you do a "Wi-Fi direct" in Android, this allows one device to be the Wi-Fi access point, other devices can connect to this network as a local private network.
+
+#### Remote Network
+
+	Remote networks are two networks separated by the internet, or by what is called VLANs. On public hotspots, two devices on that "same Wi-Fi" will be separated by these VLANs, and can not talk to each other directly. Similarly, two cell phones on the same provider will be separated by VLANs, or just by given an IPv6 address.
+	If you do not control your internet connection, like a public hotspot or a cell provided internet you'll need to do a software defined network (SDN), or a virtual private network (VPN) which is outside the scope of this wiki and any discord help. It is recommended to connect via "Wi-Fi Direct" if you are near each other instead.
+	If you control your internet connection's network, such as it's your home network and can access the router configuration, you can host a game by opening the ports on your network, and allowing the game through the router's firewall. This allows the remote player, on practically any other internet connected network to connect through your router to your server.
+
+#### Firewalls
+
+	Firewalls are kind of archaic, but are still implemented, and are designed to block your connection. A quick history; Computer OS's used to respond with a port being "closed" if no service was available on it, and "Open" if a connection was able to be opened. Security wasn't a huge concern at this time, but attackers were able to identify if a computer was "alive" if it responded with a "closed" port, and moved on if it didn't get a response at all. Any response triggered a deeper attack to find which ports were "open."
+	Firewalls were implemented to prevent open ports from talking to any random device, limiting attackers from gaining access, but ports were still reporting as "closed." Firewalls were then implemented to prevent ports without services on them from reporting "closed" and just ignored the traffic instead. 
+	In most computer devices you need to open a port to allow a service through the host based firewall. You'll also need to do this on your router for remote games as well for the network based firewall. However, I believe, most Linux devices (Including Android) no longer report "closed" for ports without services, and firewalls are typically not needed. In Windows this is not the case, and is why Windows Security Firewall is implemented. You should be able to connect to a mobile device without concerns of a firewall.
 
 #### Port Forwarding
 
-##### Firewalls
+	In routers, just after the firewall is a routing function Network Address Translation. "NAT" allows a computer behind the router (from the internet perspective) to provide its service as if it is the router itself. In most routers, when you enable NAT/Port Forward, it also allows the Port through the Firewall.
+	```[Device](Internet) ---> 36743{Router} ---> 36743[Host]```
+	Once this initial communication is started, the two devices will talk over their designated ports and have a TCP "conversation" until the connection is completed.
+	If you've used PlayStation systems you might recognize the term "NAT"; level 1, 2, or 3. This naming is not part of the standard, and is bad and confusing. (I believe) "Level 1" meant no NAT'ing all traffic was through PlayStation servers, "Level 2" meant Half Open or Static NAT (which is what we will do with Forge), and "Level 3" mean the use of UPnP/DLNA which was automatic NAT services and allows ALL software to control your firewall for you. (Slightly concerning from a security perspective.)
 
-The first is to ensure that the hosting system's firewall isn't blocking connectivity.  To do this you'll need some other device/system (another computer, cell phone, etc) on the same network as the host system.
+#### Network Topology
 
-##### Android Phone
-##### Setup
-*  Install [**PortDroid**](https://play.google.com/store/apps/details?id=com.stealthcopter.portdroid)
-*  Open **PortDroid**
-*  From the menu in the upper left, select *Port Scanner*
-*  Select the three dot menu in the upper right.
-*  Select *Port Scanner Settings*
-*  At the bottom under *Port Lists*, select *Add New Scan*
-*  Enter *Forge* for the *Scan Title*
-*  Enter *36743* for the ports to scan.
-*  Select *ADD SCAN*
-
-##### Scanning
-*  Open **PortDroid**
-*  From the menu in the upper left, select *Port Scanner*
-*  In the first field on the left, enter the internal IP of the host system.
-*  From the middle drop down, select *Forge*
-*  Select *SCAN*
-
-If all goes well, you'll receive an indication that 1 port is open.
-
-##### Windows System
-##### Setup
-
-*  Install Telnet 
-
-As telnet is no longer available in Windows by default, [please follow the instructions found here](https://social.technet.microsoft.com/wiki/contents/articles/38433.windows-10-enabling-telnet-client.aspx) before continuing.
-
-##### Scanning
-
-*  Open a **command prompt**
-*  Type: *telnet INTERNALIP 36743* (where INTERNALIP is your forge host's internal IP address)
-*  Press *Enter*
-
-If all goes well, your command prompt title bar will change to *Telnet* followed by the host system's IP address.  At this point you can close the window.
-
-If it doesn't you'll see something like the following:
-```
-Could not open connection to the host, on port 36743: Connect failed
-```
-
-##### Mac
-**To be written**
-*Likely the same as (or very similar to) Linux*
-
-##### Linux
-##### Setup
-Most Linux systems will already have **telnet** installed.  However, if they don't, please consult your distribution's documentation for installing packages.
-
-##### Scanning
-*  Open a terminal
-*  Type: *telnet INTERNALIP 36743* (where INTERNALIP is your forge host's internal IP address)
-*  Press *Enter*
-
-If all goes well, you should (almost immediately) see something like the following:
-```
-Trying xxx.xxx.xxx.xxx...
-Connected to xxx.xxx.xxx.xxx.
-Escape character is '^]'.
-```
-Pressing CTRL+] should get you to something like:
-```
-^]
-telnet> 
-```
-Type *quit* and press *Enter*.
-
-If things don't go well, you should see something like:
-...
-
-
-#### External
-
-##### Setup
-Each router is different, so instead of specific step by step instructions here, this is general theory.
-
-You'll need to find the admin interface for your router.  On most consumer models, this is a web page that can be accessed at `http://_._._.1` where the first three parts of the address are the same as your system's internal IP address (as reported by Forge).  For example, if your internal IP address is 192.168.0.54, the admin page would likely be at: `http://192.168.0.1/`.
-
-Once inside the interface, you'll need to look for "port forwarding".  This is sometimes buried under different menu options, like "advanced".  Once located, you'll want to add a new port forward.  The interface will likely ask for several bits of information:
-
-* remote or external IP 
-* external port
-* internal host or IP
-* internal port
-
-Both port values should be set to **36743**.
-The remote or external IP should be left **blank** or set to **any**.
-The internal host or IP would be the machine running Forge.
-
-Possible Steps: https://portforward.com/router.htm
-
-##### Scanning
-
-For the external testing use a site like: [CanYouSeeMe.org](http://canyouseeme.org)
-
-Your external IP should already be detected by the site.  Simply enter **36743** for the port to check and click *Check Port*.
-
-If all goes well, you'll get a *Success* message back.
+	Here's how your typical network topology and network flow will look, when connecting a playing with Forge.
+* Typical Wi-Fi Home Network 2 Player Game
+   * Figure of Local Game through Wi-Fi
+* Typical Remote Network Connection
+   * Figure of Remote Game through Firewall.
