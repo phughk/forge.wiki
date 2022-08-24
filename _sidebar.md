@@ -20,7 +20,9 @@
   - [Ownership](ownership)
 
 - [Adventure](Adventure-Mode)
-  - [Create Enemies](Create-Enemies)
-  - [Create Rewards](Create-Rewards)
-  - [Create Maps](Create-new-Maps)
-  - [Configure Planes](Configure-Planes)
+  - [Playing](Adventure-Mode)
+  - Modding and Development:
+    - [Create Enemies](Create-Enemies)
+    - [Create Rewards](Create-Rewards)
+    - [Create Maps](Create-new-Maps)
+    - [Configure Planes](Configure-Planes)
