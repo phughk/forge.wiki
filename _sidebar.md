@@ -3,6 +3,7 @@
   - [FAQ](Frequently-Asked-Questions)
   - [AI](ai)
   - [Network Play](network-play)
+    - [Network Extra](Networking-Extras)
 
 - [Card Scripting API](Card-scripting-API/Card-scripting-API)
   - [Ability effects](Card-scripting-API/AbilityFactory)
