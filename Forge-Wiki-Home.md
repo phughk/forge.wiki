@@ -30,4 +30,4 @@ On the right sidebar you will find the most common topics.
 # Support
 [Join the Discord](https://discord.gg/JqjchUw9f5)!
 
-Check the sidebar for additional help!
+Check the sidebar for the FAQ!
