@@ -190,7 +190,7 @@ Here's how your typical network topology and network flow will look, when connec
 * Typical Wi-Fi Home Network 2 Player Game
    * A Figure of Local Game Connection through Wi-Fi with PC Host.
 ![image](https://user-images.githubusercontent.com/1243145/186308954-930e2db5-e428-401f-8117-d223141a5037.png)
-   * Mobile/Android would be similar, but without the firewall on the host. (Personally, I believe this may change because of how stupid android "security" is becoming, and you'll have a firewall you can't turn make exceptions.)
+   * Mobile/Android would be similar, but without the firewall on the host. (Personally, I believe this may change because of how stupid android "security" is becoming, and you'll have a firewall you can't tune, or make exceptions.)
 
 * Typical Remote Network Connection
    * A Figure of Remote Game Connection through Firewall and Port Forward on Router.
