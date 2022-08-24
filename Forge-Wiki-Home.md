@@ -11,7 +11,9 @@ On the right sidebar you will find the most common topics.
   * [Full Release For Desktop](https://releases.cardforge.org/forge/forge-gui-desktop/)
   * [Full Release For Android](https://releases.cardforge.org/forge/forge-gui-android/)
 * For bleeding edge snapshots that may contain more bugs (but definitely gets newest cards faster)
-  * [Daily Snapshots](https://downloads.cardforge.org/dailysnapshots/)
+  * [Snapshots](https://downloads.cardforge.org/dailysnapshots/)
+    * These are **NOT** automated, they are not daily. 
+    * Snapshots are triggered manually, and provided when the dev team has time.
 
 # Install and Run
 
