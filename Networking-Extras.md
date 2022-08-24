@@ -14,20 +14,33 @@ These connections don't allow you to forward ports to your device's IP address, 
 
 VPNs were not designed to subvert security, but to provide a secure communication path on less secure networks. Allowing enterprise or work computers the ability to remotely connect to the work network. Today, VPNs providers provide a secure channel to the internet for "legitimate reasons." However going back to the original intent, you can stand up a private network that you and friends can access using VPN software. **Don't confuse a VPN provider (PIA, Nord, Etc.) as a VPN software or service (OpenVPN).**
 
-### Software 
+### Software:
 If you know of other VPN software (NOT SERVICE PROVIDERS), please expand this list.
 
 + OpenVPN
 
-### Notes
+### Notes:
 
 VPN Software will require control of a network, or a place to install the VPN, and have remote access to it. So this is where complexity is introduced, you'll either need to set up the VPN on a home network you can control, or on a server that you can rent from a provider. Once this is done, both players can install the VPN software on their devices, and connect to the server. 
 
-Once you've connected to a VPN Server you can then connect as if you're on a private network.
+Once you've connected to a VPN Server, you can return to the Network Play guide and test your connections as a "Local Private Network". 
 
-### Service Provider
+### Service Providers:
 
-Some VPN service providers, may allow you to have port forwards through their networks. Check with the provider before signing up, however both players might need the same provider, but might not.
+Some VPN service providers, may allow you to have port forwards through their networks. Check with the provider before signing up, however both players might need the same provider, but might not. You can search google for VPN providers, we don't need to list them here.
 
 
 ## Software Defined Networks
+
+A software defined network, is similar to a VPN, but without the encryption and stuff that can slow and prevent a connection out. Therefore you only need to configure the basic network settings like; IP Schema, and allow access. Once you've configured the "virtual switch" users can connect with the provider's software, you can accept their access, then assign an IP address, and connect to each other.
+
+### Providers:
+I'm only aware of one provider at the moment, please expand this list if you know of others!
+
++ [ZeroTier One](https://www.zerotier.com/download/) - It's free for personal use.
+
+### Notes:
+
+Configuring a network can get complex, however a simple network should already be configured by the provider. You should be able to follow the instructions from the provider to stand up your first network, provide your friend the link to the software, the code to the network, and accept their access. 
+
+Once you've done this, you can return to the Network Play guide and test your connections as a "Local Private Network".
