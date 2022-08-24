@@ -7,20 +7,22 @@ While multiplayer over a network *does* currently work, and complete games *have
    * They will likely make it impossible to complete the current game/match. 
    * You **will** need to restart both the client's and host's games.
 
-**You've been warned!** But please make bugs known, the only way we can make network play better is by reporting the problems.
+**You've been warned!** But please report bugs and issues, this will help make network play more stable.
 
 ***
 
 ### Support:
 **We have a discord channel dedicated for network play related matters: https://discord.gg/nsAhGwD**
 
+Note: This guide has been written to be as comprehensive as possible; from a quick start, to troubleshooting, to network configuration and concepts. It's not possible to identify all network configurations or issues, but the typical and most basic are represented in this guide. I personally want network play to be easy to use, set up, and for it to be stable. The more people playing over network the more its play tested, and more bugs can be found.
+
 ***
 
 ### Requirements:
 
-* **At least two devices**, all devices must be running the same version of forge.
+* **At least two devices**, all devices must be running the same version of Forge.
    * Host: The device running forge as the "server."
-   * Client: The device connecting to the forge server.
+   * Client: The device connecting to the Forge server.
 * **A Network**; 
    * Local: Wi-Fi in the same home, "Wi-Fi Direct" between two devices, or Ethernet for PC
    * Remote: IPv4 Internet (Home Wi-Fi Router to the internet, Ethernet to Router to internet)
