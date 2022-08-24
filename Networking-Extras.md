@@ -22,9 +22,11 @@ These connections don't allow you to forward ports to your device's IP address, 
 
 ## Virtual Private Network Software
 
-VPNs were not designed to subvert security, but to provide a secure communication path on less secure networks. Allowing enterprise or work computers the ability to remotely connect to the work network.  
-Today, VPNs providers provide a secure channel to the internet for "legitimate reasons." However going back to the original intent, you can stand up a private network that you and friends can access using VPN software.  
-**Don't confuse a VPN provider (PIA, Nord, Etc.) as a VPN Software or service you run (OpenVPN).**
+VPNs were not designed to subvert security, but to provide a secure communication path on less secure networks. Allowing enterprise or work computers the ability to remotely connect to the work network.
+
+Today, most VPN service providers provide a secure channel to the internet for "completely legitimate" reasons. However, going back to the original intent you can stand up a virtual private network that you and friends can access using VPN Software.
+
+**Don't confuse a VPN Provider (PIA, Nord, Etc.) as a VPN Software or Service you run (OpenVPN).**
 
 ### Software:
 If you know of other VPN software (NOT SERVICE PROVIDERS), please expand this list.
@@ -32,7 +34,7 @@ If you know of other VPN software (NOT SERVICE PROVIDERS), please expand this li
 + OpenVPN
   - VPN Software you can run on a router or a server.
 + IPSec Tunnel (?)
-  - A part of VPN that you typically run on a router?
+  - A part of VPN that you typically run on two routers?
 
 
 ### Notes:
@@ -43,7 +45,7 @@ Once you've connected to a VPN Server, you can return to the Network Play guide 
 
 ## Virtual Private Network Service Providers
 
-Some VPN Service Providers provide an actual VPN service, and not just a pipe for "completely legitimate internet access" purposes. Please only put these types of VPN providers here, everyone can google the others.
+Some VPN Service Providers provide an actual VPN service, and not just a pipe for "completely legitimate internet access" purposes. Since these are rarer please only put these types of VPN providers here, **everyone can google** the others.
 
 ### Providers:
 
@@ -56,7 +58,9 @@ Some "completely legitimate internet access" VPN Service providers may allow you
 
 ## Software Defined Networks
 
-A software defined network is similar to a VPN, but without the encryption and stuff that can slow and prevent a connection out. A Software Defined Network by a provider means you don't need to have your own server, they provide the remote access. Therefore you only need to configure the basic network settings like; IP Schema, and allow access. Once you've configured the "virtual switch" users can connect with the provider's software, you can accept their access, then assign an IP address, and connect to each other.
+A software defined network is similar to a VPN, but without the encryption and stuff that can slow and prevent a connection out. A Software Defined Network by a provider means you don't need to have your own server, they provide the remote access. Therefore you only need to configure the basic network settings like the IP Schema, and then allow access. 
+
+Once you've configured the "virtual switch", users can connect with the provider's software, you can accept their access, then assign an IP address, and connect to each other.
 
 ### Providers:
 Please expand this list if you know of others!
@@ -71,6 +75,6 @@ Once you've done this, you can return to the Network Play guide and test your co
 
 ## Security
 
-As a general note, if you use a provider for network traffic, including a VPN provider; They have access to **everything** you do on their network! They may not see the data if you use HTTPS for encryption, but they can see where you go, and can collect that meta data. 
+As a general note, if you use a provider for network traffic including a VPN provider; They have access to **everything** you do on their network! They may not see the data if you use HTTPS for encryption, but they can see where you go, and can collect that meta data. 
 
-Secondly, being on a private network (VPN or SDN) with anyone else does put your device at risk, if your device has security vulnerabilities that aren't patched. It is recommended to only provide access to people you TRUST on these private networks you stand up, and disconnect when you're not using them. **Don't create a network and provide access to hundreds of people, and stay connected, you're asking for trouble.**
+Secondly, being on a private network (VPN or SDN) with anyone else does put your device at risk, especially if your device has security vulnerabilities that aren't patched. It is recommended to only provide access to people you TRUST on these private networks you stand up, and disconnect when you're not using them. **Don't create a network and provide access to hundreds of people and stay connected, you're ONLY asking for trouble.**
