@@ -12,7 +12,7 @@ While multiplayer over a network *does* currently work, and complete games *have
 ***
 
 ### Support:
-**We have a discord channel for network play related matters: https://discord.gg/nsAhGwD**
+**We have a discord channel dedicated for network play related matters: https://discord.gg/nsAhGwD**
 
 ***
 
