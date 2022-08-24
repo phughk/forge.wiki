@@ -33,8 +33,7 @@ If you know of other VPN software (NOT SERVICE PROVIDERS), please expand this li
   - VPN Software you can run on a router or a server.
 + IPSec Tunnel (?)
   - A part of VPN that you typically run on a router?
-+ [RadminVPN](radmin-vpn.com)
-  - A VPN provider but for private networking, not "completely legitimate" internet access purposes.
+
 
 ### Notes:
 
@@ -43,8 +42,12 @@ VPN Software will still require control of **a network**, a place to install the
 Once you've connected to a VPN Server, you can return to the Network Play guide and test your connections as a "Local Private Network". 
 
 ### Service Providers:
+Some VPN Service Providers provide an actual VPN service, and not just a pipe for "completely legitimate internet access" purposes. Please only put these types of VPN providers here, everyone can google the others.
 
-Some VPN service providers may allow you to have port forwards through their networks. Check with the provider before signing up, however both players might need the same provider but might not. You can search google for VPN providers, we don't need to list them here.
++ [RadminVPN](radmin-vpn.com)
+  - A free VPN provider for actual Private Networking Access.
+
+Note: Some "completely legitimate internet access" VPN Service providers may allow you to have port forwards through their networks. Check with the provider before signing up, however both players might need the same provider but might not. You can search google for those VPN providers, we don't need to list them here.
 
 
 ## Software Defined Networks
