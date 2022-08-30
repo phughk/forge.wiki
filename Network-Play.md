@@ -14,6 +14,9 @@ While multiplayer over a network *does* currently work, and complete games *have
 ### Support:
 **We have a discord channel dedicated for network play related matters: https://discord.gg/nsAhGwD**
 
+I've created a FAQ, check the sidebar for it. I'll update it as I get **Q's** in discord that are **FA**.
+
+
 Note: This guide has been written to be as comprehensive as possible; from a quick start, to troubleshooting, to network configuration and concepts. It's not possible to identify all network configurations or issues, but the typical and most basic are represented in this guide. I personally want network play to be easy to use, set up, and for it to be stable. The more people playing over network the more its play tested, and more bugs can be found.
 
 ***
