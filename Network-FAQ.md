@@ -4,6 +4,12 @@
 
 * No. Thanks for the offer, but right now I don't have time. You seem nice and all, and I'm just not that good at magic really.
 
+### Can Mac Players play against Windows?
+
+* Yes! Forge is completely cross platform, as it's built in java the same software is running on every system, this allows cross platform compatibility; Android to Windows to MacOS/OSX... potentially anything that can run Java. 
+
+Note: Forge is not built for iOS, as iOS doesn't support or run java.
+
 ### Can I play random players?
 
 * No. Network play is designed, currently, to play against someone you know. If you want to play against random people, you can make a request in the discord. 
