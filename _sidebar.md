@@ -6,6 +6,17 @@
     - [Network FAQ](Network-FAQ)
     - [Network Extra](Networking-Extras)
 
+- [Adventure](Adventure-Mode)
+  - [Getting Started](Adventure-Mode-Getting-Started)
+  - Modding and Development:
+    - [Create Enemies](Create-Enemies)
+    - [Create Rewards](Create-Rewards)
+    - [Create Maps](Create-new-Maps)
+    - [Configure Planes](Configure-Planes)
+
+- Customization
+  - [Themes](Themes)
+
 - [Card Scripting API](Card-scripting-API/Card-scripting-API)
   - [Ability effects](Card-scripting-API/AbilityFactory)
   - [Static abilities](Card-scripting-API/static-abilities)
@@ -20,10 +31,3 @@
   - [Android Builds](android-builds)
   - [Ownership](ownership)
 
-- [Adventure](Adventure-Mode)
-  - [Getting Started](Adventure-Mode-Getting-Started)
-  - Modding and Development:
-    - [Create Enemies](Create-Enemies)
-    - [Create Rewards](Create-Rewards)
-    - [Create Maps](Create-new-Maps)
-    - [Configure Planes](Configure-Planes)
