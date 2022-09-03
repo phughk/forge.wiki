@@ -28,7 +28,7 @@ something everyone can help with:
     plugins](#plugins "wikilink") at present.*
 
 Whatever your interest, the first step is to register/login on the
-\[<http://>/forum/index.php slightlymagic.net forum\].
+[forum](https://www.slightlymagic.net/forum/index.php).
 
 ## About this document
 
