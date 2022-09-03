@@ -14,8 +14,10 @@
     - [Create Maps](Create-new-Maps)
     - [Configure Planes](Configure-Planes)
 
-- Customization
-  - [Themes](Themes)
+- [Customization and Themes](Themes)
+  - Skins
+  - Music & Sounds
+  - Card Images
 
 - [Card Scripting API](Card-scripting-API/Card-scripting-API)
   - [Ability effects](Card-scripting-API/AbilityFactory)
