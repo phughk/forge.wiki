@@ -37,7 +37,7 @@ Please understand, the AI is still the AI, and it's limitations exist even again
   - `Bracket` - See wikipedia for [Bracket Tournament](https://en.wikipedia.org/wiki/Bracket_(tournament))
   - `RoundRobin` - See wikipedia for [Round Robin Tournaments](https://en.wikipedia.org/wiki/Round-robin_tournament)
   - `Swiss` - See wikipedia for [Swiss Pairing Tournaments](https://en.wikipedia.org/wiki/Swiss-system_tournament)
-- `-p [P]` - [P] number of players, only used in tournament mode. Default is 2.
+- `-p [P]` - [P] number of players paired, only used in tournament mode. Default is 2.
 - `-q` - Quiet Mode, only prints the result not the entire log.
 
 ## Examples:
@@ -46,9 +46,9 @@ To run a basic three games of two decks (deck1 and deck2 must be meta deck names
 - Windows: `.\forge.exe sim -d deck1 deck2 -n 3`
 - Linux: `./forge.sh sim -d deck1 deck2 -n 3`
 
-To run a tournament, round robin, best of three, with six decks in a directory:
-- Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t RoundRobin -p 6`
-- Linux: `./forge.sh sim -D /path/to/DecksFolder/ -m 3 -t RoundRobin -p 6`
+To run a tournament, round robin, best of three, with all decks in a directory:
+- Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t RoundRobin`
+- Linux: `./forge.sh sim -D /path/to/DecksFolder/ -m 3 -t RoundRobin`
 
 
 ~~It's not really setup to work in "first to X wins" matches right now, although since the AI doesn't sideboard running 3 games should give you what you're looking for.~~ I think this is wrong.
