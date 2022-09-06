@@ -42,9 +42,14 @@ Please understand, the AI is still the AI, and it's limitations exist even again
 
 ## Examples:
 
-To run a basic three games of two decks (deck1 and deck2 must be meta deck names of decks in `<userdata>\decks\constructed`):
+To run a basic three games of two decks (deck1 and deck2 must be meta deck names of decks in `<userdata>\decks\constructed\`):
 - Windows: `.\forge.exe sim -d deck1 deck2 -n 3`
 - Linux: `./forge.sh sim -d deck1 deck2 -n 3`
+
+To run a single 3-player Commander game (deck1, deck2, and deck3 must be meta deck names of decks in `<userdata>\decks\commander\`):
+- Windows: `.\forge.exe sim -d deck1 deck2 deck3 -f commander`
+- Linux: `./forge.sh sim -d deck1 deck2 deck3 -f commander`
+
 
 To run a tournament; round robin, best of three, with all decks in a directory:
 - Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t RoundRobin`
