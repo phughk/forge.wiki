@@ -1,8 +1,8 @@
 Note: For now, please also check [this](https://www.slightlymagic.net/forum/viewtopic.php?f=26&t=11825) forum topic for some additional information.
 
-### General
+# General
 
-#### How do I download content?
+### How do I download content?
 
 There should be a content downloaders menu item when you first launch Forge. Feel free to retrieve whichever content you like. Yes, it may be slow.
 
@@ -12,12 +12,12 @@ The naming convention is as follows:
 
 If you have an older Android device for increased performance or to save bandwidth it might be a good idea to use lower resolution images instead: https://www.slightlymagic.net/forum/viewtopic.php?f=15&t=29104
 
-#### How do I extract Forge?
+### How do I extract Forge?
 
 Forge uses a .tar.bz2 format for archiving. Depending on your operating
 system, different utilities can be used to untar the archive. If you use Windows, you may want to try 7-Zip (http://www.7-zip.org/download.html).
 
-#### I think I found a bug in Forge. What do I do?
+### I think I found a bug in Forge. What do I do?
 
 *Most users, who are running beta versions of Forge, should continue to
 use these instructions. As for alpha testers, these instructions have
@@ -58,13 +58,13 @@ If we can use your notes to reproduce the bug for ourselves, it is
 
 If you're unsure, you can also post on one of the support channels of the discord. In case you do not get a timely response, please submit a new issue anyway to make sure it doesn't get lost.
 
-#### I have an idea to make Forge better. What do I do?
+### I have an idea to make Forge better. What do I do?
 
 Follow the directions in [Bug Reports](Frequently-Asked-Questions#i-think-i-found-a-bug-in-forge-what-do-i-do), keeping in mind that you are not reporting a bug, but rather a **Feature Request**.
 
-### Development
+# Development
 
-#### I want to help develop Forge. How do I get started?
+### I want to help develop Forge. How do I get started?
 
 Forge is written in Java, so knowledge in that language (or similar
 Object Oriented languages like C++ or C\#) is very helpful. However, it
@@ -77,26 +77,26 @@ Thanks to the nature of how cards are implemented, you can also contribute these
 
 To obtain the source code of Forge, read our [Development Guide]((SM-autoconverted)--how-to-get-started-developing-forge).
 
-#### My system is all setup to help. What now?
+### My system is all setup to help. What now?
 
 Take a look through the /res/cardsfolder folder. This is where all the
 card data lives. If you know of cards that are missing from Forge, see
 if there are similar cards that already exist.
 
-### Gameplay
+# Gameplay
 
-#### Where do I use Flashback or a similar ability that is in an External area?
+### Where do I use Flashback or a similar ability that is in an External area?
 
 Click on the Lightning Bolt icon in the player panel. Since cards with
 External Activations aren't as clear to activate, we created this
 shortcut for this specific purpose.
 
-#### How do I target a player?
+### How do I target a player?
 
 Just click on the player's Avatar in the Player Panel when prompted to
 select a Player as a target.
 
-#### Where did my mana go?
+### Where did my mana go?
 
 If you have an effect that generated you some mana, and you don't know
 where it is. Check out the Player Panel. There are 6 different mana
@@ -106,9 +106,9 @@ Sorry, we don't have a way at this time to revert these actions. In
 general, I'd say it's easier/better to start casting a spell first, then
 activate your mana so this doesn't happen.
 
-### Quest Mode
+# Quest Mode
 
-#### What is the difference between Fantasy Quest and Normal Quest?
+### What is the difference between Fantasy Quest and Normal Quest?
 
 In Normal Quest, you start with 20 life and only have access to the Card
 Shop. In Fantasy Quest, you start at 15 life and gain additional access
