@@ -19,14 +19,14 @@
   - Music & Sounds
   - Card Images
 
-- [Card Scripting API](Card-scripting-API/Card-scripting-API)
-  - [Ability effects](Card-scripting-API/AbilityFactory)
-  - [Static abilities](Card-scripting-API/static-abilities)
-  - [Triggers](Card-scripting-API/Triggers)
-  - [Replacements](Card-scripting-API/Replacements)
-  - [Costs](Card-scripting-API/Costs)
-  - [Affected / Targets](Card-scripting-API/Targeting)
-  - [Restrictions](Card-scripting-API/Restrictions)
+- [Card Scripting API](Card-scripting-API)
+  - [Ability effects](AbilityFactory)
+  - [Static abilities](static-abilities)
+  - [Triggers](Triggers)
+  - [Replacements](Replacements)
+  - [Costs](Costs)
+  - [Affected / Targets](Targeting)
+  - [Restrictions](Restrictions)
 
 - [Development]((SM-autoconverted)-how-to-get-started-developing-forge)
   - [IntelliJ Setup](IntelliJ-setup)
