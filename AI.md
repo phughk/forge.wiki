@@ -46,9 +46,13 @@ To run a basic three games of two decks (deck1 and deck2 must be meta deck names
 - Windows: `.\forge.exe sim -d deck1 deck2 -n 3`
 - Linux: `./forge.sh sim -d deck1 deck2 -n 3`
 
-To run a tournament, round robin, best of three, with all decks in a directory:
+To run a tournament; round robin, best of three, with all decks in a directory:
 - Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t RoundRobin`
 - Linux: `./forge.sh sim -D /path/to/DecksFolder/ -m 3 -t RoundRobin`
+
+To run a tournament; swiss, best of three, decks in a directory, 3 player pairings:
+- Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t Swiss -p 3`
+- Linux: `./forge.sh sim -D /path/to/DecksFolder/ -m 3 -t Swiss -p 3`
 
 
 ~~It's not really setup to work in "first to X wins" matches right now, although since the AI doesn't sideboard running 3 games should give you what you're looking for.~~ I think this is wrong.
