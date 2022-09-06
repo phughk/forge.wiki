@@ -12,7 +12,7 @@ If you want to train a model for the AI, please do. We would love to see somethi
 # AI matches from command line
 
 Syntax: `forge.exe sim -d <deck1[.dck]> ... <deckX[.dck]> -D [path] -n [N] -f [F] -t [T] -p [P] -q`
-- `sim` - "Simulation Mode" forces Forge to not start the GUI and automatically runs the AI matches in command line. Enables all other switches for simulation below:
+- `sim` - "Simulation Mode" forces Forge to not start the GUI and automatically runs the AI matches in command line. Enables all other switches for simulation mode.
 - `-d <deck1[.dck]> ... <deckX[.dck]>` - Location of deck file or folder of deck files. (Path must be quoted when the path contains spaces)
   - `deck1.dck` - A deck file to be used in the AI Match (treated as file if it ends with a dot followed by three numbers or letters)
   - `deck` - A deck folder relative to the execution of the Forge binary.
