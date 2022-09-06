@@ -21,7 +21,6 @@
 
 - [Card Scripting API](Card-scripting-API)
   - [Ability effects](AbilityFactory)
-  - [Static abilities](static-abilities)
   - [Triggers](Triggers)
   - [Replacements](Replacements)
   - [Costs](Costs)
