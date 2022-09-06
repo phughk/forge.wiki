@@ -37,7 +37,7 @@ Pro Tip: Don't mix _release_ and _snapshot_ downloads. Download and unpack snaps
   * Unpack that ".tar" file once more into its own folder. 
   * Run Forge app/exe
 * Desktop Linux/Mac:
-  * Unpack "forge..SNAPSHOT.**tar.bz2**" with any an unpacking app. (Check your package repository, or app store.)
+  * Unpack "forge..SNAPSHOT.**tar.bz2**" with any unpacking app. (Check your package repository, or app store.)
     * You'll probably end up with just a folder, and fully extracted.
     * If you do end up with a ".tar" file, unpack that file also into it's own folder.
   * Run Forge script; 
