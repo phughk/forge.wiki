@@ -24,6 +24,9 @@ Note: Forge is not built for iOS, as iOS doesn't support or run java.
 
 ### Is it possible to play with people not on the same Wi-Fi?
 
-Yes. There's two primary ways to handle this:
-1. On a home internet: Open and forward ports on your home router to your computer hosting the game. Additional information is here: [Remote Networking](network-play#remote-network)
-2. On public Wi-Fi hotspots or cell networks: Use a VPN to create a private network. Additional information is here [Network Extra](Networking-Extras)
+* Yes. There's two primary ways to handle this:
+
+1. On a home internet: Open and forward ports on your home router to your computer hosting the game. 
+  * Additional information is here: [Remote Networking](network-play#remote-network)
+2. On public Wi-Fi hotspots or cell networks: Use a VPN to create a private network. 
+  * Additional information is here [Network Extra](Networking-Extras)
