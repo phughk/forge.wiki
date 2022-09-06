@@ -8,6 +8,10 @@ Note: For now, please also check [this](https://www.slightlymagic.net/forum/view
 * Forge can work with card images of your choice.
   * The naming convention is as follows:
 
+```
+This needs to be added. Put the naming convention in this code field.
+```
+
 * If you have an older Android device for increased performance or to save bandwidth it might be a good idea to use lower resolution images instead: https://www.slightlymagic.net/forum/viewtopic.php?f=15&t=29104
 
 ### How do I extract Forge?
