@@ -1,17 +1,38 @@
-AI is best with Aggro and midrange decks
+# About Forge's Artificial Intelligence
 
-Poor to Ok in control decks
+The AI is *not* "trained". It uses basic rules and can be easy to overcome knowing it's weaknesses.
 
-And pretty bad for most combo decks
+The AI is;
+* Best with Aggro and midrange decks
+* Poor to Ok in control decks
+* Pretty bad for most combo decks
+
+If you want to train a model for the AI, please do. We would love to see something like that implemented in Forge.
 
 # AI matches from command line
 
-Syntax: forge.exe sim -d <deck1[.dck]> ... <deckX[.dck]> -n [N] -f [F]
-- sim - stands for simulation mode
-- deck1 (or deck2,...,X) - constructed deck name or filename (has to be quoted when contains multiple words)
-- deck is treated as file if it ends with a dot followed by three numbers or letters
-- N - number of games, defaults to 1
-- F - format of games, defaults to constructed
+Syntax: `forge.exe sim -d <deck1[.dck]> ... <deckX[.dck]> -D [path] -n [N] -f [F] -t [T] -p [P] -q`
+- `sim` - Simulation Mode:=, forces Forge to not start a GUI and automatically runs the AI matches in command line. Enables all other sim switches below.
+- `-d` - Location of deck file or folder of deck files. (Path must be quoted when the path contains spaces)
+  - `deck1.dck` - A deck file to be used in the AI Match (treated as file if it ends with a dot followed by three numbers or letters)
+  - `decks` - A deck folder relative to the execution of the Forge binary.
+- `-D` - [path] Absolute directory path to load decks from. 
+- `-n` - [N] number of games, defaults to 1.
+- `-m` - [M] number of matches in a game, best of [M] matches. (Overrides -n) Defaults to 1. Recommended 1, 3, or 5.
+- `-f` - [F] format of games, defaults to "constructed" (other options may not work, only extracted from code)
+  - `Commander`
+  - `Oathbreaker`
+  - `TinyLeaders`
+  - `Brawl`
+  - `MomirBasic`
+  - `Vanguard`
+  - `MoJhoSto`
+- `-t` - for Tournament Mode, [T] for type of tournament.
+  - `Bracket` - See wikipedia for [Bracket Tournament](https://en.wikipedia.org/wiki/Bracket_(tournament))
+  - `RoundRobin` - See wikipedia for [Round Robin Tournaments](https://en.wikipedia.org/wiki/Round-robin_tournament)
+  - `Swiss` - See wikipedia for [Swiss Pairing Tournaments](https://en.wikipedia.org/wiki/Swiss-system_tournament)
+- `-p` - [P] number of players, only used in tournament mode. Default 2.
+- `-q` - Quiet Mode, only prints the result not the entire log.
 
 Basically, what you do is open up a cmd window in the folder where you have Forge. And run it like this:
 
