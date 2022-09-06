@@ -38,7 +38,7 @@ If you want to train a model for the AI, please do. We would love to see somethi
 
 ## Examples:
 
-To run a basic three games of two decks:
+To run a basic three games of two decks (deck1 and deck2 must be meta deck names of decks in `<userdata>\decks\constructed`):
 - Windows: `.\forge.exe sim -d deck1 deck2 -n 3`
 - Linux: `./forge.sh sim -d deck1 deck2 -n 3`
 
