@@ -47,4 +47,6 @@ To run a tournament, round robin, best of three, with six decks in a directory:
 - Linux: `./forge.sh sim -D /path/to/DecksFolder/ -m 3 -t RoundRobin -p 6`
 
 
-It's not really setup to work in "first to X wins" matches right now, although since the AI doesn't sideboard running 3 games should give you what you're looking for. Additionally, it'll run in the background (not print to the command line) and outputs to the standard forge.log as it plays. It's fairly rudimentary, but each game ends with an announcement of the winner, and the current status of the match.
+~~It's not really setup to work in "first to X wins" matches right now, although since the AI doesn't sideboard running 3 games should give you what you're looking for.~~ I think this is wrong.
+
+Additionally, it'll run in the background (not print to the command line) and outputs to the standard forge.log as it plays. It's fairly rudimentary, but each game ends with an announcement of the winner, and the current status of the match. 
