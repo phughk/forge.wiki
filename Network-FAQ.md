@@ -2,7 +2,7 @@
 
 ### Can I play you?
 
-* No. Thanks for the offer, but right now I don't have time. You seem nice and all, and I'm just not that good at magic really.
+* No. Thanks for the offer, but right now I don't have time. And the truth is I'm just not that good at magic really, the AI is a better opponent than me.
 
 ### Can Mac Players play against Windows?
 
