@@ -15,10 +15,10 @@ If you want to train a model for the AI, please do. We would love to see somethi
 
 `forge.exe sim -d <deck1[.dck]> ... <deckX[.dck]> -D [path] -n [N] -f [F] -t [T] -p [P] -q`
 - `sim` - "Simulation Mode" forces Forge to not start the GUI and automatically runs the AI matches in command line. Enables all other switches for simulation mode.
-- `-d <deck1[.dck]> ... <deckX[.dck]>` - Deck files. Names must use quote marks when they contain spaces.
+- `-d <deck1[.dck]> ... <deckX[.dck]>` - Deck files in -D path. Names must use quote marks when they contain spaces. 
   - `deck1.dck` - Literal deck file name, when the value has ".dck" extension.
-  - `deck` - A meta deck name.
-- `-D [path]` - [path] is absolute directory path to load decks from. 
+  - `deck` - A meta deck name of a deck file.
+- `-D [path]` - [path] is absolute directory path to load decks from. Default is `<userdata>\decks\constructed`.
 - `-n [N]` - [N] number of games, just flat test the AI multiple times. Default is 1.
 - `-m [M]` - [M] number of matches, best of [M] matches. (Overrides -n) Recommended 1, 3, or 5. Default is 1.
 - `-f [F]` - Runs [F] format of game. Default is "constructed" (other options may not work, list extracted from code)
