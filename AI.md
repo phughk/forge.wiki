@@ -40,7 +40,7 @@ If you want to train a model for the AI, please do. We would love to see somethi
 
 To run a basic three games of two decks:
 - Windows: `.\forge.exe sim -d deck1 deck2 -n 3`
-- Linux: `./forge.sh sim -d deck1 deck2 -n 3'
+- Linux: `./forge.sh sim -d deck1 deck2 -n 3`
 
 To run a tournament, round robin, best of three, with six decks in a directory:
 - Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t RoundRobin -p 6`
