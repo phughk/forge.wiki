@@ -15,13 +15,13 @@ If you want to train a model for the AI, please do. We would love to see somethi
 
 `forge.exe sim -d <deck1[.dck]> ... <deckX[.dck]> -D [path] -n [N] -f [F] -t [T] -p [P] -q`
 - `sim` - "Simulation Mode" forces Forge to not start the GUI and automatically runs the AI matches in command line. Enables all other switches for simulation mode.
-- `-d <deck1[.dck]> ... <deckX[.dck]>` - Location of deck file or folder of deck files. (Path must be quoted when the path contains spaces)
+- `-d <deck1[.dck]> ... <deckX[.dck]>` - Location of deck file or folder of deck files. (Path must use quotes when it contains spaces.)
   - `deck1.dck` - A deck file to be used in the AI Match (treated as file if it ends with a dot followed by three numbers or letters)
-  - `deck` - A deck folder relative to the execution of the Forge binary.
-- `-D [path]` - [path] Absolute directory path to load decks from. 
-- `-n [N]` - [N] number of games. Default is 1.
-- `-m [M]` - [M] number of matches in a game, best of [M] matches. (Overrides -n) Default is 1. Recommended 1, 3, or 5.
-- `-f [F]` - [F] format of games. Default is "constructed" (other options may not work, list extracted from code)
+  - `deck` - A deck folder relative to the execution of the Forge binary. 
+- `-D [path]` - [path] is absolute directory path to load decks from. 
+- `-n [N]` - [N] number of games, just flat test the AI multiple times. Default is 1.
+- `-m [M]` - [M] number of matches, best of [M] matches. (Overrides -n) Recommended 1, 3, or 5. Default is 1.
+- `-f [F]` - Runs [F] format of game. Default is "constructed" (other options may not work, list extracted from code)
   - `Commander`
   - `Oathbreaker`
   - `TinyLeaders`
