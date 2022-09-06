@@ -21,3 +21,9 @@ Note: Forge is not built for iOS, as iOS doesn't support or run java.
 1. You're not on the same network and you're trying to use the local IP address. Please read the guide.
 1. You're on the same network and you're firewall isn't configured. Please read the guide.
 1. You're not on the same network and your ports aren't forwarded. Please read the guide.
+
+### Is it possible to play with people not on the same Wi-Fi?
+
+Yes. There's two primary ways to handle this:
+1. On a home internet: Open and forward ports on your home router to your computer hosting the game. Additional information is here: [Remote Networking](network-play#remote-network)
+2. On public Wi-Fi hotspots or cell networks: Use a VPN to create a private network. Additional information is here [Network Extra](Networking-Extras)
