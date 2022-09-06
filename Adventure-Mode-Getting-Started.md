@@ -1,1 +1,1 @@
-This is where I'm going to outline how to start a game in adventure mode.
+This is where I'm going to outline "starting a game" and "how to play" in adventure mode.
