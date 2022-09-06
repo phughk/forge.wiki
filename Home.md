@@ -43,7 +43,7 @@ Pro Tip: Don't mix _release_ and _snapshot_ downloads. Download and unpack snaps
   * Run Forge script; 
     * Linux: Run the ".sh" file in a terminal (double clicking might work.)
     * MacOS/OSX: Run the ".command" file by double clicking in Finder, or run from the terminal.
-       * if the command file doesn't run, you'll need to [modify the permissions to be executable.](https://support.apple.com/guide/terminal/make-a-file-executable-apdd100908f-06b3-4e63-8a87-32e71241bab4/mac) (This is a temporary bug in the build process.)
+       * If the command file doesn't appear to do anything, you'll need to [modify the permissions to be executable.](https://support.apple.com/guide/terminal/make-a-file-executable-apdd100908f-06b3-4e63-8a87-32e71241bab4/mac) (This is a temporary bug in the build process.)
 * Android:
   * Sideload/Install "forge...apk"
   * Run Forge
