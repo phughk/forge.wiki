@@ -29,4 +29,4 @@ Note: Forge is not built for iOS, as iOS doesn't support or run java.
 1. On a home internet: Open and forward ports on your home router to your computer hosting the game. 
     * Additional information is here: [Remote Networking](network-play#remote-network)
 2. On public Wi-Fi hotspots or cell networks: Use a VPN to create a private network. 
-    * Additional information is here [Network Extra](Networking-Extras)
+    * Additional information is here: [Network Extra](Networking-Extras)
