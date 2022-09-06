@@ -30,4 +30,4 @@ Note: Forge is not built for iOS, as iOS doesn't support or run java.
     * Additional information is here: [Remote Networking](network-play#remote-network)
 2. On public Wi-Fi hotspots or cell networks: Use a VPN to create a private network. 
     * Additional information is here: [Network Extra](Networking-Extras)
-    * And this may be more specific to the info you want: [VPN Proivers](Networking-Extras#virtual-private-network-service-providers)
+    * This may be more specific to getting you going: [VPN Providers](Networking-Extras#virtual-private-network-service-providers)
