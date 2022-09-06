@@ -6,7 +6,7 @@
     - [Network FAQ](Network-FAQ)
     - [Network Extra](Networking-Extras)
 
-- [Adventure](Adventure-Mode)
+- [Adventure Mode](Adventure-Mode)
   - [Getting Started](Adventure-Mode-Getting-Started)
   - Modding and Development:
     - [Create Enemies](Create-Enemies)
