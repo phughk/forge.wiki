@@ -11,7 +11,9 @@ If you want to train a model for the AI, please do. We would love to see somethi
 
 # AI matches from command line
 
-Syntax: `forge.exe sim -d <deck1[.dck]> ... <deckX[.dck]> -D [path] -n [N] -f [F] -t [T] -p [P] -q`
+## Syntax 
+
+`forge.exe sim -d <deck1[.dck]> ... <deckX[.dck]> -D [path] -n [N] -f [F] -t [T] -p [P] -q`
 - `sim` - "Simulation Mode" forces Forge to not start the GUI and automatically runs the AI matches in command line. Enables all other switches for simulation mode.
 - `-d <deck1[.dck]> ... <deckX[.dck]>` - Location of deck file or folder of deck files. (Path must be quoted when the path contains spaces)
   - `deck1.dck` - A deck file to be used in the AI Match (treated as file if it ends with a dot followed by three numbers or letters)
@@ -34,8 +36,15 @@ Syntax: `forge.exe sim -d <deck1[.dck]> ... <deckX[.dck]> -D [path] -n [N] -f [F
 - `-p [P]` - [P] number of players, only used in tournament mode. Default is 2.
 - `-q` - Quiet Mode, only prints the result not the entire log.
 
-Basically, what you do is open up a cmd window in the folder where you have Forge. And run it like this:
+## Examples:
 
-.\forge.exe sim -d deck1 deck2 -n 3
+To run a basic three games of two decks:
+- Windows: `.\forge.exe sim -d deck1 deck2 -n 3`
+- Linux: `./forge.sh sim -d deck1 deck2 -n 3'
+
+To run a tournament, round robin, best of three, with six decks in a directory:
+- Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t RoundRobin -p 6`
+- Linux: `./forge.sh sim -D /path/to/DecksFolder/ -m 3 -t RoundRobin -p 6`
+
 
 It's not really setup to work in "first to X wins" matches right now, although since the AI doesn't sideboard running 3 games should give you what you're looking for. Additionally, it'll run in the background (not print to the command line) and outputs to the standard forge.log as it plays. It's fairly rudimentary, but each game ends with an announcement of the winner, and the current status of the match.
