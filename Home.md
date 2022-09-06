@@ -51,5 +51,6 @@ Pro Tip: Don't mix _release_ and _snapshot_ downloads. Download and unpack snaps
 ## Play Adventure Mode on Desktop
 
 * Run the Adventure Mode EXE or Script in the Folder you extracted.
-* The game will start with an option for Adventure or Classic Mobile UI
+* The game will start with an option for Adventure or Classic Mobile UI.
+* Android or Mobile builds will always start with the Adventure Mode or Mobile UI.
 
