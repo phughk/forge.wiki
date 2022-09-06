@@ -15,7 +15,7 @@ If you want to train a model for the AI, please do. We would love to see somethi
 
 `forge.exe sim -d <deck1[.dck]> ... <deckX[.dck]> -D [path] -n [N] -f [F] -t [T] -p [P] -q`
 - `sim` - "Simulation Mode" forces Forge to not start the GUI and automatically runs the AI matches in command line. Enables all other switches for simulation mode.
-- `-d <deck1[.dck]> ... <deckX[.dck]>` - Deck Files in `-f` game type path. (If `-f` is set to Commander, decks from `<userdata>/decks/commander/` will be searched; default is `<userdata>/decks/constructed/` if `-f` is not triggered.). Names must use quote marks when they contain spaces. 
+- `-d <deck1[.dck]> ... <deckX[.dck]>` - Deck Files in `-f` game type path. (If `-f` is set to Commander, decks from `<userdata>/decks/commander/` will be searched; if `-f` is not triggered default is `<userdata>/decks/constructed/`.). Names must use quote marks when they contain spaces. 
   - `deck1.dck` - Literal deck file name, when the value has ".dck" extension.
   - `deck` - A meta deck name of a deck file.
 - `-D [path]` - [path] is absolute directory path to load decks from. (Overrides default format path for `-d`.)
