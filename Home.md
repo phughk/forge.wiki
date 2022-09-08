@@ -22,7 +22,7 @@ Adventure is baked into the Android/Mobile release of Forge, and as a separate e
 * Select the most recent version here for full releases
   * [Full Release For Desktop](https://releases.cardforge.org/forge/forge-gui-desktop/)
   * [Full Release For Android](https://releases.cardforge.org/forge/forge-gui-android/)
-* For bleeding edge snapshots that may contain more bugs (but definitely gets newest cards faster)
+* For bleeding edge snapshots that may contain more bugs (**but definitely gets newest cards faster**)
   * [Snapshots](https://downloads.cardforge.org/dailysnapshots/)
     * These are **NOT** automatically released, they are **NOT** daily. (Despite what the folder is named.) 
     * Snapshots are triggered manually, and provided when the dev team has time.
