@@ -9,16 +9,22 @@ Cards files are the primary card images, and tokens files are the images for the
 
 You have options for downloading the card images in forge, and for now an external link (for my website) where you can download and not load down forge's FTP. When Forge finds missing images, it will check the Forge FTP server first, then scryfall database server. There is a timer per card to prevent forge's ftp and scryfall's database from being "attacked." (Please do not try to circumvent these timers, I have provided my website so you can download the bulk of images there.)
 
-## In Forge:
+## In Forge Downloaders:
 
-**High Quality**
-- This is a large image file type that isn't needed anymore, it's not just high quality but it's large and a memory hog. This downloads 1 image per card of the same name, and will no care what "set" or edition they are from.
+**High Quality Download - Button**
+- This is a large image file type that isn't terribly useful, it's not just high quality but it's just large and a memory hog. _Low Quality has been remastered and has high visual fidelity and resolution._ This downloads 1 image per card of the same name (to the /pics/cards directory), and will no care what "set" or edition they are from.
 
-**Low Quality**
-- This is using the standard "Super LQ" rescaled images provided by Kevlahnota. This also downloads 1 image per card of the same name, and will no care what "set" or edition they are from.
+**Low Quality Download - Button**
+- This is using the standard "Super LQ" rescaled images provided by Kevlahnota. This also downloads 1 image per card of the same name (to the /pics/cards directory), and will no care what "set" or edition they are from.
 
-**Low Quality Sets**
-- This is using the standard "Super LQ" rescaled images as above, but downloads every image for every "set" or edition. This will take an extremely long time, even on fast networks.
+**Low Quality Sets Download - Button**
+- This is using the standard "Super LQ" rescaled images as above, but downloads every image for every "set" or edition (as set subdirectories to the /pics/cards). This will take an extremely long time, even on fast networks. Due to card image download timing limits.
+
+## In Forge Auto Download:
+
+**Download Missing Images - Setting**
+- This will download the images from the sources as the game requests the image in situ. This can be useful if you don't want to have copies of every card... and can pre-cache by loading the deck in the deck editor prior to playing.
+
 
 ## Bulk Download: (Not in game)
 
