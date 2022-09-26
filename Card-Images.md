@@ -74,23 +74,24 @@ Cards file names follow a simple principle:
 
 Alternate images: 
 Alternate images are defined as cards with the same name in the set's edition file, if the edition file does not have the alternate listed forge will not see the alternate there!
-So for example the AFR set shows these 4 versions of swamp;
 
+**Standard Alternates:**
+So for example the AFR set (as most sets) shows these 4 versions of swamp;
 ```
 270 L Swamp @Piotr Dura
 271 L Swamp @Sarah Finnigan
 272 L Swamp @Titus Lunter
 273 L Swamp @Adam Paquette
 ```
-
 The file naming would be represented by a number after the name:
-
 ```
 Swamp1.fullborder.jpg
 Swamp2.fullborder.jpg
 Swamp3.fullborder.jpg
 Swamp4.fullborder.jpg
 ```
+
+**Actual Alternates:**
 They may also be listed separately as "extended arts", "showcase", or "borderless" in the same editions file:
 ```
 [cards]
@@ -107,6 +108,7 @@ black dragon1.fullborder.jpg
 black dragon2.fullborder.jpg
 ```
 
+**Forcing a alternate:**
 Renaming and creating a second of an existing card will not work, for example creating two "Burning hands";
 ```
 burning hands1.fullborder.jpg
