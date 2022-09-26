@@ -26,7 +26,7 @@ You have options for downloading the card images in forge, and for now an extern
 - This will download the images from the sources as the game requests the image in situ. This can be useful if you don't want to have copies of every card... and can pre-cache by loading the deck in the deck editor prior to playing.
 
 
-## Bulk Download: (Not in game)
+## Bulk Download Sites: (Not in game)
 
 - [http://download.austeregrim.net](http://download.austeregrim.net) 
   - Note from user AustereGrim;
