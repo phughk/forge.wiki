@@ -63,19 +63,19 @@ If you want the edition's versions of the cards, they need to go under the editi
 
 # File Naming
 
-Cards file names follow a simple principle:
-`Card Name#.border.ext`
+**File Names:**
+- Cards file names follow a simple principle: `Card Name#.border.ext`
+  - `Card Name` - Card Name with spaces.
+  - `#` - Alternate Art number; if more than one art exists for the card.
+  - `border` - Border Type; fullborder, crop. (I don't know all of them.)
+  - `ext` - Extension, jpg or png are supported.
 
-- `Card Name` - Card Name with spaces.
-- `#` - Alternate Art number; if more than one art exists for the card.
-- `border` - Border Type; fullborder, crop. (I don't know all of them.)
-- `ext` - Extension, jpg or png are supported.
+**Alternate images:**
 
-
-Alternate images: 
 Alternate images are defined as cards with the same name in the set's edition file, if the edition file does not have the alternate listed forge will not see the alternate there!
 
-**Standard Alternates:**
+**Standard Alternate Arts:**
+
 So for example the AFR set (as most sets) shows these 4 versions of swamp;
 ```
 270 L Swamp @Piotr Dura
@@ -91,7 +91,8 @@ Swamp3.fullborder.jpg
 Swamp4.fullborder.jpg
 ```
 
-**Actual Alternates:**
+**Additional Alternate Arts:**
+
 They may also be listed separately as "extended arts", "showcase", or "borderless" in the same editions file:
 ```
 [cards]
@@ -108,15 +109,12 @@ black dragon1.fullborder.jpg
 black dragon2.fullborder.jpg
 ```
 
-**Forcing a alternate:**
+**Forcing an Alternate:**
+
 Renaming and creating a second of an existing card will not work, for example creating two "Burning hands";
 ```
 burning hands1.fullborder.jpg
 burning hands2.fullborder.jpg
 ```
 Forge will not see either. Similarly adding a 3rd black dragon `black dragon3.fullborder.jpg` will not work either.
-
-
-
-
 
