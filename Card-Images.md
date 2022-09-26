@@ -9,7 +9,7 @@ Token images are the images for the cards replacing a generic "1/1 zombie" for e
 
 # Downloading
 
-You have options for downloading the card images in forge, and for now an external link (for my website) where you can download and not load down forge's FTP. When Forge finds missing images, it will check the Forge FTP server first, then scryfall database server. There is a timer per card to prevent forge's ftp and scryfall's database from being "attacked." (Please do not try to circumvent these timers, I have provided my website so you can download the bulk of images there.)
+You have multiple options for downloading the card images in forge, and for now one external link where you can download as to not overload forge's FTP. When Forge finds missing images, it will check the Forge FTP server first, then scryfall database server. There is a timer per card to prevent forge's ftp and scryfall's database from being "attacked." (AustereGrim says: Please do not try to circumvent these timers, I have provided my website so you can download the bulk of images there.)
 
 ## In Forge Downloaders:
 
@@ -31,9 +31,9 @@ You have options for downloading the card images in forge, and for now an extern
 
 - [http://download.austeregrim.net](http://download.austeregrim.net) 
   - Note from user AustereGrim;
-> I provide this site for free for bulk downloading the entire image catalog. So you don't need to give those spam sites more advertising spots. If the server is loaded bandwidth is shared, right now it's not heavily used so please feel free to download the 4+gb zips, or the individual zips if you need sets. They are the images Kev has uploaded to my site, and the Zips are updated nightly automatically.
+> I provide my site for free for bulk downloading the entire image catalog. So you don't need to give those spam sites more advertising spots. If the server is loaded bandwidth is shared, right now it's not heavily used so please feel free to download the 4+gb zips, or the individual zips if you need sets. They are the images Kev has uploaded to my site, and the Zips are updated nightly automatically.
 
-(I'm not gatekeeping, please if you have a private location for alternate arts, you can update this wiki too.)
+(I'm not gatekeeping, please if you have a private location or for alternate arts, you can update this wiki too or let us know in the discord. I'll be happy to update the wiki page with additional sources.)
 
 # Storage
 
