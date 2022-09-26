@@ -1,0 +1,97 @@
+# About
+
+Card images are assets used to represent the real cards in game. These can be any image set you like, or custom images too.
+Primarily there are two set of images you'll care about; cards, and tokens.
+
+Cards files are the primary card images, and tokens files are the images for the "generic" tokens replacing "1/1 zombie" for example.
+
+# Downloading
+
+You have options for downloading the card images in forge, and for now an external link (for my website) where you can download and not load down forge's FTP. When Forge finds missing images, it will check the Forge FTP server first, then scryfall database server. There is a timer per card to prevent forge's ftp and scryfall's database from being "attacked." (Please do not try to circumvent these timers, I have provided my website so you can download the bulk of images there.)
+
+High Quality
+- This is a large image file type that isn't needed anymore, it's not just high quality but it's large and a memory hog. This downloads 1 image per card of the same name, and will no care what "set" or edition they are from.
+
+Low Quality
+- This is using the standard "Super LQ" rescaled images provided by Kevlahnota. This also downloads 1 image per card of the same name, and will no care what "set" or edition they are from.
+
+Low Quality Sets
+- This is using the standard "Super LQ" rescaled images as above, but downloads every image for every "set" or edition. This will take an extremely long time, even on fast networks.
+
+
+Bulk Download:
+- [http://download.austeregrim.net](http://download.austeregrim.net) 
+  - This is my (austeregrim) website, I provide this site for free for bulk downloading the entire image catalog. So you don't need to give those spam sites more advertising spots.
+  - If the server is loaded bandwidth is shared, right now it's not heavily used so please feel free to download the 4+gb zips, or the individual zips if you need sets. They are the images Kev has uploaded to my site, and the Zips are updated nightly automatically.
+
+# File Naming
+
+Cards file names follow a simple principle:
+`Card Name#.border.ext`
+
+- `Card Name` - Card Name with spaces.
+- `#` - Alternate Art, if more than one art exists for the card.
+- `border` - Border Type, fullborder, crop. (I don't know all of them.)
+- `ext` - Extension, jpg or png are supported.
+
+
+Alternate images: 
+Alternate images are defined as cards with the same name in the set's edition file, for example the AFR set shows these 4 versions of swamp;
+```270 L Swamp @Piotr Dura
+271 L Swamp @Sarah Finnigan
+272 L Swamp @Titus Lunter
+273 L Swamp @Adam Paquette```
+
+The file naming would be represented by a number after the name
+
+```Swamp1.fullborder.jpg
+Swamp2.fullborder.jpg
+Swamp3.fullborder.jpg
+Swamp4.fullborder.jpg```
+
+They may also be listed separately as "extended arts", "showcase", or "borderless" in the same editions file:
+
+```[cards]
+90 U Black Dragon @Mark Zug```
+
+and 
+
+```[borderless]
+291 U Black Dragon @Jason A. Engle```
+
+where the files are:
+
+```black dragon1.fullborder.jpg
+black dragon2.fullborder.jpg```
+
+
+
+# Storage
+
+Card images are stored in `pics/cards`, and tokens in `pics/tokens`, in the Cache folder for forge: 
+
+- **Windows** - `C:\Users\<username>\appdata\local\forge\Cache\`
+  - You'll need to enable hidden folders.
+- **Android 11+** - **Don't bother, you've been blocked from the obb folder.**
+- **Android 8 to 10** (i think) - `/android/obb/forge.app/cache/`
+  - You'll need a file browser that can view and edit the `obb` directory.
+- **Android <8** (i think) - `/forge.app/cache/`
+  - Any file browser should work.
+- **Linux** - `/home/<username>/.cache/forge/`
+- **MacOS** - `/Users/<username>/Library/caches/forge/`
+  - Use `Command + Shift + /` to show hidden files.
+
+
+# Subfolders
+
+If you don't care about the edition's version of cards, images can be stored in the root directory of the cards folder.
+
+`/cache/pics/cards/`
+
+If you want the edition's versions of the cards, they need to go under the edition's code subfolder.
+
+`/cache/pics/cards/AFR` for example for Adventures in the Forgotten Realms.
+
+
+
+
