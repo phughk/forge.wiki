@@ -14,11 +14,6 @@
     - [Create Maps](Create-new-Maps)
     - [Configure Planes](Configure-Planes)
 
-- [Customization and Themes](Themes)
-  - Skins
-  - Music & Sounds
-  - Card Images
-
 - [Card Scripting API](Card-scripting-API)
   - [Ability effects](AbilityFactory)
   - [Triggers](Triggers)
@@ -32,3 +27,29 @@
   - [Android Builds](android-builds)
   - [Ownership](ownership)
 
+- [Customization and Themes](Themes)
+  - Skins
+  - Music & Sounds
+  - Card Images
+  - File Formats
+    - Deck Files - .dck
+    - Card Files - .txt
+    - Editions - .txt
+    - Draft - .draft
+    - Blocks - blocks.txt
+    - Formats - type/name.txt
+    - Puzzle - .pzl
+    - Quest
+      - Theme - .thm
+      - Worlds - worlds.txt
+    - Adventure - Plane Folder
+      - Plane Configuration - config.json
+      - Generated Enemy - .json
+      - Generated Starter Deck - .json
+    - Conquest - Plane Folder
+      - Banned Cards - banned_cards.txt
+      - Cards - cards.txt
+      - Plane Cards - plane_cards.txt
+      - Regions - regions.txt
+      - Sets - sets.txt
+      - Events - set/_events.txt
