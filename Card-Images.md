@@ -75,12 +75,12 @@ black dragon1.fullborder.jpg
 black dragon2.fullborder.jpg
 ```
 
-But renaming and creating a second "Burning hands" will not work;
+Renaming and creating a second of an existing card will not work, for example creating two "Burning hands";
 ```
 burning hands1.fullborder.jpg
 burning hands2.fullborder.jpg
 ```
-Forge will not see either.
+Forge will not see either. Similarly adding a 3rd black dragon `black dragon3.fullborder.jpg` will not work either.
 
 # Storage
 
