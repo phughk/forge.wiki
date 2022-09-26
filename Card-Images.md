@@ -9,20 +9,25 @@ Cards files are the primary card images, and tokens files are the images for the
 
 You have options for downloading the card images in forge, and for now an external link (for my website) where you can download and not load down forge's FTP. When Forge finds missing images, it will check the Forge FTP server first, then scryfall database server. There is a timer per card to prevent forge's ftp and scryfall's database from being "attacked." (Please do not try to circumvent these timers, I have provided my website so you can download the bulk of images there.)
 
-High Quality
+## In Forge
+
+**High Quality**
 - This is a large image file type that isn't needed anymore, it's not just high quality but it's large and a memory hog. This downloads 1 image per card of the same name, and will no care what "set" or edition they are from.
 
-Low Quality
+**Low Quality**
 - This is using the standard "Super LQ" rescaled images provided by Kevlahnota. This also downloads 1 image per card of the same name, and will no care what "set" or edition they are from.
 
-Low Quality Sets
+**Low Quality Sets**
 - This is using the standard "Super LQ" rescaled images as above, but downloads every image for every "set" or edition. This will take an extremely long time, even on fast networks.
 
+## Bulk Download: (Not in game)
 
-Bulk Download:
 - [http://download.austeregrim.net](http://download.austeregrim.net) 
   - This is my (austeregrim) website, I provide this site for free for bulk downloading the entire image catalog. So you don't need to give those spam sites more advertising spots.
   - If the server is loaded bandwidth is shared, right now it's not heavily used so please feel free to download the 4+gb zips, or the individual zips if you need sets. They are the images Kev has uploaded to my site, and the Zips are updated nightly automatically.
+
+(I'm not gatekeeping, please if you have a private location for alternate arts, you can update this wiki too.)
+
 
 # File Naming
 
