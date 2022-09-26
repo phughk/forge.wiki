@@ -25,7 +25,6 @@ You have options for downloading the card images in forge, and for now an extern
 **Download Missing Images - Setting**
 - This will download the images from the sources as the game requests the image in situ. This can be useful if you don't want to have copies of every card... and can pre-cache by loading the deck in the deck editor prior to playing.
 
-
 ## Bulk Download Sites: (Not in game)
 
 - [http://download.austeregrim.net](http://download.austeregrim.net) 
@@ -34,6 +33,31 @@ You have options for downloading the card images in forge, and for now an extern
 
 (I'm not gatekeeping, please if you have a private location for alternate arts, you can update this wiki too.)
 
+# Storage
+
+Card images are stored in `pics/cards`, and tokens in `pics/tokens`, in the Cache folder for forge: 
+
+- **Windows** - `C:\Users\<username>\appdata\local\forge\Cache\`
+  - You'll need to enable hidden folders.
+- **Android 11+** - **Don't bother, you've been blocked from the obb folder.**
+- **Android 8 to 10** (i think) - `/android/obb/forge.app/cache/`
+  - You'll need a file browser that can view and edit the `obb` directory.
+- **Android <8** (i think) - `/forge.app/cache/`
+  - Any file browser should work.
+- **Linux** - `/home/<username>/.cache/forge/`
+- **MacOS** - `/Users/<username>/Library/caches/forge/`
+  - Use `Command + Shift + /` to show hidden files.
+
+
+# Subfolders
+
+If you don't care about the edition's version of cards, images can be stored in the root directory of the cards folder.
+
+`/cache/pics/cards/`
+
+If you want the edition's versions of the cards, they need to go under the edition's code subfolder.
+
+`/cache/pics/cards/AFR` for example for Adventures in the Forgotten Realms.
 
 # File Naming
 
@@ -88,31 +112,6 @@ burning hands2.fullborder.jpg
 ```
 Forge will not see either. Similarly adding a 3rd black dragon `black dragon3.fullborder.jpg` will not work either.
 
-# Storage
-
-Card images are stored in `pics/cards`, and tokens in `pics/tokens`, in the Cache folder for forge: 
-
-- **Windows** - `C:\Users\<username>\appdata\local\forge\Cache\`
-  - You'll need to enable hidden folders.
-- **Android 11+** - **Don't bother, you've been blocked from the obb folder.**
-- **Android 8 to 10** (i think) - `/android/obb/forge.app/cache/`
-  - You'll need a file browser that can view and edit the `obb` directory.
-- **Android <8** (i think) - `/forge.app/cache/`
-  - Any file browser should work.
-- **Linux** - `/home/<username>/.cache/forge/`
-- **MacOS** - `/Users/<username>/Library/caches/forge/`
-  - Use `Command + Shift + /` to show hidden files.
-
-
-# Subfolders
-
-If you don't care about the edition's version of cards, images can be stored in the root directory of the cards folder.
-
-`/cache/pics/cards/`
-
-If you want the edition's versions of the cards, they need to go under the edition's code subfolder.
-
-`/cache/pics/cards/AFR` for example for Adventures in the Forgotten Realms.
 
 
 
