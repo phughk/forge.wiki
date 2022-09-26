@@ -9,7 +9,7 @@ Cards files are the primary card images, and tokens files are the images for the
 
 You have options for downloading the card images in forge, and for now an external link (for my website) where you can download and not load down forge's FTP. When Forge finds missing images, it will check the Forge FTP server first, then scryfall database server. There is a timer per card to prevent forge's ftp and scryfall's database from being "attacked." (Please do not try to circumvent these timers, I have provided my website so you can download the bulk of images there.)
 
-## In Forge
+## In Forge:
 
 **High Quality**
 - This is a large image file type that isn't needed anymore, it's not just high quality but it's large and a memory hog. This downloads 1 image per card of the same name, and will no care what "set" or edition they are from.
@@ -23,8 +23,8 @@ You have options for downloading the card images in forge, and for now an extern
 ## Bulk Download: (Not in game)
 
 - [http://download.austeregrim.net](http://download.austeregrim.net) 
-  - This is my (austeregrim) website, I provide this site for free for bulk downloading the entire image catalog. So you don't need to give those spam sites more advertising spots.
-  - If the server is loaded bandwidth is shared, right now it's not heavily used so please feel free to download the 4+gb zips, or the individual zips if you need sets. They are the images Kev has uploaded to my site, and the Zips are updated nightly automatically.
+  - Note from user AustereGrim;
+> I provide this site for free for bulk downloading the entire image catalog. So you don't need to give those spam sites more advertising spots. If the server is loaded bandwidth is shared, right now it's not heavily used so please feel free to download the 4+gb zips, or the individual zips if you need sets. They are the images Kev has uploaded to my site, and the Zips are updated nightly automatically.
 
 (I'm not gatekeeping, please if you have a private location for alternate arts, you can update this wiki too.)
 
@@ -35,13 +35,14 @@ Cards file names follow a simple principle:
 `Card Name#.border.ext`
 
 - `Card Name` - Card Name with spaces.
-- `#` - Alternate Art, if more than one art exists for the card.
-- `border` - Border Type, fullborder, crop. (I don't know all of them.)
+- `#` - Alternate Art number; if more than one art exists for the card.
+- `border` - Border Type; fullborder, crop. (I don't know all of them.)
 - `ext` - Extension, jpg or png are supported.
 
 
 Alternate images: 
-Alternate images are defined as cards with the same name in the set's edition file, for example the AFR set shows these 4 versions of swamp;
+Alternate images are defined as cards with the same name in the set's edition file, if the edition file does not have the alternate listed forge will not see the alternate there!
+So for example the AFR set shows these 4 versions of swamp;
 
 ```
 270 L Swamp @Piotr Dura
@@ -63,20 +64,23 @@ They may also be listed separately as "extended arts", "showcase", or "borderles
 [cards]
 90 U Black Dragon @Mark Zug
 ```
-
 and 
-
 ```
 [borderless]
 291 U Black Dragon @Jason A. Engle
 ```
-
-where the files are:
-
+Where the files are:
 ```
 black dragon1.fullborder.jpg
 black dragon2.fullborder.jpg
 ```
+
+But renaming and creating a second "Burning hands" will not work;
+```
+burning hands1.fullborder.jpg
+burning hands2.fullborder.jpg
+```
+Forge will not see either.
 
 # Storage
 
