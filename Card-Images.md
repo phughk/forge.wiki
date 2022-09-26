@@ -5,7 +5,7 @@ Primarily there are two set of images you'll care about; cards, and tokens.
 
 **Cards** - are the primary card image files, and can be generic (as all cards of the same name behave the same) or per set since there may be different art work in different editions. Typically these are scans of the original cards and are provided by forge's FTP, or scryfall.
 
-**Tokens** - are the images for the cards replacing a generic "1/1 zombie" for example. These are less frequently updated, and are typically missing when doing an audit. However, these are probably where the more "custom" replacements available.
+**Tokens** - are the images for the cards replacing a generic "1/1 zombie" for example. These are less frequently updated, and are typically the bulk of what is missing when doing an audit. However, these are probably where the more "custom" replacements are available.
 
 # Downloading
 
