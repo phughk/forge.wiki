@@ -43,34 +43,40 @@ Cards file names follow a simple principle:
 Alternate images: 
 Alternate images are defined as cards with the same name in the set's edition file, for example the AFR set shows these 4 versions of swamp;
 
-`270 L Swamp @Piotr Dura`
-`271 L Swamp @Sarah Finnigan`
-`272 L Swamp @Titus Lunter`
-`273 L Swamp @Adam Paquette`
+```
+270 L Swamp @Piotr Dura
+271 L Swamp @Sarah Finnigan
+272 L Swamp @Titus Lunter
+273 L Swamp @Adam Paquette
+```
 
-The file naming would be represented by a number after the name
+The file naming would be represented by a number after the name:
 
-`Swamp1.fullborder.jpg`
-`Swamp2.fullborder.jpg`
-`Swamp3.fullborder.jpg`
-`Swamp4.fullborder.jpg`
-
+```
+Swamp1.fullborder.jpg
+Swamp2.fullborder.jpg
+Swamp3.fullborder.jpg
+Swamp4.fullborder.jpg
+```
 They may also be listed separately as "extended arts", "showcase", or "borderless" in the same editions file:
-
-`[cards]
-`90 U Black Dragon @Mark Zug
+```
+[cards]
+90 U Black Dragon @Mark Zug
+```
 
 and 
 
-`[borderless]
-`291 U Black Dragon @Jason A. Engle
+```
+[borderless]
+291 U Black Dragon @Jason A. Engle
+```
 
 where the files are:
 
-`black dragon1.fullborder.jpg
-`black dragon2.fullborder.jpg
-
-
+```
+black dragon1.fullborder.jpg
+black dragon2.fullborder.jpg
+```
 
 # Storage
 
