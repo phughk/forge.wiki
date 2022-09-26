@@ -31,4 +31,4 @@
   - Skins
   - Music & Sounds
   - Card Images
-  - File Formats (Will probably move this subsection contents to it's own page for breakdown.)
+  - [File Formats](File-Formats)
