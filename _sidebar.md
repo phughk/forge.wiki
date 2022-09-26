@@ -31,7 +31,7 @@
   - Skins
   - Music & Sounds
   - Card Images
-  - File Formats
+  - File Formats (Will probably move this subsection contents to it's own page for breakdown.)
     - Deck Files - .dck
     - Card Files - .txt
     - Editions - .txt
