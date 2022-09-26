@@ -30,5 +30,5 @@
 - [Customization and Themes](Themes)
   - Skins
   - Music & Sounds
-  - Card Images
+  - [Card Images](Card-Images)
   - [File Formats](File-Formats)
