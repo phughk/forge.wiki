@@ -4,13 +4,9 @@ Note: For now, please also check [this](https://www.slightlymagic.net/forum/view
 
 ### How do I download content?
 
-* There should be a content downloaders menu item when you first launch Forge. Feel free to retrieve whichever content you like. Yes, it may be slow.
-* Forge can work with card images of your choice.
-  * The naming convention is as follows:
+Forge has content downloaders within the app itself, you can use those tools to update the graphics assets. More information about card and token image assets can be found here. [Card Images, Downloading](Card-Images#downloading)
 
-```
-This needs to be added. Put the naming convention in this code field.
-```
+
 
 * If you have an older Android device for increased performance or to save bandwidth it might be a good idea to use lower resolution images instead: https://www.slightlymagic.net/forum/viewtopic.php?f=15&t=29104
 
