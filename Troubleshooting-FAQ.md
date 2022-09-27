@@ -1,4 +1,4 @@
-This is a list of basic questions that come up for most new players, before running to the discord about your issue, please review this FAQ for some of the more common issues.
+This is a list of basic troubleshooting questions that come up for most new players, before running to the discord about your issue, please review this FAQ for some of the more common issues.
 
 ### I can't find X card, am I missing an update?
 
