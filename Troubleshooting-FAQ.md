@@ -1,5 +1,14 @@
 This is a list of basic questions that come up for most new players, before running to the discord about your issue, please review this FAQ for some of the more common issues.
 
+### I can't find X card, am I missing an update?
+
+You're probably looking for newer cards that were just (in last 6 months) released, and you've probably downloaded the "release" version of forge, which can be also 6 months old. Forge's releases are few and far between, but a "decent" stable point. It's recommended if you want new cards, and the most recent features, grab the snapshot version. If you don't feel comfortable with the daily requests for updates from snaps, you should wait for the next "release" or just ignore the update request. 
+
+- **Check the downloads section for download links to the snapshots**; [Home/Downloads](wiki#downloads)
+- **Wait** until the next release, I guess?
+  - No, you can't get new cards in an old release... that's what the snaps are for.
+
+
 ### My screen is zoomed in I can't read anything, how can I fix this?
 
 The newer versions of java "support" OS hi-dpi scaling suggestions, typically this is seen if you run on a 4K screen, and this scaling probably not set right for your display and comfort levels. You have three options;
