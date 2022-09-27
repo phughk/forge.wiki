@@ -8,6 +8,14 @@ The newer versions of java "support" OS hi-dpi scaling suggestions, typically th
 - **Disable scaling using compatibility mode**; right click on the executable and open the properties, go to compatibility mode, and disable hi-dpi support.
 - **Disable scaling using java command line argument**; in the .bat, .sh, or .command file you run (depending on your system), you can modify the line that starts with `java` and add `-Dsun.java2d.ddscale=false` to disable scaling at the java interpreter level.
 
+### I've screwed up my layouts, I can't see X panel. How do I fix?
+
+Layouts are finicky, we know, and can get screwed up pretty easily. You have two options, if the first doesn't work, you'll need to take the more drastic approach of the second;
+
+- **Reset layouts button in settings**; there is a button in the settings to reset the layouts of the deck editor, and the play fields respectively.
+- **Delete the layouts XML files manually**; in the user data folder, the layout XMLs can be found and deleted, this should be what the reset layouts button does above.
+- **Move/Delete the user data settings for layouts**; sometimes the layouts get screwed up to where the reset doesn't work (or it messed up some other portion of the forge display), the easiest way is to quit forge, rename the user data folder, and restart forge. Then copy any game files you need over to the new user data folder forge created.
+
 
 ### Another question...
 
