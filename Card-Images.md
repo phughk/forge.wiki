@@ -21,7 +21,7 @@ You have multiple options for downloading the card images in forge, and for now 
 - This is using the standard "Super LQ" rescaled images provided by Kevlahnota. This also downloads 1 image per card of the same name (to the /pics/cards directory), and will not care what "set" or edition they are from.
 
 **Low Quality Sets Download - Button**
-- If you're coming here for **all the images** this is what you want to use in forge, but please use a bulk download source instead (see below.)
+- If you're coming here for **all the images** this is what you want to use in forge, but please use a bulk download source instead (see below) or before using this one too keep updating your image cache.
 - This is using the standard "Super LQ" rescaled images as above, but downloads every image for every "set" or edition (as set subdirectories to the /pics/cards). This will take an extremely long time, even on fast networks. Due to card image download timing limits.
 
 ## In Forge Auto Download:
