@@ -112,10 +112,10 @@ black dragon2.fullborder.jpg
 
 **Forcing an Alternate:**
 
-Renaming and creating a second of an existing card will not work, for example creating two "Burning hands";
+Renaming and creating a second of an existing card **will not work**, for example creating two "Burning hands" which does not have alternate art;
 ```
 burning hands1.fullborder.jpg
 burning hands2.fullborder.jpg
 ```
-Forge will not see either. Similarly adding a 3rd black dragon `black dragon3.fullborder.jpg` will not work either.
+Forge will not see either of those, and will probably download `burning hands.fullborder.jpg` for you. Similarly adding a 3rd black dragon `black dragon3.fullborder.jpg` will **not** work either.
 
