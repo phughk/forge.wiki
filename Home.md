@@ -7,9 +7,11 @@ Forge is open source software released under the GNU Public License.
 On the right sidebar you will find the most common topics.
 
 # Support
-[Join the Discord](https://discord.gg/JqjchUw9f5)!
+[Basic Troubleshooting](Troubleshooting-FAQ) - Check here first.
 
-Check the sidebar for the FAQ!
+[Join the Discord](https://discord.gg/JqjchUw9f5)! - We're happy to help you get going.
+
+[Other Frequently Asked Questions](Frequently-Asked-Questions) - For more advanced questions about forge mechanics and gameplay.
 
 # Adventure Mode
 Forge now has an Adventure Mode, along with the Classic deckbuilding and match game modes with AI.
