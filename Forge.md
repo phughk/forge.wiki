@@ -1,19 +1,54 @@
-### About Forge
+# Downloads
+* Select the most recent version here for full releases
+  * [Full Release For Desktop](https://releases.cardforge.org/forge/forge-gui-desktop/)
+  * [Full Release For Android](https://releases.cardforge.org/forge/forge-gui-android/)
+* For bleeding edge snapshots that may contain more bugs (**but definitely gets newest cards faster**)
+  * [Snapshots](https://downloads.cardforge.org/dailysnapshots/)
+    * These are **NOT** automatically released, they are **NOT** daily. (Despite what the folder is named.) 
+    * Snapshots are triggered manually, and provided when the dev team has time.
+* Auto Update
+  * Using Auto update, for Android snapshots also see [this](https://www.slightlymagic.net/forum/viewtopic.php?f=26&t=30269) forum post
 
-Forge is an implementation of the Magic: the Gathering card game with rules enforcement. Up to 8 players are supported, with control of each assigned to human or AI control. Player decks can be imported, user-created with the Deck Editor, or automatically generated. Over 99% (and counting) of all cards in Magic's existence are available, with the missing ones mostly being pointless to implement in the context (e. g. the notorious Chaos Orb). That's more than the official Magic Online! For a complete list of unimplemented cards, either check the most recent release topic on the forums or use the "Audit Card and Image Data" check from "Content Downloaders" menu.
+# Java Requirement
 
-Forge creates a unique experience by combining this enormous card library with some RPG elements in [**Quest mode**](https://www.slightlymagic.net/forum/viewtopic.php?f=26&t=9258) (comparable to the Shandalar) on the desktop version and **Planar Conquest** on the mobile version. Forge also features a wide variety of puzzles. For details on all features, see the MANUAL.txt in your game folder.
+Forge Requires JAVA, please make sure you have Java installed on your machine prior to attempting to run. You're free to choose either, some newer java features are not available in JRE 8, but does not affect the game or performance. "Its just a number, it doesn't mean it's better."
 
-Currently, Forge functions best in Human vs. AI matches. Playing against another human player over the Internet with Online Multiplayer mode is functional, but may still result in gameplay errors. See the Network Play section of this wiki.
+* Java Runtime Environment 8 (JRE8) Oracle recommends JRE 8 for consumers, and can be downloaded here;
+  - Download - [https://www.java.com/download/ie_manual.jsp](https://www.java.com/download/ie_manual.jsp)
+* Java Standard Edition (SE) 17, 19 or higher's Runtime Environment; is NOT for "consumers" and can only be acquired through the Standard Edition Development Kit (JDK) or the OpenJDK. Continued development provides new features in those editions, therefore you need the Java Development Kit to have those newer editions;
+  - Download - [https://jdk.java.net/](https://jdk.java.net/)
+  - Source Code - [https://github.com/openjdk/jdk/](https://github.com/openjdk/jdk/)
 
-You can always download the latest release here:
-  - <https://releases.cardforge.org/forge/forge-gui-desktop/>
+# Install and Run
 
-  - [Forge forums](https://www.slightlymagic.net/forum/viewforum.php?f=26)
+Forge requires Java to run.
 
-  - Using Auto update, for Android snapshots also see [this](https://www.slightlymagic.net/forum/viewtopic.php?f=26&t=30269) forum post
+Pro Tip: Don't mix _release_ and _snapshot_ downloads. Download and unpack snapshots to their own folder!
 
-### Requirements
+* Desktop Windows:
+  * Unpack "forge..SNAPSHOT.tar.**bz2**" with any unpacking/unzipping app (e.g. 7-zip, winrar, etc) 
+    * You'll end up with "forge....SNAPSHOT.**tar**".
+  * Unpack that ".tar" file once more into its own folder. 
+  * Run Forge app/exe
+* Desktop Linux/Mac:
+  * Unpack "forge..SNAPSHOT.**tar.bz2**" with any unpacking app. (Check your package repository, or app store.)
+    * You'll probably end up with just a folder, and fully extracted.
+    * If you do end up with a ".tar" file, unpack that file also into it's own folder.
+  * Run Forge script; 
+    * Linux: Run the ".sh" file in a terminal (double clicking might work.)
+    * MacOS/OSX: Run the ".command" file by double clicking in Finder, or run from the terminal.
+       * If the command file doesn't appear to do anything, you'll need to [modify the permissions to be executable.](https://support.apple.com/guide/terminal/make-a-file-executable-apdd100908f-06b3-4e63-8a87-32e71241bab4/mac) (This is a temporary bug in the build process.)
+* Android:
+  * Sideload/Install "forge...apk"
+  * Run Forge
+
+## Play Adventure Mode on Desktop
+
+* Run the Adventure Mode EXE or Script in the Folder you extracted.
+* The game will start with an option for Adventure or Classic Mobile UI.
+* Android or Mobile builds will always start with the Adventure Mode or Mobile UI.
+
+# System Requirements and Details
 
 Since Forge is written in Java, it is compatible on any Operating System
 that can run the Java Runtime Environment. As of version 1.5.65, the
@@ -47,93 +82,12 @@ the **forge.exe** file. People using Apple's Mac OS X should use the Mac
 OS version and double click the Forge.app file. People using one of the
 other \*nix OS should double click the **forge.sh** file.
 
-### Running Forge
 
-1.  Download the file from one of the locations above
-2.  Extract the contents into a directory
-3.  Double-click the launcher script for your computer's OS
-
-#### What if double-clicking doesn’t work?
+# What if double-clicking doesn’t work?
 
 Sometimes double-clicking will open the jar file in a different program.
 In Windows, you may need to right-click and open the properties to
 change the launching program to Java. This might be different in OSX or
 Linux systems.
 
-### Forge Developers
-
-The original programmer can be found at http://mtgrares.blogspot.com. A while
-back he open sourced the project and let the other developers improve it
-to their heart's content. He's taken a hands off approach for some time
-now, but still talks about it on his blog linked above.
-
-At this time, there are many developers who help in different stages of
-the game. Some of us work on the infrastructure of the program, others
-work on creating new abilities and cards that use them, but there is a
-lot of behind the scenes action going on. For each release, it is common
-for the release developer to give a shout out for those that helped
-specifically for that version. Feel free to give kudos there.
-
-### Development Reports
-
-These reports are automatically generated by Maven
-
-  - [Home Page](http://cardforge.org/releases/site/index.html)
-
-<!-- end list -->
-
-  - [ChangeLog](http://cardforge.org/releases/site/changelog.html)
-
-<!-- end list -->
-
-  - [CheckStyle](http://cardforge.org/releases/site/checkstyle.html)
-
-<!-- end list -->
-
-  - [Test Code
-    Coverage](http://cardforge.org/releases/site/cobertura/index.html)
-
-<!-- end list -->
-
-  - [CPD](http://cardforge.org/releases/site/cpd.html)
-
-<!-- end list -->
-
-  - [Developer
-    Activity](http://cardforge.org/releases/site/dev-activity.html)
-
-<!-- end list -->
-
-  - [File
-    Activity](http://cardforge.org/releases/site/file-activity.html)
-
-<!-- end list -->
-
-  - [FindBugs](http://cardforge.org/releases/site/findbugs.html)
-
-<!-- end list -->
-
-  - [JavaDocs](http://cardforge.org/releases/site/apidocs/index.html)
-
-<!-- end list -->
-
-  - [PMD](http://cardforge.org/releases/site/pmd.html)
-
-<!-- end list -->
-
-  - [Source Code
-    Cross-Referenced](http://cardforge.org/releases/site/xref/index.html)
-
-<!-- end list -->
-
-  - [Unit Test
-    Report](http://cardforge.org/releases/site/surefire-report.html)
-
-<!-- end list -->
-
-  - [TODOs](http://cardforge.org/releases/site/taglist.html)
-
-<!-- end list -->
-
-  - [Test
-    Source](http://cardforge.org/releases/site/xref-test/index.html)
+Check the [troubleshooting page.](Troubleshooting-FAQ)
