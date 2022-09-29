@@ -33,10 +33,11 @@ Adventure is baked into the Android/Mobile release of Forge, and as a separate e
 
 Forge Requires JAVA, please make sure you have Java installed on your machine prior to attempting to run. You're free to choose either, some newer java features are not available in JRE 8, but does not affect the game or performance. "Its just a number, it doesn't mean it's better."
 
-* Oracle recommends Java Release Edition (JRE) 8, and can be downloaded here;
+* Java Runtime Environment 8 (JRE8) Oracle recommends JRE 8, and can be downloaded here;
   - [https://www.java.com/download/ie_manual.jsp](https://www.java.com/download/ie_manual.jsp)
-* Java 17, 19 or higher is NOT for consumers and can only be acquired through the Development Kit (JDK). Continued development provides new features in those editions, therefore you need the Development Kit to run those newer versions, however they are "not" releases (it's a legal/licensing issue, they've been forced into because of Google/Android);
+* Java Standard Edition 17, 19 or higher (JSE); is NOT for consumers and can only be acquired through the Development Kit (JDK) or the OpenJDK. Continued development provides new features in those editions, therefore you need the Development Kit to run those newer versions, however they are "not" releases (it's a legal/licensing issue, they've been forced into because of Google/Android);
   - [https://jdk.java.net/](https://jdk.java.net/)
+  - [https://github.com/openjdk/jdk/](https://github.com/openjdk/jdk/)
 
 # Install and Run
 
