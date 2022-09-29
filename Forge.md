@@ -7,7 +7,7 @@
     * These are **NOT** automatically released, they are **NOT** daily. (Despite what the folder is named.) 
     * Snapshots are triggered manually, and provided when the dev team has time.
 * Auto Update
-  * Using Auto update, for Android snapshots also see [this](https://www.slightlymagic.net/forum/viewtopic.php?f=26&t=30269) forum post
+  * Using Auto update for Android snapshots; see [this forum post.](https://www.slightlymagic.net/forum/viewtopic.php?f=26&t=30269) 
 
 # Java Requirement
 
