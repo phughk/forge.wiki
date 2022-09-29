@@ -48,7 +48,7 @@ Pro Tip: Don't mix _release_ and _snapshot_ downloads. Download and unpack snaps
 * The game will start with an option for Adventure or Classic Mobile UI.
 * Android or Mobile builds will always start with the Adventure Mode or Mobile UI.
 
-# System Requirements and Details
+# System Requirements and Historic Details
 
 Since Forge is written in Java, it is compatible on any Operating System
 that can run the Java Runtime Environment. As of version 1.5.65, the
