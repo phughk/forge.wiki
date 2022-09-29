@@ -1,5 +1,5 @@
 ### [Forge Wiki Home](Home)
-- [User Guide](Forge)
+- [User Guide](User-Guide)
   - [FAQ](Frequently-Asked-Questions)
   - [Troubleshooting](Troubleshooting-FAQ)
   - [AI](ai)
