@@ -29,7 +29,15 @@ Adventure is baked into the Android/Mobile release of Forge, and as a separate e
     * These are **NOT** automatically released, they are **NOT** daily. (Despite what the folder is named.) 
     * Snapshots are triggered manually, and provided when the dev team has time.
 
+Forge Requires JAVA, please make sure you have Java installed on your machine prior to attempting to run. You're free to choose either, some newer java features are not available in JRE 8, but does not affect your game play.
+* Oracle recommends Java Release Edition 8, and can be downloaded here;
+  - [https://www.java.com/download/ie_manual.jsp](https://www.java.com/download/ie_manual.jsp)
+* Java 17, 19 or higher is NOT for consumers, but continued development uses new features in those editions, therefore you need the Development Kit (JDK) to run those newer versions, however they are "not" releases (it's a legal/licensing issue, they've been forced into because of Google/Android);
+  - [https://jdk.java.net/](https://jdk.java.net/)
+
 # Install and Run
+
+Forge requires Java to run.
 
 Pro Tip: Don't mix _release_ and _snapshot_ downloads. Download and unpack snapshots to their own folder!
 
