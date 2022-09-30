@@ -15,7 +15,7 @@ Forge Requires JAVA, please make sure you have Java installed on your machine pr
 
 * **Java Runtime Environment 8 (JRE8)**; Oracle recommends JRE8 for consumers, and can be downloaded here
   - Download - [https://www.java.com/download/ie_manual.jsp](https://www.java.com/download/ie_manual.jsp)
-* **Java Standard Edition (SE) 17, 19 or higher's Runtime Environment**; is NOT for "consumers", and can be acquired through the Standard Edition Development Kit (JDK) or the OpenJDK. Continued development provides new features in those editions, therefore you need the Java Development Kit to have those newer editions;
+* **Java Standard Edition (SE) 17, 19 or higher's Runtime Environment**; is "not for consumers", and can be acquired through the Standard Edition Development Kit (JDK) or the OpenJDK. Continued development provides new features in those editions, therefore you need the Java Development Kit to have those newer editions;
   - Download - [https://jdk.java.net/](https://jdk.java.net/)
   - Source Code - [https://github.com/openjdk/jdk/](https://github.com/openjdk/jdk/)
 
