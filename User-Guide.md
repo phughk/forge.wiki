@@ -3,7 +3,7 @@
   * [Full Release For Desktop](https://releases.cardforge.org/forge/forge-gui-desktop/)
   * [Full Release For Android](https://releases.cardforge.org/forge/forge-gui-android/)
 * For bleeding edge snapshots, which may contain more bugs, bug fixes, **and definitely gets newest cards faster**;
-  * [Snapshots](https://downloads.cardforge.org/dailysnapshots/)
+  * [Snapshots for All](https://downloads.cardforge.org/dailysnapshots/)
     * Note: These are **NOT** automatically released, they are **NOT** daily. (Despite what the folder is named.) 
     * Snapshots are triggered manually, and provided when the dev team has time.
 * Auto Update
