@@ -1,12 +1,12 @@
 # Downloads
 * Snapshots, may contain more bugs, bug fixes, **and definitely gets newest cards faster** and newer features;
-  * Notes:
+  * READ THESE NOTES BEFORE DOWNLOADING:
     * **Please use snapshots for Adventure Mode!**
     * Note: These are **NOT** automatically released, they are **NOT** daily. (Despite what the folder is named.) 
     * Snapshots are triggered manually, and provided when the dev team has time.
   * [Snapshots for All](https://downloads.cardforge.org/dailysnapshots/)
 * Find the most recent version here of full releases;
-  * Notes: 
+  * READ THESE NOTES BEFORE DOWNLOADING: 
     - **Adventure Mode is REALLY Premature in the release.** 
     - "Releases" are really intended for 99% cards implemented are working and stable. 
     - (Unless you're playing in some kind of Forge tournament, you probably want a snapshot!)
