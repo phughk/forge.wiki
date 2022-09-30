@@ -11,7 +11,7 @@
 
 # Java Requirement
 
-Forge Requires JAVA, please make sure you have Java installed on your machine prior to attempting to run. You're free to choose either, some newer java features are not available in JRE 8, but does not affect the game or performance. "Its just a number, it doesn't mean it's better."
+**Forge Requires Java** to run, please make sure you have Java installed on your machine prior to attempting to run. You're free to choose either version, some newer 'java features' are not available in JRE8, but it does not affect the game play or performance. "Its just a number, it doesn't mean it's better."
 
 * **Java Runtime Environment 8 (JRE8)**; Oracle recommends JRE8 for consumers, and can be downloaded here
   - Download - [https://www.java.com/download/ie_manual.jsp](https://www.java.com/download/ie_manual.jsp)
