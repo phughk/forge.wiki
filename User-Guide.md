@@ -1,12 +1,12 @@
 # Downloads
-* **Snapshots**;
+## **Snapshots**;
   * READ THESE NOTES BEFORE DOWNLOADING SNAPSHOTS:
     * **Please use snapshots for Adventure Mode!**
     * May contain more bugs, bug fixes, **definitely gets newest cards faster** and newer features.
     * They are **NOT** automatically released, and they are **NOT** daily. (Despite what the folder is named.) 
     * Snapshots are triggered manually, and provided when the dev team has time.
   * [Snapshots for All](https://downloads.cardforge.org/dailysnapshots/)
-* **Releases**, find the most recent version here of full releases;
+## **Releases**, find the most recent version here of full releases;
   * READ THESE NOTES BEFORE DOWNLOADING RELEASES: 
     - **Adventure Mode is REALLY Premature in the release.** 
     - "Releases" are really intended for 99% cards implemented are working and stable. 
@@ -14,7 +14,7 @@
     - If something isn't working, try the snapshot before asking! (It's probably fixed.)
   * [Full Release For Desktop](https://releases.cardforge.org/forge/forge-gui-desktop/)
   * [Full Release For Android](https://releases.cardforge.org/forge/forge-gui-android/)
-* **Auto Update**
+## **Auto Update**
   * Using Auto update for Android snapshots; see [this forum post.](https://www.slightlymagic.net/forum/viewtopic.php?f=26&t=30269) 
 
 # Java Requirement
