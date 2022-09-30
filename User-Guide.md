@@ -66,8 +66,7 @@ This program works best with a screen resolution of **1024 by 768** or
 better. Forge can now have it's window minimized to **800 by 600**
 pixels but this may make the display area cramped and possibly limit
 your ability to play. (This means Forge may not compatible with some
-netbook computers.) If you don't have Java installed, [download the
-JRE](http://www.java.com/getjava).
+netbook computers.)
 
 The memory requirements for Forge have fluctuated over time. The default
 setting on your computer for the java heap space may not be enough to
