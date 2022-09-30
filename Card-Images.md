@@ -16,16 +16,16 @@ You have multiple options for downloading the card images in forge, and for now 
 
 **High Quality Download - Button**
 - This is a large image file type that isn't terribly useful, it's not just high quality but it's just large and a memory hog. _Low Quality has been remastered and has high visual fidelity and resolution._ 
-- This downloads 1 image per card of the same name (to the /pics/cards directory), and will not care what "set" or edition they are from.
+- This downloads 1 image per card of the same name (to the /pics/cards directory) as a generic card, and will not care what "set" or edition they are from.
 
 **Low Quality Download - Button**
 - This is using the standard "Super LQ" rescaled images provided by Kevlahnota. 
-- This also downloads 1 image per card of the same name (to the /pics/cards directory), and will not care what "set" or edition they are from.
+- This also downloads 1 image per card of the same name (to the /pics/cards directory) as a generic card, and will not care what "set" or edition they are from.
 
 **Low Quality Sets Download - Button**
-- If you're coming here for **all the images** this is what you want to use in forge, but please use a bulk download source instead (see below) or before using this one too keep updating your image cache.
-- This is using the standard "Super LQ" rescaled images as above, but downloads every image for every "set" or edition (as set subdirectories to the /pics/cards). 
-- This will take an extremely long time, even on fast networks. Due to card image download timing limits and large number of card images.
+- If you're looking for **all the images** this is what you want to use in forge, but please use a bulk download source instead (see below) or prior to using this one, to keep your image cache up to date.
+- This is using the standard "Super LQ" rescaled images as above, but downloads every image for every "set" or edition (as subdirectories, labeled by their set code, in /pics/cards). 
+- This will take an extremely long time even on fast networks, due to card image download timing limits and large number of individual card images.
 
 ## In Forge Auto Download:
 
