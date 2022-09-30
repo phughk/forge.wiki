@@ -46,7 +46,10 @@ Pro Tip: Don't mix _release_ and _snapshot_ downloads. Download and unpack snaps
 
 * Run the Adventure Mode EXE or Script in the Folder you extracted.
 * The game will start with an option for Adventure or Classic Mobile UI.
-* Android or Mobile builds will always start with the Adventure Mode or Mobile UI.
+* Android/Mobile builds are built as the Adventure Mode or Mobile UI and nothing special is needed.
+  - If adventure mode option does not show up;
+    - check you're up to date with your verion.
+    - check in the settings that the "Selector Mode" is set to `Default`
 
 # System Requirements and Historic Details
 
