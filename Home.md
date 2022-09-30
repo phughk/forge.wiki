@@ -17,13 +17,16 @@ Adventure mode is a work-in-progress game mode where you explore the ever-changi
 
 Adventure is baked into the Android/Mobile release of Forge, and as a separate executable already provided in the Desktop release package.
 
+# Download and Install
+
+Please see the [User Guide.](User-Guide)
+
 # Support
 [Basic Troubleshooting](Troubleshooting-FAQ) - Check here first.
 
 [Join the Discord](https://discord.gg/JqjchUw9f5)! - We're happy to help you get going.
 
 [Other Frequently Asked Questions](Frequently-Asked-Questions) - For more advanced questions about forge mechanics and gameplay.
-
 
 # Forge Developers
 
