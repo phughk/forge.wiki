@@ -10,7 +10,7 @@
   * READ THESE NOTES BEFORE DOWNLOADING RELEASES: 
     - **Adventure Mode is REALLY Premature in the release.** 
     - "Releases" are really intended for 99% cards implemented are working and stable. 
-    - Unless you're playing in some kind of Forge tournament, you'll probably want a snapshot!
+    - Unless you're playing in some kind of Forge tournament, **you'll probably want a snapshot!**
     - If something isn't working, try the snapshot before asking! (It's probably fixed.)
   * [Full Release For Desktop](https://releases.cardforge.org/forge/forge-gui-desktop/)
   * [Full Release For Android](https://releases.cardforge.org/forge/forge-gui-android/)
