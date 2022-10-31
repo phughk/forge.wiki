@@ -87,7 +87,7 @@ If necessary browse to the JDK directory.
 
   * set the **Name** to: Forge
   * set the **Main class** to: forge.view.Main
-  * set the **VM options** to: -Xms768m -XX:+UseParallelGC -Dsun.java2d.xrender=false
+  * set the **VM options** to: -Xms768m -XX:+UseParallelGC -Dsun.java2d.xrender=false --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED --add-opens java.base/java.text=ALL-UNNAMED --add-opens java.desktop/java.awt.font=ALL-UNNAMED --add-opens java.base/jdk.internal.misc=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.base/java.nio=ALL-UNNAMED -Dio.netty.tryReflectionSetAccessible=true
   * set the **Working directory** to the *forge-gui-desktop* subfolder path
   * set **Use classpath of module** to: forge-gui-desktop
   * click **Debug**
