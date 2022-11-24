@@ -1,13 +1,13 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of Brother's War): 24 641
+Total number of unique cards in Forge (as of the release of Jumpstart 2022): 24 694
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
 | Standard | 1,617 | 11 | 99.3 % |
 | Modern | 16,740 | 11  | 99.9 % |
 | Historic (including Alchemy cards) | 7,471 | 13 | 99.8 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24.191 | 152 | 99.3 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24.142 | 150 | 99.3 % |
 
 ## Missing tournament legal cards
 
@@ -19,7 +19,7 @@ Total number of unique cards in Forge (as of the release of Brother's War): 24 6
 
 1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh) - This card has a unique effect where each opponent must attack with at least one creature each turn, creating problems with how valid attack declarations are handled in Forge
 
-### Unfinity (UNF) [99 Cards]
+### Unfinity (UNF) [97 Cards]
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code. 
 
@@ -50,7 +50,6 @@ Unfinity introduced around 125 new cards that are eternal-legal. Before we can i
 1. [Goblin Airbrusher](https://scryfall.com/card/unf/108/goblin-airbrusher) - Sticker
 1. [Minotaur de Force](https://scryfall.com/card/unf/114/minotaur-de-force) - Sticker
 1. [_____ _____ Rocketship](https://scryfall.com/card/unf/191/_____-_____-rocketship) - Sticker
-1. [Ticket Turbotubes](https://scryfall.com/card/unf/194/ticket-turbotubes) - Sticker
 1. [Ticketomaton](https://scryfall.com/card/unf/195/ticketomaton) - Sticker
 1. [Wicker Picker](https://scryfall.com/card/unf/196/wicker-picker) - Sticker
 1. [Tusk and Whiskers](https://scryfall.com/card/unf/182/tusk-and-whiskers) - Sticker
@@ -63,7 +62,6 @@ Unfinity introduced around 125 new cards that are eternal-legal. Before we can i
 1. [Sword-Swallowing Seraph](https://scryfall.com/card/unf/30/sword-swallowing-seraph) - Sticker
 1. [Proficient Pyrodancer](https://scryfall.com/card/unf/120/proficient-pyrodancer) - Sticker
 1. [Wee Champion](https://scryfall.com/card/unf/127/wee-champion) - Sticker
-1. [Blorbian Buddy](https://scryfall.com/card/unf/131/blorbian-buddy) - Sticker
 1. [Chicken Troupe](https://scryfall.com/card/unf/133/chicken-troupe) - Sticker
 1. [Clandestine Chameleon](https://scryfall.com/card/unf/134/clandestine-chameleon) - Sticker
 1. [Done for the Day](https://scryfall.com/card/unf/136/done-for-the-day) - Sticker
