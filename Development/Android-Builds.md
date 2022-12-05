@@ -1,4 +1,4 @@
-The required versions of the toolchain are documented [here](https://git.cardforge.org/core-developers/forge/-/blob/master/forge-gui/COMPILE.txt).
+The required versions of the toolchain are documented [here](https://github.com/Card-Forge/forge/blob/master/forge-gui/COMPILE.txt).
 
 In order to build and sign the android release, you will need the `forge.keystore` file (which is not present in the repository).  This file will need to be placed in the `forge-gui-android` folder.  This file should **never** be committed to the repository.
 
