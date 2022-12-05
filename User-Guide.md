@@ -9,6 +9,7 @@
 * **Releases**;
   * READ THESE NOTES BEFORE DOWNLOADING RELEASES: 
     - **Adventure Mode is REALLY Premature in the release.** 
+    - Our release bot broke around our move to Github, and hasn't been fixed quite yet. Please use snapshots until we can automate it in GH.
     - "Releases" are really intended where "99% cards implemented are working and stable."
     - So unless you're playing in some kind of Forge tournament, **you'll probably want the snapshot!**
     - If something isn't working, try the snapshot before asking! (It's probably already been fixed.)
