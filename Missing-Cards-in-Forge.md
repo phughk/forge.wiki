@@ -1,13 +1,13 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of Jumpstart 2022): 24 694
+Total number of unique cards in Forge (as of the release of Alchemy Brother's War): 24 731
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 1,617 | 11 | 99.3 % |
-| Modern | 16,740 | 11  | 99.9 % |
-| Historic (including Alchemy cards) | 7,471 | 17 | 99.8 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24.142 | 153 | 99.3 % |
+| Standard | 1.617 | 11 | 99.3 % |
+| Modern | 16.740 | 11  | 99.9 % |
+| Historic (including Alchemy cards) | 7.768 | 17 | 99.8 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24.285 | 153 | 99.3 % |
 
 ## Missing tournament legal cards
 
@@ -18,10 +18,10 @@ Total number of unique cards in Forge (as of the release of Jumpstart 2022): 24 
 1. [Great Desert Hellion](https://scryfall.com/card/ybro/18/great-desert-hellion) - Intensity changes
 1. [Assemble the Team](https://scryfall.com/card/ybro/17/assemble-the-team) - Search top third of your library
 
-
 ### Jumpstart 2022 (J22) [1 Card]
 
 1. [Agrus Kos, Eternal Soldier](https://scryfall.com/card/j22/1/agrus-kos-eternal-soldier)
+2. [Ogre Battlecaster](https://scryfall.com/card/j22/36/ogre-battlecaster)
 
 ### Transformers (BOT) [1 Card]
 
