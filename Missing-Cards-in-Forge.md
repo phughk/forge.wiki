@@ -19,7 +19,7 @@ Total number of unique cards in Forge (as of the release of Jumpstart 2022): 24 
 1. [Assemble the Team](https://scryfall.com/card/ybro/17/assemble-the-team) - Search top third of your library
 
 
-### Jumpstart 2022 (J22) [3 Cards]
+### Jumpstart 2022 (J22) [1 Card]
 
 1. [Agrus Kos, Eternal Soldier](https://scryfall.com/card/j22/1/agrus-kos-eternal-soldier)
 
