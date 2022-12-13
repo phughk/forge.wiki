@@ -18,7 +18,7 @@ Total number of unique cards in Forge (as of the release of Alchemy Brother's Wa
 1. [Great Desert Hellion](https://scryfall.com/card/ybro/18/great-desert-hellion) - Intensity changes
 1. [Assemble the Team](https://scryfall.com/card/ybro/17/assemble-the-team) - Search top third of your library
 
-### Jumpstart 2022 (J22) [1 Card]
+### Jumpstart 2022 (J22) [2 Cards]
 
 1. [Agrus Kos, Eternal Soldier](https://scryfall.com/card/j22/1/agrus-kos-eternal-soldier)
 2. [Ogre Battlecaster](https://scryfall.com/card/j22/36/ogre-battlecaster)
