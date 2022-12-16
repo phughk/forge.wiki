@@ -205,11 +205,11 @@ Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy 
 1. [PH21 Byode, Inverse Sun](https://scryfall.com/card/ph21/3/byode-inverse-sun) - Needs to assign tags to cards regarding Universes beyond.
 1. [PH20 Mountain Mover](https://scryfall.com/card/ph20/3/the-secret-lair) - "Put underneath" isn't really a thing in the rules ... Though this can be made to work
 1. [PH20 The Secret Lair](https://scryfall.com/card/ph20/3/the-secret-lair)The Secret Lair (PH20) - What's the secret word ? 
-1. [PH19 Collectigull] (https://scryfall.com/card/ph19/1/collectigull-only-the-best) - "Booster fun"
-1. [PH19 Keeper of the Secret Lair] (https://scryfall.com/card/ph19/2/keeper-of-the-secret-lair) - Needs to assign tags to cards regarding Secret Lair.
-1. [PH19 Champions of Archery] (https://scryfall.com/card/ph19/4/champions-of-archery-join-the-group) - "Becomes Commander"
-1. [PH19 Myntasha, Honored One] (https://scryfall.com/card/ph19/5/myntasha-honored-one) - "Booster Cascade"
-1. [PH19 Fabled Path of Searo Point] (https://scryfall.com/card/ph19/7/fabled-path-of-searo-point) - Generic Landwalk
+1. [PH19 Collectigull](https://scryfall.com/card/ph19/1/collectigull-only-the-best) - "Booster fun"
+1. [PH19 Keeper of the Secret Lair](https://scryfall.com/card/ph19/2/keeper-of-the-secret-lair) - Needs to assign tags to cards regarding Secret Lair.
+1. [PH19 Champions of Archery](https://scryfall.com/card/ph19/4/champions-of-archery-join-the-group) - "Becomes Commander"
+1. [PH19 Myntasha, Honored One] https://scryfall.com/card/ph19/5/myntasha-honored-one) - "Booster Cascade"
+1. [PH19 Fabled Path of Searo Point](https://scryfall.com/card/ph19/7/fabled-path-of-searo-point) - Generic Landwalk
 1. [PH18 Optimus Prime, Inspiring Leader](https://scryfall.com/card/ph18/2/optimus-prime-inspiring-leader) - Backside isn't a Magic card
 1. [PH18 Sol, Advocate Eternal](https://scryfall.com/card/ph18/3/sol-advocate-eternal) - "Legendary partner" 
 1. [HHO Gifts Given](https://scryfall.com/card/hho/7/gifts-given) - Search opponent library
