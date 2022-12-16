@@ -6,22 +6,14 @@ Total number of unique cards in Forge (as of the release of Alchemy Brother's Wa
 | --------------- | --------------- | --------------- | --------------- |
 | Standard | 1.617 | 11 | 99.3 % |
 | Modern | 16.740 | 11  | 99.9 % |
-| Historic (including Alchemy cards) | 7.768 | 17 | 99.8 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24.285 | 153 | 99.3 % |
+| Historic (including Alchemy cards) | 7.768 | 14 | 99.8 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24.285 | 151 | 99.3 % |
 
 ## Missing tournament legal cards
 
-### Alchemy: The Brothers' War (YBRO) [4 Cards]
+### Alchemy: The Brothers' War (YBRO) [1 Card]
 
-1. [Yotian Courier](https://scryfall.com/card/ybro/23/yotian-courier) - choose one that wasn't chosen during your last combat
-1. [By Elspeth's Command](https://scryfall.com/card/ybro/1/by-elspeths-command) - choose one that wasn't chosen during your last combat
 1. [Great Desert Hellion](https://scryfall.com/card/ybro/18/great-desert-hellion) - Intensity changes
-1. [Assemble the Team](https://scryfall.com/card/ybro/17/assemble-the-team) - Search top third of your library
-
-### Jumpstart 2022 (J22) [2 Cards]
-
-1. [Agrus Kos, Eternal Soldier](https://scryfall.com/card/j22/1/agrus-kos-eternal-soldier)
-2. [Ogre Battlecaster](https://scryfall.com/card/j22/36/ogre-battlecaster)
 
 ### Transformers (BOT) [1 Card]
 
@@ -200,8 +192,47 @@ Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy 
 1. [Cogwork Librarian](https://scryfall.com/card/cns/58/cogwork-librarian) - Meta-Draft
 1. [Cogwork Spy](https://scryfall.com/card/cns/59/cogwork-spy) - Meta-Draft
 1. [Cogwork Tracker](https://scryfall.com/card/cns/60/cogwork-tracker) - Meta-Draft
-1. [Deal Broker](https://scryfall.com/card/cns/61/deal-broker) - Meta-Draft
+1. [Deal Broker](https ://scryfall.com/card/cns/61/deal-broker) - Meta-Draft
 1. [Lore Seeker](https://scryfall.com/card/cns/62/lore-seeker) - Meta-Draft
 1. [Lurking Automaton](https://scryfall.com/card/cns/63/lurking-automaton) - Meta-Draft
 1. [Paliano, the High City](https://scryfall.com/card/cns/65/paliano-the-high-city) - Meta-Draft
 1. [Whispergear Sneak](https://scryfall.com/card/cns/64/whispergear-sneak) - Meta-Draft
+
+## Missing non-tournament legal cards (Unsets ect) 
+
+### Heroes of the Realms & Celebration cards
+
+[PH21 Byode, Inverse Sun] (https://scryfall.com/card/ph21/3/byode-inverse-sun) - Needs to assign tags to cards regarding Universes beyond.
+[PH20 Mountain Mover](https://scryfall.com/card/ph20/3/the-secret-lair) - "Put underneath" isn't really a thing in the rules ... Though this can be made to work
+[PH20 The Secret Lair](https://scryfall.com/card/ph20/3/the-secret-lair)The Secret Lair (PH20) - What's the secret word ? 
+[PH19 Collectigull] (https://scryfall.com/card/ph19/1/collectigull-only-the-best) - "Booster fun"
+[PH19 Keeper of the Secret Lair] (https://scryfall.com/card/ph19/2/keeper-of-the-secret-lair) - Needs to assign tags to cards regarding Secret Lair.
+[PH19 Champions of Archery] (https://scryfall.com/card/ph19/4/champions-of-archery-join-the-group) - "Becomes Commander"
+[PH19 Myntasha, Honored One] (https://scryfall.com/card/ph19/5/myntasha-honored-one) - "Booster Cascade"
+[PH19 Fabled Path of Searo Point] (https://scryfall.com/card/ph19/7/fabled-path-of-searo-point) - Generic Landwalk
+[PH18 Optimus Prime, Inspiring Leader](https://scryfall.com/card/ph18/2/optimus-prime-inspiring-leader) - Backside isn't a Magic card
+[PH18 Sol, Advocate Eternal](https://scryfall.com/card/ph18/3/sol-advocate-eternal) - "Legendary partner" 
+[HHO Gifts Given](https://scryfall.com/card/hho/7/gifts-given) - Search opponent library
+[HHO Evil Presents](https://scryfall.com/card/hho/8/evil-presents) - Attacks opponent
+[HHO Snow Mercy](https://scryfall.com/card/hho/10/snow-mercy) - Should be possible
+[HHO Yule Ooze](https://scryfall.com/card/hho/11/yule-ooze) - "Eat some food" (maybe Sacrifice a food token ?)
+[HHO Naughty // Nice](https://scryfall.com/card/hho/12/naughty-nice) - Search opponent library
+[HHO Stocking Tiger](https://scryfall.com/card/hho/13/stocking-tiger) - Open booster
+[HHO Mishra's Toy Workshop](https://scryfall.com/card/hho/14/mishras-toy-workshop) - spend only for abilities that put tokens
+[HHO Goblin Sleigh Ride](https://scryfall.com/card/hho/15/goblin-sleigh-ride) - physical action
+[HHO Thopter Pie Network](https://scryfall.com/card/hho/16/thopter-pie-network) - if You're eating
+[HHO Some Disassembly Required](https://scryfall.com/card/hho/17/some-disassembly-required) - Distribute keyword (should be possible with a repeat effect for all keywords ?)
+[HHO Bog Humbugs](https://scryfall.com/card/hho/18/bog-humbugs)Bog Humbugs (HHO) - Fysical action
+[HHO Decorated Knight // Present Arms](https://scryfall.com/card/hho/19/decorated-knight-present-arms) - Exchange Library
+[HHO Topdeck the Halls](https://scryfall.com/card/hho/20/topdeck-the-halls) - Decorated cards
+[HHO Last-Minute Chopping](https://scryfall.com/card/hho/21/last-minute-chopping)  Physical Action
+[HHO Chaos Wrap](https://scryfall.com/card/hho/22/chaos-wrap) - "Wrap a card"
+
+
+
+
+
+
+
+
+
