@@ -208,7 +208,7 @@ Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy 
 1. [PH19 Collectigull](https://scryfall.com/card/ph19/1/collectigull-only-the-best) - "Booster fun"
 1. [PH19 Keeper of the Secret Lair](https://scryfall.com/card/ph19/2/keeper-of-the-secret-lair) - Needs to assign tags to cards regarding Secret Lair.
 1. [PH19 Champions of Archery](https://scryfall.com/card/ph19/4/champions-of-archery-join-the-group) - "Becomes Commander"
-1. [PH19 Myntasha, Honored One] https://scryfall.com/card/ph19/5/myntasha-honored-one) - "Booster Cascade"
+1. [PH19 Myntasha, Honored One](https://scryfall.com/card/ph19/5/myntasha-honored-one) - "Booster Cascade"
 1. [PH19 Fabled Path of Searo Point](https://scryfall.com/card/ph19/7/fabled-path-of-searo-point) - Generic Landwalk
 1. [PH18 Optimus Prime, Inspiring Leader](https://scryfall.com/card/ph18/2/optimus-prime-inspiring-leader) - Backside isn't a Magic card
 1. [PH18 Sol, Advocate Eternal](https://scryfall.com/card/ph18/3/sol-advocate-eternal) - "Legendary partner" 
