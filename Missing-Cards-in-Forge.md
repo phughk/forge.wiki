@@ -6,14 +6,10 @@ Total number of unique cards in Forge (as of the release of Alchemy Brother's Wa
 | --------------- | --------------- | --------------- | --------------- |
 | Standard | 1.617 | 11 | 99.3 % |
 | Modern | 16.740 | 11  | 99.9 % |
-| Historic (including Alchemy cards) | 7.768 | 14 | 99.8 % |
+| Historic (including Alchemy cards) | 7.768 | 13 | 99.8 % |
 | Vintage/Legacy/Commander (including banned & restricted cards)| 24.285 | 151 | 99.3 % |
 
 ## Missing tournament legal cards
-
-### Alchemy: The Brothers' War (YBRO) [1 Card]
-
-1. [Great Desert Hellion](https://scryfall.com/card/ybro/18/great-desert-hellion) - Intensity changes
 
 ### Transformers (BOT) [1 Card]
 
