@@ -27,6 +27,7 @@
   - [IntelliJ Setup](IntelliJ-setup)
   - [Android Builds](android-builds)
   - [Ownership](ownership)
+  - [Simulation AI](simai)
 
 - [Customization and Themes](Themes)
   - Skins
