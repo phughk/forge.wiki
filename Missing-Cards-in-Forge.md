@@ -4,10 +4,10 @@ Total number of unique cards in Forge (as of the release of Alchemy Brother's Wa
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 1.617 | 11 | 99.3 % |
-| Modern | 16.740 | 11  | 99.9 % |
-| Historic (including Alchemy cards) | 7.768 | 13 | 99.8 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24.285 | 151 | 99.3 % |
+| Standard | 1.617 | 0 | 100 % |
+| Modern | 16.740 | 0 | 100 % |
+| Historic (including Alchemy cards) | 7.768 | 1 | 99.9 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24.285 | 140 | 99.3 % |
 
 ## Missing tournament legal cards
 
@@ -121,24 +121,9 @@ Unfinity introduced around 125 new cards that are eternal-legal. Before we can i
 1. [Trash Bin](https://scryfall.com/card/unf/232a/trash-bin) - Attraction
 1. [Tunnel of Love](https://scryfall.com/card/unf/234a/tunnel-of-love) - Attraction
 
-### Alchemy Dominaria United (YDMU) [2 Cards]
+### Alchemy Dominaria United (YDMU) [1 Card]
 
 1. [Goblin Morale Sergeant](https://scryfall.com/card/ydmu/14/goblin-morale-sergeant) - Enlist
-1. [Benalish Knight-Counselor](https://scryfall.com/card/ydmu/1/benalish-knight-counselor) - Enlist
-
-### Dominaria United (DMU) & [11 Cards]
-
-1. [Argivian Cavalier](https://scryfall.com/card/dmu/4/argivian-cavalier) - Enlist
-1. [Balduvian Berserker](https://scryfall.com/card/dmu/116/balduvian-berserker) - Enlist
-1. [Barkweave Crusher](https://scryfall.com/card/dmu/154/barkweave-crusher) - Enlist
-1. [Benalish Faithbonder](https://scryfall.com/card/dmu/7/benalish-faithbonder) - Enlist
-1. [Coalition Skyknight](https://scryfall.com/card/dmu/14/coalition-skyknight) - Enlist
-1. [Coalition Warbrute](https://scryfall.com/card/dmu/118/coalition-warbrute) - Enlist
-1. [Guardian of New Benalia](https://scryfall.com/card/dmu/19/guardian-of-new-benalia) - Enlist
-1. [Hexbane Tortoise](https://scryfall.com/card/dmu/166/hexbane-tortoise) - Enlist
-1. [Keldon Flamesage](https://scryfall.com/card/dmu/135/keldon-flamesage) - Enlist
-1. [Linebreaker Baloth](https://scryfall.com/card/dmu/168/linebreaker-baloth) - Enlist
-1. [Yavimaya Steelcrusher](https://scryfall.com/card/dmu/152/yavimaya-steelcrusher) - Enlist
 
 ### Battlebond (BBD) (May 2018) [16 cards]
 
@@ -193,46 +178,3 @@ Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy 
 1. [Lurking Automaton](https://scryfall.com/card/cns/63/lurking-automaton) - Meta-Draft
 1. [Paliano, the High City](https://scryfall.com/card/cns/65/paliano-the-high-city) - Meta-Draft
 1. [Whispergear Sneak](https://scryfall.com/card/cns/64/whispergear-sneak) - Meta-Draft
-
-## Missing non-tournament legal cards (Unsets ect) 
-
-### Heroes of the Realm 2021
-
-1. [Byode, Inverse Sun](https://scryfall.com/card/ph21/3/byode-inverse-sun) - Needs to assign tags to cards regarding Universes beyond.
-
-### Heroes of the Realm 2020
-
-1. [The Secret Lair](https://scryfall.com/card/ph20/3/the-secret-lair)The Secret Lair (PH20) - What's the secret word ? 
-
-### Heroes of the Realm 2019
-
-1. [Collectigull](https://scryfall.com/card/ph19/1/collectigull-only-the-best) - "Booster fun"
-1. [Keeper of the Secret Lair](https://scryfall.com/card/ph19/2/keeper-of-the-secret-lair) - Needs to assign tags to cards regarding Secret Lair.
-1. [Champions of Archery](https://scryfall.com/card/ph19/4/champions-of-archery-join-the-group) - "Becomes Commander"
-1. [Myntasha, Honored One](https://scryfall.com/card/ph19/5/myntasha-honored-one) - "Booster Cascade"
-1. [Fabled Path of Searo Point](https://scryfall.com/card/ph19/7/fabled-path-of-searo-point) - Generic Landwalk
-
-### Heroes of the Realm 2018
-
-1. [Optimus Prime, Inspiring Leader](https://scryfall.com/card/ph18/2/optimus-prime-inspiring-leader) - Backside isn't a Magic card
-1. [Sol, Advocate Eternal](https://scryfall.com/card/ph18/3/sol-advocate-eternal) - "Legendary partner" 
-
-###  Happy Holidays
-1. [Gifts Given](https://scryfall.com/card/hho/7/gifts-given) - Search opponent library
-1. [Evil Presents](https://scryfall.com/card/hho/8/evil-presents) - Attacks opponent
-1. [Snow Mercy](https://scryfall.com/card/hho/10/snow-mercy) - Should be possible
-1. [Yule Ooze](https://scryfall.com/card/hho/11/yule-ooze) - "Eat some food" (maybe Sacrifice a food token ?)
-1. [Naughty // Nice](https://scryfall.com/card/hho/12/naughty-nice) - Search opponent library
-1. [Stocking Tiger](https://scryfall.com/card/hho/13/stocking-tiger) - Open booster
-1. [Mishra's Toy Workshop](https://scryfall.com/card/hho/14/mishras-toy-workshop) - spend only for abilities that put tokens
-1. [Goblin Sleigh Ride](https://scryfall.com/card/hho/15/goblin-sleigh-ride) - physical action
-1. [Thopter Pie Network](https://scryfall.com/card/hho/16/thopter-pie-network) - if You're eating
-1. [Some Disassembly Required](https://scryfall.com/card/hho/17/some-disassembly-required) - Distribute keyword (should be possible with a repeat effect for all keywords ?)
-1. [Bog Humbugs](https://scryfall.com/card/hho/18/bog-humbugs)Bog Humbugs (HHO) - Fysical action
-1. [Decorated Knight // Present Arms](https://scryfall.com/card/hho/19/decorated-knight-present-arms) - Exchange Library
-1. [Topdeck the Halls](https://scryfall.com/card/hho/20/topdeck-the-halls) - Decorated cards
-1. [Last-Minute Chopping](https://scryfall.com/card/hho/21/last-minute-chopping)  Physical Action
-1. [Chaos Wrap](https://scryfall.com/card/hho/22/chaos-wrap) - "Wrap a card"
-
-
-
