@@ -4,12 +4,16 @@ Total number of unique cards in Forge (as of the release of Alchemy Brother's Wa
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 1.617 | 0 | 100 % |
-| Modern | 16.740 | 0 | 100 % |
-| Historic (including Alchemy cards) | 7.768 | 1 | 99.9 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24.285 | 140 | 99.3 % |
+| Standard | 1,881 | 0 | 100 % |
+| Modern | 16,992 | 0 | 100 % |
+| Historic (including Alchemy cards) | 7,827 | 1 | 99.9 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24,521 | 140 | 99.3 % |
 
 ## Missing tournament legal cards
+
+### Phyrexia All Will be One (ONE) [100+ Card]
+
+Look at the project page of this set for the latest developments.
 
 ### Transformers (BOT) [1 Card]
 
