@@ -11,9 +11,9 @@ Total number of unique cards in Forge (as of the release of Alchemy Brother's Wa
 
 ## Missing tournament legal cards
 
-### Phyrexia All Will be One (ONE) [100+ Card]
+### Phyrexia All Will be One (ONE)
 
-Look at the project page of this set for the latest developments.
+Look at the project page of this set for the latest developments on card scripts
 
 ### Transformers (BOT) [1 Card]
 
