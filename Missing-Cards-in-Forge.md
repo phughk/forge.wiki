@@ -4,16 +4,16 @@ Total number of unique cards in Forge (as of the release of Alchemy Brother's Wa
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 1,881 | 0 | 100 % |
-| Modern | 16,992 | 0 | 100 % |
-| Historic (including Alchemy cards) | 7,827 | 1 | 99.9 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24,521 | 140 | 99.3 % |
+| Standard | 1,881 | 1 | 99 % |
+| Modern | 16,992 | 1 | 99 % |
+| Historic (including Alchemy cards) | 7,827 | 2 | 99.9 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24,521 | 141 | 99.3 % |
 
 ## Missing tournament legal cards
 
-### Phyrexia All Will be One (ONE)
+### Phyrexia All Will be One (ONE) [1 Card]
 
-Look at the project page of this set for the latest developments on card scripts
+1. [Viral Spawning] (https://scryfall.com/card/one/194/viral-spawning)
 
 ### Transformers (BOT) [1 Card]
 
