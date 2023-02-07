@@ -13,7 +13,7 @@ Total number of unique cards in Forge (as of the release of Alchemy Brother's Wa
 
 ### Phyrexia All Will be One (ONE) [1 Card]
 
-1. [Viral Spawning] (https://scryfall.com/card/one/194/viral-spawning)
+1. [Viral Spawning](https://scryfall.com/card/one/194/viral-spawning)
 
 ### Transformers (BOT) [1 Card]
 
