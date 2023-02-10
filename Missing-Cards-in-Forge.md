@@ -1,6 +1,6 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of Phyrexia: All Will Be One): 24 731
+Total number of unique cards in Forge (as of the release of Phyrexia: All Will Be One): 25 058
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
