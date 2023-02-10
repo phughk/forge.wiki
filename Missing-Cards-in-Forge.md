@@ -11,10 +11,6 @@ Total number of unique cards in Forge (as of the release of Phyrexia: All Will B
 
 ## Missing tournament legal cards
 
-### Phyrexia All Will be One (ONE) [1 Card]
-
-1. [Viral Spawning](https://scryfall.com/card/one/194/viral-spawning)
-
 ### Transformers (BOT) [1 Card]
 
 1. [Prowl, Stoic Strategist](https://scryfall.com/card/bot/1/prowl-stoic-strategist-prowl-pursuit-vehicle) - Prowl currently can't be added due to how exile effects are handled in Forge.
