@@ -6,7 +6,7 @@ Total number of unique cards in Forge (as of the release of Phyrexia: All Will B
 | --------------- | --------------- | --------------- | --------------- |
 | Standard | 1,881 | 0 | 100 % |
 | Modern | 16,992 | 0 | 100 % |
-| Historic (including Alchemy cards) | 7,827 | 1 | 99.9 % |
+| Historic (including Alchemy cards) | 7,827 | 0 | 100 % |
 | Vintage/Legacy/Commander (including banned & restricted cards)| 24,521 | 140 | 99.3 % |
 
 ## Missing tournament legal cards
@@ -120,10 +120,6 @@ Unfinity introduced around 125 new cards that are eternal-legal. Before we can i
 1. [Black Hole](https://scryfall.com/card/unf/67/black-hole) - Attraction
 1. [Trash Bin](https://scryfall.com/card/unf/232a/trash-bin) - Attraction
 1. [Tunnel of Love](https://scryfall.com/card/unf/234a/tunnel-of-love) - Attraction
-
-### Alchemy Dominaria United (YDMU) [1 Card]
-
-1. [Goblin Morale Sergeant](https://scryfall.com/card/ydmu/14/goblin-morale-sergeant) - Enlist
 
 ### Battlebond (BBD) (May 2018) [16 cards]
 
