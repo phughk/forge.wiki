@@ -7,7 +7,7 @@ Total number of unique cards in Forge (as of the release of Phyrexia: All Will B
 | Standard | 1,881 | 0 | 100 % |
 | Modern | 16,992 | 0 | 100 % |
 | Historic (including Alchemy cards) | 7,827 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24,521 | 139 | 99.3 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24,565 | 139 | 99.4 % |
 
 ## Missing tournament legal cards
 
