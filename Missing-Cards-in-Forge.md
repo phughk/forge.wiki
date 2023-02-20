@@ -7,13 +7,9 @@ Total number of unique cards in Forge (as of the release of Phyrexia: All Will B
 | Standard | 1,881 | 0 | 100 % |
 | Modern | 16,992 | 0 | 100 % |
 | Historic (including Alchemy cards) | 7,827 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24,521 | 140 | 99.3 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24,521 | 139 | 99.3 % |
 
 ## Missing tournament legal cards
-
-### Transformers (BOT) [1 Card]
-
-1. [Prowl, Stoic Strategist](https://scryfall.com/card/bot/1/prowl-stoic-strategist-prowl-pursuit-vehicle) - Prowl currently can't be added due to how exile effects are handled in Forge.
 
 ### Warhammer 40,000 Commander Deck Set (40K) [1 Card]
 
