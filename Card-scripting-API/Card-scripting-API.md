@@ -266,6 +266,7 @@ This section is for Keywords that require no additional parameters and are one o
 - Strive:{cost}
 - Suspend:{turns}:{cost}
 - Transmute:{cost}
+- Toxic:{poisonCounters}
 - TypeCycling:{Type}:{cost}
 - Unearth:{cost}
 - UpkeepCost:{cost}
