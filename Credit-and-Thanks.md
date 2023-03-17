@@ -13,6 +13,6 @@ Some of the sprites and tiles that are used in Adventure mode come from external
 1. Credit to [Aleksandr Makarov's](https://itch.io/profile/iknowkingrabbit) pixelart (tiles and sprites) that are used in Adventure mode.
 1. Credit to [Elthen](https://linktr.ee/elthen) for his sprites that are used in adventure mode.
 1. Credit to [[DeepDiveGameStudio](https://deepdivegamestudio.itch.io) for the Fire Giant sprite that is used in adventure mode.
-1. Credit to Dazz for the sprite of the Slimefoot Boss and the Giant Crab [Link Slimefoot](https://www.spriters resource.com/psp/lunarsilverstarharmony/sheet/58308/) [Link Slimefoot](https://www.spriters-resource.com/pc_computer/buster/sheet/75365/)
+1. Credit to Dazz for the sprite of the Slimefoot Boss and the Giant Crab [Link Slimefoot](https://www.spriters resource.com/psp/lunarsilverstarharmony/sheet/58308/) [Link Giant crab](https://www.spriters-resource.com/pc_computer/buster/sheet/75365/)
 
 ## Soundtrack
