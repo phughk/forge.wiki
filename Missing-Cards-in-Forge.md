@@ -14,7 +14,7 @@ Total number of unique cards in Forge (as of the release of Phyrexia: All Will B
 ### Alchemy: Phyrexia (YONE) [3 Cards]
 
 1. [Innovative Metatect](https://scryfall.com/card/yone/24/innovative-metatect)
-1. [Quicksilver Servitor] (https://scryfall.com/card/yone/5/quicksilver-servitor) - Cast a spell from among cards put into your hand this turn
+1. [Quicksilver Servitor](https://scryfall.com/card/yone/5/quicksilver-servitor) - Cast a spell from among cards put into your hand this turn
 1. [Vexyr, Ich-Tekik's Heir](https://scryfall.com/card/yone/29/vexyr-ich-tekiks-heir) - Whenever you seek.
 
 ### Warhammer 40,000 Commander Deck Set (40K) [1 Card]
