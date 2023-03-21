@@ -4,6 +4,7 @@
 1. Thanks to the XMage team for permission to use their targeting arrows.
 1. Thanks to http://www.freesound.org/browse/ for providing some sound files.
 1. Credit to Kevin Macleod for the royalty free music that is used.
+1. Credit to Juhani Junkala for the royalty free music for boss battles - [Link](https://opengameart.org/content/boss-battle-music)
 
 ## Adventure Mode Sprites and tiles. 
 
