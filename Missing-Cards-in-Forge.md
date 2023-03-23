@@ -6,14 +6,10 @@ Total number of unique cards in Forge (as of the release of Phyrexia: All Will B
 | --------------- | --------------- | --------------- | --------------- |
 | Standard | 1,881 | 0 | 100 % |
 | Modern | 16,992 | 0 | 100 % |
-| Historic (including Alchemy cards) | 7,857 | 1 | 99 % |
+| Historic (including Alchemy cards) | 8,145 | 0 | 100 % |
 | Vintage/Legacy/Commander (including banned & restricted cards)| 24,565 | 139 | 99.4 % |
 
 ## Missing tournament legal cards
-
-### Alchemy: Phyrexia (YONE) [1 Card]
-
-1. [Quicksilver Servitor](https://scryfall.com/card/yone/5/quicksilver-servitor) - Cast a spell from among cards put into your hand this turn
 
 ### Warhammer 40,000 Commander Deck Set (40K) [1 Card]
 
