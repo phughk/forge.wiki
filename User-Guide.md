@@ -5,13 +5,13 @@
     * May contain more bugs, bug fixes, **definitely gets newest cards faster** and newer features.
     * They are **NOT** automatically released, and they are **NOT** daily. (Despite what the folder is named.) 
     * Snapshots are triggered manually, and provided when the dev team has time.
-  * [CLICK HERE FOR DOWNLOAD LINKS - Forge SNAPSHOT Version (DESKTOP/ANDROID)](https://downloads.cardforge.org/dailysnapshots/)
+  * [_**CLICK HERE FOR DOWNLOAD LINKS - Forge SNAPSHOT Version (DESKTOP/ANDROID)**_](https://downloads.cardforge.org/dailysnapshots/)
 * **Releases**;
   * READ THESE NOTES BEFORE DOWNLOADING RELEASES: 
     - Our release bot broke around our move to Github, and is partially fixed for Desktop. Please use snapshots for Android users.
     - "Releases" are really intended where "99% cards implemented are working and stable."
     - If you are looking for newly spoiled cards as soon as possible, grab the snapshot instead.
-  * [CLICK HERE FOR DOWNLOAD LINKS - RELEASE DESKTOP](https://github.com/Card-Forge/forge/releases)
+  * [_**CLICK HERE FOR DOWNLOAD LINKS - RELEASE DESKTOP**_](https://github.com/Card-Forge/forge/releases)
 * **Auto Update**
   * Using Auto update for Android snapshots; see [this forum post.](https://www.slightlymagic.net/forum/viewtopic.php?f=26&t=30269) 
 
