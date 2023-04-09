@@ -13,7 +13,8 @@
     - If you are looking for newly spoiled cards as soon as possible, grab the snapshot instead.
   * [_**CLICK HERE FOR DOWNLOAD LINKS - RELEASE DESKTOP**_](https://github.com/Card-Forge/forge/releases)
 * **Auto Update**
-  * Using Auto update for Android snapshots; see [this forum post.](https://www.slightlymagic.net/forum/viewtopic.php?f=26&t=30269) 
+  * Using Auto update for Android snapshots (click Image for Video Tutorial): <br />
+  [![How to Install Forge Snapshot Android Version](https://img.youtube.com/vi/Bxvljuyp1Jo/0.jpg)](https://www.youtube.com/watch?v=Bxvljuyp1Jo)
 
 # Java Requirement
 
