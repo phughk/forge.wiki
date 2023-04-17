@@ -24,17 +24,17 @@ Much of the code is shared, so creating the data object will look very similar.
 
 Secondary abilities such as the DB executed by triggers or replacements don't need costs. (This is one reason to use DB over AB in these cases.)
 
-Read more about it in [Costs](Card-scripting-API/Costs)
+Read more about it in [Costs](Costs)
 
 #### Target / Defined
 
 There are two different ways to Target. One or the other will need to be used for Spells/Abilities that target. If your effect does not target, but instead defines what will be affected by the Spell/Ability, use the Defined Parameter.
 
-Read more about it in [Affected / Targets](Card-scripting-API/Targeting)
+Read more about it in [Affected / Targets](Targeting)
 
 #### Restriction
 
-[Restriction](Card-scripting-API/Restrictions) restricts when spells/abilities can be activated or resolved. Common examples are Putrid Leech's only activate this once per turn or different cards that can activate from Zones like the Hand or the Graveyard.
+[Restriction](Restrictions) restricts when spells/abilities can be activated or resolved. Common examples are Putrid Leech's only activate this once per turn or different cards that can activate from Zones like the Hand or the Graveyard.
 
 #### SpellDescription
 
