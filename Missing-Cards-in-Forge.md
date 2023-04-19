@@ -1,13 +1,14 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of Phyrexia: All Will Be One): 25 062
+Total number of unique cards in Forge (as of the release of March of the Machines): 25 062
+For the latests updates during spoiler season check out hte "Projects" tab on Github. 
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 1,881 | 0 | 100 % |
-| Modern | 16,992 | 0 | 100 % |
-| Historic (including Alchemy cards) | 8,145 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24,565 | 139 | 99.4 % |
+| Standard | 2,161  | 0 | 100 % |
+| Modern | 17,264 | 0 | 100 % |
+| Historic (including Alchemy cards) | 8,423 | 0 | 100 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24,901 | 139 | 99.5 % |
 
 ## Missing tournament legal cards
 
