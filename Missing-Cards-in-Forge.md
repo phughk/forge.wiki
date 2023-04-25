@@ -1,6 +1,6 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of March of the Machines): 25 062
+Total number of unique cards in Forge (as of the release of March of the Machines): 25 468
 For the latests updates during spoiler season check out hte "Projects" tab on Github. 
 
 | Format  | Total Cards  | Missing Cards | % Completed |
