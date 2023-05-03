@@ -7,8 +7,8 @@ For the latests updates during spoiler season check out hte "Projects" tab on Gi
 | --------------- | --------------- | --------------- | --------------- |
 | Standard | 2,211  | 3 | 100 % |
 | Modern | 17,292| 3 | 100 % |
-| Historic (including Alchemy cards) | 8,493 | 5 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24,901 | 139 | 99.5 % |
+| Historic (including Alchemy cards) | 8,493 | 3 | 100 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24,901 | 142 | 99.5 % |
 
 ## Missing tournament legal cards
 ### March of the Machine: The Aftermath (MAT) [3 Cards]
