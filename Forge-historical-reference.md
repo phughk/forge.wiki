@@ -34,12 +34,12 @@ Supports over 22,000 cards.
 
 ### Some significant events that need to be dated
 
-Quest mode
-Creation of the Ability Factory/Scripting 2.0 system
-Creation of costing system
-Allowance of more than one player
-Network play mostly functional
-Adventure Mode
+* Quest mode
+* Creation of the Ability Factory/Scripting 2.0 system
+* Creation of costing system
+* Allowance of more than one player
+* Network play mostly functional
+* Adventure Mode
 
 # Legends
 
