@@ -35,6 +35,8 @@ Supports over 22,000 cards.
 ### Some significant events that need to be dated
 
 * Quest mode
+* Enable all phases
+* AI can cast instants
 * Creation of the Ability Factory/Scripting 2.0 system
 * Creation of costing system
 * Allowance of more than one player
@@ -75,3 +77,20 @@ MTG Forge comes with a Quest Mode. In Quest Mode, you begin with a random select
 Quest is the most fun I’ve had playing Magic in a year.
 
 What I am going to do is show you a quick 10-game win in quest. You can play to 10, 20, 30, or 40 wins, but I’m just going to show you a 10 win in quest. I will show you where the game has bugs too, so you can see what I am talking about when I say WIP. I’m not holding anything back.
+
+# Major disruptions
+
+One interesting thing about Forge is the way it grew. Much of the first few years was solely on the back of an Amateur software engineer called "MTG Rares" soon enough "Dennis Bergkamp" came along and was doing a bunch more development. New Software Engineers joined the ranks off and on. From there on people would jump in, help for a handful of years and get too busy with life, or stop really playing magic or whatever. A handful of us have been around the longhaul, but not too many. 
+
+## Sourceforge SVN (2007-2008)
+## Google Code SVN (2008-2011)
+## Bitbucket/GIT (2011-2011)
+## Slightly Magic SVN (2011-2017)
+## Gitlab (2017-2022)
+## Github (2022-Present)
+
+
+## Jendave's modularization (2011) - The initial modularization attempt pulled everything from living under forge-gui/ module and built out some of the Maven structure. 
+## Maxmtg's modularization (2013?) - Took this the next step further massively reorganizing the codebase. It caused major issues and took a few months to get resolved.
+## Hanmac's modularization (2017?) - This was a smaller modularization mostly within certains areas that ultimately was positive, but led to some headaches during the process. 
+
