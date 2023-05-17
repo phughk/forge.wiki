@@ -82,12 +82,18 @@ What I am going to do is show you a quick 10-game win in quest. You can play to 
 
 One interesting thing about Forge is the way it grew. Much of the first few years was solely on the back of an Amateur software engineer called "MTG Rares" soon enough "Dennis Bergkamp" came along and was doing a bunch more development. New Software Engineers joined the ranks off and on. From there on people would jump in, help for a handful of years and get too busy with life, or stop really playing magic or whatever. A handful of us have been around the longhaul, but not too many. 
 
-## Sourceforge SVN (2007-2008) - Original location. Moved when the name changed.
-## Google Code SVN (2008-2011) - Google code was shutting down "soon" so we used it as an excuse to find a new home
-## Bitbucket/GIT (2011-2011) - This one lasted barely a few weeks. It was hated pretty universally, even by the people who suggested it.
-## Slightly Magic SVN (2011-2017) - The nice folks at Slightly Magic hosted an SVN for us.
-## Hosted Gitlab (2017?-2021) - One of the devs was comfortable in Git/Gitlab and moved everything over. Took a few attempts to get there but we made it. 
-## Github (2021-Present) - Conversion from Git to Git was a lot easier.
+## Sourceforge SVN (2007-2008)
+ Original location. Moved when the name changed.
+## Google Code SVN (2008-2011)
+ Google code was shutting down "soon" so we used it as an excuse to find a new home
+## Bitbucket/GIT (2011-2011)
+ This one lasted barely a few weeks. It was hated pretty universally, even by the people who suggested it.
+## Slightly Magic SVN (2011-2017)
+ The nice folks at Slightly Magic hosted an SVN for us.
+## Hosted Gitlab (2017?-2021)
+ One of the devs was comfortable in Git/Gitlab and moved everything over. Took a few attempts to get there but we made it. 
+## Github (2021-Present)
+ Conversion from Git to Git was a lot easier.
 
 
 ## Jendave's modularization (2011)
