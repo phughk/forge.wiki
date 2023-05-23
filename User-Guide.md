@@ -5,6 +5,7 @@
     * May contain more bugs, bug fixes, **definitely gets newest cards faster** and newer features.
     * They are **NOT** automatically released, and they are **NOT** daily. (Despite what the folder is named.) 
     * Snapshots are triggered manually, and provided when the dev team has time.
+    * If the snapshot isn't in the location below, it's because its in the middle of uploading a new snapshot. Come back later to grab it.
   * [_**CLICK HERE FOR DOWNLOAD LINKS - Forge SNAPSHOT Version (DESKTOP/ANDROID)**_](https://downloads.cardforge.org/dailysnapshots/)
 * **Releases**;
   * READ THESE NOTES BEFORE DOWNLOADING RELEASES: 
