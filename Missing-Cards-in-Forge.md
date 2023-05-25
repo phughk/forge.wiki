@@ -5,15 +5,14 @@ For the latests updates during spoiler season check out hte "Projects" tab on Gi
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 2,211  | 3 | 100 % |
-| Modern | 17,292| 3 | 100 % |
-| Historic (including Alchemy cards) | 8,493 | 3 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24,901 | 142 | 99.5 % |
+| Standard | 2,211  | 2 | 100 % |
+| Modern | 17,292| 2 | 100 % |
+| Historic (including Alchemy cards) | 8,493 | 2 | 100 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 24,901 | 141 | 99.5 % |
 
 ## Missing tournament legal cards
-### March of the Machine: The Aftermath (MAT) [3 Cards]
+### March of the Machine: The Aftermath (MAT) [2 Cards]
 
-1. [Tranquil Frillback](https://scryfall.com/card/mat/24/tranquil-frillback)
 1. [Tyvar the Bellicose](https://scryfall.com/card/mat/48/tyvar-the-bellicose)
 1. [Ob Nixilis, Captive Kingpin](https://scryfall.com/card/mat/41/ob-nixilis-captive-kingpin)
 
