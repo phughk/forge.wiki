@@ -108,56 +108,70 @@ Valid options are:
 * `card` will create one or more cards matching a detailed set of filters to follow.
 * `union` is a wrapper for multiple `card` instances that can have mutually exclusive filters.
 * `deckCard` is only used with rewards from [enemies](Create-Enemies), this functions as a `card` reward that is limited to cards found in that enemy's deck.
+
 `{"type": "card", ...}`
 
 ## **probability** 
 The probability of this reward being given out, on a decimal scale from 0 to 1. (Defaults to 1 if not provided)
+
 `{..., "probability": 0.5, ...}`
 
 ## **count** 
 If given at all (see `probability`, above), get at least this many of the reward.
+
 `{..., "count": 10, ...}`
 
 ## **addMaxCount** 
 If given at all, an additional "addMaxCount" instances of the reward will be added. A pre-set multiplier based on the chosen difficulty is applied to this parameter. On normal difficulty, you will get the reward "count" to "addMaxCount" times, `{"type": gold", "count":10, "addMaxCount":5"}` would give anywhere from 10 to 15 gold. (Defaults to 0 if not provided)
+
 `{..., "addMaxCount": 5, ...}`
 
 ## **colors**
 An array of the possible colors for `card` and `deckCard`.
+
 `{..., "colors": ["red", "black"], ...}`
 
 ## **rarity**
 An array of the possible raritys for `card` and `deckCard`.
+
 `{..., "rarity": ["basicland", "common", "uncommon", "rare", "mythicrare"], ...}`
 
 ## **editions**
 An array of the possible editions for `card` and `deckCard`, referenced by their 3 character set code.
+
 `{..., "editions": ["ONE", "MOM", "MAT"], ...}`
 
 ## **cardTypes**
 An array of the possible cardTypes for `card` and `deckCard`.  
+
 `{..., "cardTypes": ["Creature", "Artifact", "Enchantment", "Instant", "Sorcery", "Planeswalker", "Battle"], ...}`
 
 ## **subTypes**
 An array of the possible subTypes for `card` and `deckCard`.  
 Usually used for creature types, but can also denote names of planeswalkers, types of battles, etc.
+
 `{..., "subTypes": ["Elf", "Dragon", "Gideon", "Urza", "Siege", "Tribal"], ...}`
 
 ## **superTypes**
 An array of the possible superTypes for `card` and `deckCard`.  
+
 `{..., "superTypes ": ["Legendary", "Basic", "Snow"], ...}`
 
 ## **cardName**
 The exact name of a `card` to use.
+
 `{..., "cardName": "Llanowar Elves", ...}`
 
 ## **cardText**
 A regular expression defining text that must appear on the card. A sequence of plain text alphanumeric (A-Z, 0-9) characters can function here if you are unfamiliar with regular expressions, but many special characters will change the functionality. Useful for denoting keywords or identifying helper cards that are associated with but do not actually have a given type.
+
 `{..., "cardText": "reveal the top card of", ...}`
+
 `{..., "cardText": "cast (an instant|a sorcery) from your hand", ...}`
 
 ## **deckNeeds**
 This is a functional but partially implemented concept at best, as the result set is currently limited. Card scripts can be tagged as having certain attributes that are used for creating synergies in decks constructed by the game. If/when this feature is expanded to more of our script library, the using those tags will become more and more useful to use for defining rewards so as to allow "concepts" to be awarded as opposed to specific card names or text contents.
+
 `{..., "deckNeeds": ["Ability$Graveyard"], ...}`
 
 ## **cardPack**
