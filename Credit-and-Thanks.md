@@ -13,7 +13,8 @@ Some of the sprites and tiles that are used in Adventure mode come from external
 1. Credit to Reddit user [wampastompah](https://www.reddit.com/user/wampastompah) for the sprites of iconic MTG characters that are used in Adventure mode
 1. Credit to [Aleksandr Makarov's](https://itch.io/profile/iknowkingrabbit) pixelart (tiles and sprites) that are used in Adventure mode.
 1. Credit to [Elthen](https://linktr.ee/elthen) for his sprites that are used in adventure mode.
-1. Credit to [DeepDiveGameStudio](https://deepdivegamestudio.itch.io) for the Fire Giant and Slime sprite that is used in adventure mode.
+1. Credit to [DeepDiveGameStudio](https://deepdivegamestudio.itch.io) for some of the sprites that are used in adventure mode.
+1. Credit to [Krishna Palacio](https://itch.io/profile/krishna-palacio)](https://deepdivegamestudio.itch.io) for some of the sprites and tiles that are used in adventure mode.
 1. Credit to https://opengameart.org/ for some of the tiles. More in dept creditation of the tiles used can be found [Here](https://docs.google.com/spreadsheets/d/e/2PACX-1vTD0L8yDltZnn4025CZ9exhziCj0rbpd2aKE-0qeHikVBz51OKaAHLsgFuaDuIWrkrqIJicxzdn3SG1/pubhtml)
 
 ## Soundtrack
