@@ -13,8 +13,8 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 ## Missing tournament legal cards
 ### March of the Machine: The Aftermath (MAT) [2 Cards]
 
-1. [Tyvar the Bellicose](https://scryfall.com/card/mat/48/tyvar-the-bellicose)
-1. [Ob Nixilis, Captive Kingpin](https://scryfall.com/card/mat/41/ob-nixilis-captive-kingpin)
+1. [Tyvar the Bellicose](https://scryfall.com/card/mat/48/tyvar-the-bellicose) Issue: [#3040](https://github.com/Card-Forge/forge/pull/3040)
+1. [Ob Nixilis, Captive Kingpin](https://scryfall.com/card/mat/41/ob-nixilis-captive-kingpin) Issue: [#3023](https://github.com/Card-Forge/forge/pull/3023)
 
 ### Warhammer 40,000 Commander Deck Set (40K) [1 Card]
 
