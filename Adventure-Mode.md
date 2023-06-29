@@ -4,18 +4,9 @@ Adventure mode is a work-in-progress game mode where you explore the ever-changi
 
 # How to run?
 
-You can start Adventure mode by selecting "Adventure" when Forge is ran on mobile devices. On desktop, you can run the Adventure mode executable from the desktop package, and selecting "Adventure" when the mobile port application starts.
-
-If this option doesn't show up, you may have it disabled in the settings, check the settings section to see the default action on start.
-
-# Getting Started
-
-* General information
-* Difficulties
-* Shops
-* Dungeons and Bosses
-* Story
-* Towns and Capitals
-* Arena, Spellsmith and Quests
+1. Step 1: Download the latest version of Forge https://downloads.cardforge.org/dailysnapshots/ 
+2. Step 2: Make sure you have the requirerd version of the JDK (https://www.oracle.com/be/java/technologies/downloads/)
+3. Step 3: Launch the adventure mode from the "adventure.exe" file included in the forge version (on android, the adventure version should be inbedded into the main Forge program)
+4. Step 4: In order to have pictures show up make sure you enable "automatically download missing card images" in the settings. This should automatically download the picture of the card as you encounter them in game. 
 
 
