@@ -8,12 +8,16 @@
     - [Network Extra](Networking-Extras)
 
 - [Adventure Mode](Adventure-Mode)
+
     - [Gameplay Guide](Gameplay-Guide)
+
       - [Getting Started](Getting-Started)
       - [Towns & Capitals](Towns-&-Capitals)
       - [Dungeons](Dungeons)
       - [Equipments and Items](Equipments-and-Items)
-  - [Modding and Development](Modding and Development):
+
+  - [Modding and Development](Modding-and-Development):
+
     - [Create Enemies](Create-Enemies)
     - [Create Rewards](Create-Rewards)
     - [Create Maps](Create-new-Maps)
