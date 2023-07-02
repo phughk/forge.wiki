@@ -7,15 +7,16 @@
     * Snapshots are triggered manually, and provided when the dev team has time.
     * If the snapshot isn't in the location below, it's because its in the middle of uploading a new snapshot. Come back later to grab it.
   * [_**CLICK HERE FOR DOWNLOAD LINKS - Forge SNAPSHOT Version (DESKTOP/ANDROID)**_](https://downloads.cardforge.org/dailysnapshots/)
+* **Android Update Extra Info**
+  * Using Auto update for Android snapshots (click Image for Video Tutorial): <br />
+  [![How to Install Forge Snapshot Android Version](https://img.youtube.com/vi/Bxvljuyp1Jo/0.jpg)](https://www.youtube.com/watch?v=Bxvljuyp1Jo)
+
 * **Releases**;
   * READ THESE NOTES BEFORE DOWNLOADING RELEASES: 
     - Our release bot broke around our move to Github, and is partially fixed for Desktop. Please use snapshots for Android users.
     - "Releases" are really intended where "99% cards implemented are working and stable."
     - If you are looking for newly spoiled cards as soon as possible, grab the snapshot instead.
   * [_**CLICK HERE FOR DOWNLOAD LINKS - RELEASE DESKTOP**_](https://github.com/Card-Forge/forge/releases)
-* **Auto Update**
-  * Using Auto update for Android snapshots (click Image for Video Tutorial): <br />
-  [![How to Install Forge Snapshot Android Version](https://img.youtube.com/vi/Bxvljuyp1Jo/0.jpg)](https://www.youtube.com/watch?v=Bxvljuyp1Jo)
 
 # Java Requirement
 
