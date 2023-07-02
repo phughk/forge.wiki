@@ -32,7 +32,7 @@
 
 Forge requires Java to run.
 
-Pro Tip: Don't mix _release_ and _snapshot_ downloads. Download and unpack snapshots to their own folder!
+Pro Tip: Don't mix _release_ and _snapshot_ downloads. Download and unpack snapshots to their own new folder!
 
 * **Desktop Windows**:
   * Unpack "forge..SNAPSHOT.tar.**bz2**" with any unpacking/unzipping app (e.g. 7-zip, winrar, etc) 
