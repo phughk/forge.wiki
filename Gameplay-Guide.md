@@ -16,8 +16,7 @@ You will have multiple options as to how your starting pool of cards will look
 When you use this option, it is recommended that you create a 40 card deck (minimum deck size) out of the 60 cards you get. 
 
 2. Chaos. This is an unique gameplay mode that completely randomizes the enemy decks and the deck you start with. 
-
-This setting is not recommended for new players 
+   This setting is not recommended for new players 
 
 3. Jumpstart. With this start you will get three 20 card preconstructed jumpstart decks from the set you choose (or all of them). 
 
