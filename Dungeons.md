@@ -8,9 +8,8 @@ Currently the story is very much a work in progress. A lot of dungeons and code 
 Overworld Icons
 ![image](https://github.com/Card-Forge/forge/assets/67333662/e529ebc8-cc46-4fdd-8c55-275ee74ab575)
 ### Tier 2: Planeswalker Temples
-
-![image](https://github.com/Card-Forge/forge/assets/67333662/b2de4c3e-b00f-480f-ba34-5987df230dfe)
-
+Overworld Icons
+![image](https://github.com/Card-Forge/forge/assets/67333662/d609b274-141a-428f-810c-f58bf893fe42)
 ## Generic Dungeons
 
 ## Sidequest Dungeons
