@@ -6,8 +6,7 @@ Currently the story is very much a work in progress. A lot of dungeons and code 
 
 ### Tier 1: Castles
 Overworld Icons
-![image](https://github.com/Card-Forge/forge/assets/67333662/3618a6ea-8aed-4633-adc7-2efd0e6689f2)
-
+![image](https://github.com/Card-Forge/forge/assets/67333662/e529ebc8-cc46-4fdd-8c55-275ee74ab575)
 ### Tier 2: Planeswalker Temples
 
 
