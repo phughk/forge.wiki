@@ -2,6 +2,6 @@
 
 ## Story Dungeons
 
-## "Generic" Dungeons
+## Generic Dungeons
 
 ## Sidequest Dungeons
