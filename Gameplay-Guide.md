@@ -20,3 +20,10 @@ When you use this option, it is recommended that you create a 40 card deck (mini
 3. __Jumpstart__. With this start you will get three 20 card preconstructed jumpstart decks from the set you choose (or all of them). 
 
 4. __Preconstructed deck__. With this setting you start with a custom preconstructed deck based on a popular theme that's easy to expand during your run. (**Recommended for new players**) 
+
+## General hints and tips 
+
+1. Don't immediatly sell cards that are not usefull for you current deck. Some cards can be very usefull in certain boss fights, for instance protection from red against red bosses
+2. Make sure to travel to the biome capitals early in your run. Every capital contains a shop that sells 1 life and an item that allows you to teleport back to that capital. Also they sell items that can't be found elsewhere. 
+3. Every boss gives you +1 starting life. So if you're having trouble with a certain boss, it might be better to try your hand with other bosses.
+4. Arena challenges in the capitals can be a good source of money, items and cards. Though you need a rather strong deck to consistently win there.
