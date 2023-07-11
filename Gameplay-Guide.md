@@ -17,9 +17,9 @@ When you use this option, it is recommended that you create a 40 card deck (mini
 2. __Chaos__. This is an unique gameplay mode that completely randomizes the enemy decks and the deck you start with. 
    __This setting is not recommended for new players__ 
 
-3. __Jumpstart__. With this start you will get three 20 card preconstructed jumpstart decks from the set you choose (or all of them). 
+3. __Standard__. With this start you will get three 20 card preconstructed jumpstart decks from the set you choose (or all of them). 
 
-4. __Preconstructed deck__. With this setting you start with a custom preconstructed deck based on a popular theme that's easy to expand during your run. (**Recommended for new players**) 
+4. __Constucted__. With this setting you start with a custom preconstructed deck based on a popular theme that's easy to expand during your run. (**Recommended for new players**). You starting color will determine which starter deck you will get
 
 ## General hints and tips 
 
