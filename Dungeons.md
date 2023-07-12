@@ -38,6 +38,7 @@ Currently only the Temple of Chandra (red biome) and Temple of Liliana (black bi
 ### Monster Lair
 ### Nest
 ### Phyrexian Outposts
+![image](https://github.com/Card-Forge/forge/assets/67333662/6ff4620f-e740-414b-9365-80c044cf884a)
 ### Plains Castles
 ### Skull Cave
 ### Snow Abbey
