@@ -6,14 +6,14 @@ Currently, the story is very much a work in progress and will change a lot in th
 The first tier of story bosses will consist of five dungeons, each found in the center of the five colored biomes. Each boss gives a plethora of loot (cards, life, shards, gold) and if you are able to defeat all five bosses, you can get a Mox card of your choice. 
 
 **Overworld Icons**
-![image](https://github.com/Card-Forge/forge/assets/67333662/e529ebc8-cc46-4fdd-8c55-275ee74ab575)
+![image](https://github.com/Card-Forge/forge/assets/67333662/f4d0c782-160f-4770-bb7d-788ae889c080)
 
 ### Tier 2: Planeswalker Temples
 Currently only the Temple of Chandra (red biome) and Temple of Liliana are available. These tend to be harder than the castles mentioned above.
 
 **Overworld Icons**
 
-![image](https://github.com/Card-Forge/forge/assets/67333662/98b91c64-51b6-4ebc-af1c-6b4a8f59159e)
+![image](https://github.com/Card-Forge/forge/assets/67333662/86b38d26-7e8d-449e-a6b5-9bee49270074)
 
 ## Generic Dungeons
 
