@@ -1,9 +1,12 @@
 ## Story Dungeons
 
-Currently the story is very much a work in progress. A lot of dungeons and code needs to be implemented first before our final quest line will be completed. We have released some of these dungeons so the playerbase can give feedback regarding these (bugs and balancing) 
+Currently the story is very much a work in progress and will change a lot in the future. The end goal will consist of multiple "tiers" of more difficult dungeons where you will be guided by quests. Currently only some of the story dungeons are available and there are no quest to guide you to them. You can enter these dungeons and fight the bosses.
 
 ### Tier 1: Castles
-Overworld Icons
+The fist tier of story bosses will consist of five dungeons, each found in the center of the five colored biomes, where you will have to fight at least four of the five enemies in the first floor. After this you will be able to enter the second floor to take on the castle boss. To make things more challenging every enemy starts the game with a card in the command zone that helps their gameplan. Each boss gives a plethora of loot (cards, life, shards, gold) and if you are able to defeat all five bosses you can get a Mox card of your choice. 
+![image](https://github.com/Card-Forge/forge/assets/67333662/e9b2d9cd-7377-41ce-9725-df369d3e23b0)
+
+**Overworld Icons**
 ![image](https://github.com/Card-Forge/forge/assets/67333662/e529ebc8-cc46-4fdd-8c55-275ee74ab575)
 ### Tier 2: Planeswalker Temples
 Overworld Icons
