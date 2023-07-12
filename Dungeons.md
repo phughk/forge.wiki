@@ -22,6 +22,7 @@ Overworld Icons
 ### Fort
 ### Graveyard
 ### Grove
+### Hostile Towns
 ### Magetower
 ### Maze
 ### Merfolk Pool
@@ -33,8 +34,20 @@ Overworld Icons
 ### Snow Abbey
 ### Vampire Castle
 
-
-
-
-
 ## Sidequest Dungeons
+
+### The Skep
+### Forest of Garruk
+### Outpost of Jace
+### Unhallowed Abbey 
+### Kiora's Encampment
+### Tibalt's Fortress
+### City of Zedruu
+### Old Sewers
+### Xira's Hive
+### Slobads Factory
+### Grolnoks Bog
+### Slimefoot's Swamp
+### Teferi's Hideout
+### Scarecrow Farm
+### Kiora's Island
