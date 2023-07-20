@@ -217,6 +217,18 @@ Attach separates the actually granting of abilities from the attaching to perman
 Soulbonding two creatures
 
 ### Branch
+Sometimes, an ability might do certain things when a specific condition is true, and other things if not. This can be implemented by using `Branch`.
+The branch evaluates the SVar specific by the property `BranchConditionSVar`, using the comparison defined with `BranchConditionSVarCompare` (such as `GTY`, `LT1`, etc). Depending on whether the condition evaluated to true or false, the subability defined by `TrueSubAbility` or `FalseSubAbility` is executed.
+
+The example below is for "Composer of Spring", which allows either a "land" or a "land or creature" to be put on the battlefield, depending on the number of enchantments in play under your control.
+
+```
+SVar:TrigBranch:DB$ Branch | BranchConditionSVar$ X | BranchConditionSVarCompare$ GE6 | TrueSubAbility$ PutLandCreature | FalseSubAbility$ PutLand
+SVar:PutLand:DB$ ChangeZone | Origin$ Hand | Destination$ Battlefield | Tapped$ True | ChangeType$ Land.YouOwn
+SVar:PutLandCreature:DB$ ChangeZone | Origin$ Hand | Destination$ Battlefield | Tapped$ True | ChangeType$ Creature.YouOwn,Land.YouOwn
+SVar:X:Count$Valid Enchantment.YouCtrl
+```
+
 
 ### ChangeState
 
