@@ -1,6 +1,6 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of March of the Machines: Aftermath): 25 468
+Total number of unique cards in Forge (as of the release of Commander Masters): 25 468
 For the latests updates during spoiler season check out the "Projects" tab on Github for information which cards have been added.
 
 | Format  | Total Cards  | Missing Cards | % Completed |
@@ -11,19 +11,26 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 | Vintage/Legacy/Commander (including banned & restricted cards)| 24,901 | 141 | 99.5 % |
 
 ## Missing tournament legal cards
+### Commander Masters (MMA) []
+
+### The Lord of the Rings: Tales of Middle-earth (LTR) []
+
+### Tales of Middle-earth Commander (LTC) []
+
 ### March of the Machine: The Aftermath (MAT) [2 Cards]
 
 1. [Tyvar the Bellicose](https://scryfall.com/card/mat/48/tyvar-the-bellicose) Issue: [#3040](https://github.com/Card-Forge/forge/pull/3040)
-1. [Ob Nixilis, Captive Kingpin](https://scryfall.com/card/mat/41/ob-nixilis-captive-kingpin) Issue: [#3023](https://github.com/Card-Forge/forge/pull/3023)
 
 ### Warhammer 40,000 Commander Deck Set (40K) [1 Card]
 
 1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh) - This card has a unique effect where each opponent must attack with at least one creature each turn, creating problems with how valid attack declarations are handled in Forge
 
-### Unfinity (UNF) [97 Cards]
+### Unfinity (UNF) [99 Cards]
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code. 
 
+1. [Bamboozling Beeble](https://scryfall.com/card/unf/37/bamboozling-beeble) - Dice Roll Changes
+1. [Centaur of Attention](https://scryfall.com/card/unf/132/centaur-of-attention) - Dice Roll Changes
 1. [Xenosquirrels](https://scryfall.com/card/unf/96/xenosquirrels) - Dice Roll Changes
 1. [Vedalken Squirrel-Whacker](https://scryfall.com/card/unf/63/vedalken-squirrel-whacker) - Dice Roll Changes
 1. [Night Shift of the Living Dead](https://scryfall.com/card/unf/81/night-shift-of-the-living-dead) Dice Roll Changes
