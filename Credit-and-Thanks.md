@@ -20,14 +20,15 @@ Some of the sprites and tiles that are used in Adventure mode come from external
 ## Soundtrack
 
 ### Adventure
-1. Battle = Rising Legion - Derek Fiechter & Assyrian Fortress - Derek Fiechter & Goblin Raid - Brandon Fiechter
+1. Battle = Rising Legion - Derek Fiechter//Assyrian Fortress - Derek Fiechter//Goblin Raid - Brandon Fiechter//  As we Marched -  Vindsvept //  Mecha Dwarves - Derek Fiechter
 1. Boss = 
-1. Inn= Wild Boar's Inn - Brandon Fiechter
-1. Dungeon = Swamp Witch - Derek Fiechter
-1. Menus/Waste biome = Camelot - Brandon Fiechter
-1. Swamp biome = Merky Swamp - Brandon Fiechter
-1. Island biome = Pirates of the Coast - Brandon Fiechter & Derek Fiechter
-1. Forest biome = Enchanted Forest - Logan Epic Canto
-1. Plains biome = Cobblestone Village - Brandon Fiechter
-1. Mountain biome = Goblin Tinker - Brandon Fiechter
+1. Inn= Wild Boar's Inn - Brandon Fiechter// Friendly Village - Logan Epic Canto //The Land of Gnomes - Logan Epic Canto//Dance of the Red Lights- Logan Epic Canto
+1. Dungeon = Swamp Witch - Derek Fiechter // Giant Mushrooms - Derek Fiechter// Cobweb Fairies - Derek Fiechter
+1. Menus = Vindsvept - Wanderer // Vindsvept - Lake of Light
+1. Waste biome = Vindsvept - Through the Woods we Ran // Vindsvept - Adventure
+1. Swamp biome = Merky Swamp - Brandon Fiechter // Masquerade of the Ghosts - Brandon Fiechter
+1. Island biome = Pirates of the Coast - Brandon Fiechter & Derek Fiechter//Buried Treasure - Brandon Fiechter & Derek Fiechter
+1. Forest biome = Enchanted Forest - Logan Epic Canto // The Celtic King
+1. Plains biome = Cobblestone Village - Brandon Fiechter //  Camelot - Brandon Fiechter
+1. Mountain biome = Goblin Tinker - Brandon Fiechter // Goblin King's Tavern - Brandon Fiechter
 1. Castle = Horus - Brandon Fiechter & Derek Fiechter
