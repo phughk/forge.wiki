@@ -12,7 +12,7 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 
 ## Missing tournament legal cards
 
-### Tales of Middle-earth Commander (LTR) [8 Cards]
+### Tales of Middle-earth Commander (LTC) [8 Cards]
 1. [Travel Through Caradhras](https://scryfall.com/card/ltc/44/travel-through-caradhras) - Secret Council
 1. [Cirdan the Shipwright](https://scryfall.com/card/ltc/50/c%C3%ADrdan-the-shipwright) - Secret Council
 1. [Erestor of the Council](https://scryfall.com/card/ltc/53/erestor-of-the-council) - Secret Council
@@ -23,7 +23,7 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 1. [Trap the Trespassers](https://scryfall.com/card/ltc/25/trap-the-trespassers) - Secret Council
 
 
-### The Lord of the Rings: Tales of Middle-earth (LTC) [3 Cards]
+### The Lord of the Rings: Tales of Middle-earth (LTR) [3 Cards]
 
 1. [Pippin, Guard of the Citadel](https://scryfall.com/card/ltr/218/pippin-guard-of-the-citadel) - Protection changes
 1. [Long List of the Ents](https://scryfall.com/card/ltr/174/long-list-of-the-ents) - Choosetype changes 
