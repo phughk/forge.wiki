@@ -1,23 +1,35 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of Commander Masters): 25 468
+Total number of unique cards in Forge (as of the release of Commander Masters): 25 796
 For the latests updates during spoiler season check out the "Projects" tab on Github for information which cards have been added.
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 2,211 | 2 | 99 % |
-| Modern | 17,292| 2 | 99 % |
-| Historic (including Alchemy cards) | 8,493 | 2 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 24,901 | 141 | 99.5 % |
+| Standard | 2,208 | 1 | 99,9 % |
+| Modern |  17,589 | 4 | 99,9 % |
+| Historic (including Alchemy cards) | 8,820 | 4 | 99,9 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 25,346 | 153 | 99.3 % |
 
 ## Missing tournament legal cards
-### Commander Masters (MMA) []
 
-### The Lord of the Rings: Tales of Middle-earth (LTR) []
+### The Lord of the Rings: Tales of Middle-earth (LTR) [8 Cards]
+1. [Travel Through Caradhras](https://scryfall.com/card/ltc/44/travel-through-caradhras) - Secret Council
+1. [Cirdan the Shipwright](https://scryfall.com/card/ltc/50/c%C3%ADrdan-the-shipwright) - Secret Council
+1. [Erestor of the Council](https://scryfall.com/card/ltc/53/erestor-of-the-council) - Secret Council
+1. [Elrond of the White Council](https://scryfall.com/card/ltc/51/elrond-of-the-white-council) - Secret Council
+1. [Galadriel, Elven-Queen](https://scryfall.com/card/ltc/3/galadriel-elven-queen) - Secret Council
+1. [Gollum, Obsessed Stalker](https://scryfall.com/card/ltc/26/gollum-obsessed-stalker) - Secret Council
+1. [Model of Unity](https://scryfall.com/card/ltc/78/model-of-unity) - Secret Council
+1. [Trap the Trespassers](https://scryfall.com/card/ltc/25/trap-the-trespassers) - Secret Council
 
-### Tales of Middle-earth Commander (LTC) []
 
-### March of the Machine: The Aftermath (MAT) [2 Cards]
+### Tales of Middle-earth Commander (LTC) [3 Cards]
+
+1. [Pippin, Guard of the Citadel](https://scryfall.com/card/ltr/218/pippin-guard-of-the-citadel) - Protection changes
+1. [Long List of the Ents](https://scryfall.com/card/ltr/174/long-list-of-the-ents) - Choosetype changes 
+1. [Display of Power](https://scryfall.com/card/ltr/119/display-of-power) - extend CopySpellAbilityEffect
+
+### March of the Machine: The Aftermath (MAT) [1 Card]
 
 1. [Tyvar the Bellicose](https://scryfall.com/card/mat/48/tyvar-the-bellicose) Issue: [#3040](https://github.com/Card-Forge/forge/pull/3040)
 
