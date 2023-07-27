@@ -5,10 +5,10 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 2,208 | 1 | 99,9 % |
-| Modern |  17,589 | 4 | 99,9 % |
-| Historic (including Alchemy cards) | 8,820 | 4 | 99,9 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 25,346 | 153 | 99.3 % |
+| Standard | 2,208 | 0 | 99,9 % |
+| Modern |  17,589 | 3 | 99,9 % |
+| Historic (including Alchemy cards) | 8,820 | 3 | 99,9 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 25,346 | 152 | 99.3 % |
 
 ## Missing tournament legal cards
 
@@ -28,10 +28,6 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 1. [Pippin, Guard of the Citadel](https://scryfall.com/card/ltr/218/pippin-guard-of-the-citadel) - Protection changes
 1. [Long List of the Ents](https://scryfall.com/card/ltr/174/long-list-of-the-ents) - Choosetype changes 
 1. [Display of Power](https://scryfall.com/card/ltr/119/display-of-power) - extend CopySpellAbilityEffect
-
-### March of the Machine: The Aftermath (MAT) [1 Card]
-
-1. [Tyvar the Bellicose](https://scryfall.com/card/mat/48/tyvar-the-bellicose) Issue: [#3040](https://github.com/Card-Forge/forge/pull/3040)
 
 ### Warhammer 40,000 Commander Deck Set (40K) [1 Card]
 
