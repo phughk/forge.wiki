@@ -8,20 +8,13 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 | Standard | 2,208 | 0 | 99,9 % |
 | Modern |  17,589 | 3 | 99,9 % |
 | Historic (including Alchemy cards) | 8,820 | 3 | 99,9 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 25,346 | 152 | 99.3 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 25,346 | 145 | 99.3 % |
 
 ## Missing tournament legal cards
 
-### Tales of Middle-earth Commander (LTC) [8 Cards]
-1. [Travel Through Caradhras](https://scryfall.com/card/ltc/44/travel-through-caradhras) - Secret Council
-1. [Cirdan the Shipwright](https://scryfall.com/card/ltc/50/c%C3%ADrdan-the-shipwright) - Secret Council
-1. [Erestor of the Council](https://scryfall.com/card/ltc/53/erestor-of-the-council) - Secret Council
-1. [Elrond of the White Council](https://scryfall.com/card/ltc/51/elrond-of-the-white-council) - Secret Council
-1. [Galadriel, Elven-Queen](https://scryfall.com/card/ltc/3/galadriel-elven-queen) - Secret Council
-1. [Gollum, Obsessed Stalker](https://scryfall.com/card/ltc/26/gollum-obsessed-stalker) - Secret Council
-1. [Model of Unity](https://scryfall.com/card/ltc/78/model-of-unity) - Secret Council
-1. [Trap the Trespassers](https://scryfall.com/card/ltc/25/trap-the-trespassers) - Secret Council
+### Tales of Middle-earth Commander (LTC) [1 Card]
 
+1. [Gollum, Obsessed Stalker](https://scryfall.com/card/ltc/26/gollum-obsessed-stalker) - Engine Changes
 
 ### The Lord of the Rings: Tales of Middle-earth (LTR) [3 Cards]
 
