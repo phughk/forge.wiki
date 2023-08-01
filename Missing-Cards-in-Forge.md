@@ -8,23 +8,15 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 | Standard | 2,208 | 0 | 99,9 % |
 | Modern |  17,589 | 3 | 99,9 % |
 | Historic (including Alchemy cards) | 8,820 | 3 | 99,9 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 25,346 | 145 | 99.3 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 25,346 | 143 | 99.3 % |
 
 ## Missing tournament legal cards
-
-### Tales of Middle-earth Commander (LTC) [1 Card]
-
-1. [Gollum, Obsessed Stalker](https://scryfall.com/card/ltc/26/gollum-obsessed-stalker) - Engine Changes
 
 ### The Lord of the Rings: Tales of Middle-earth (LTR) [3 Cards]
 
 1. [Pippin, Guard of the Citadel](https://scryfall.com/card/ltr/218/pippin-guard-of-the-citadel) - Protection changes
 1. [Long List of the Ents](https://scryfall.com/card/ltr/174/long-list-of-the-ents) - Choosetype changes 
 1. [Display of Power](https://scryfall.com/card/ltr/119/display-of-power) - extend CopySpellAbilityEffect
-
-### Warhammer 40,000 Commander Deck Set (40K) [1 Card]
-
-1. [Seeker of Slaanesh](https://scryfall.com/card/40k/85/seeker-of-slaanesh) - This card has a unique effect where each opponent must attack with at least one creature each turn, creating problems with how valid attack declarations are handled in Forge
 
 ### Unfinity (UNF) [99 Cards]
 
