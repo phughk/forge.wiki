@@ -28,7 +28,7 @@ Please see the [User Guide.](User-Guide)
 # Support
 [Basic Troubleshooting](Troubleshooting-FAQ) - Check here first.
 
-[Join the Discord](https://discord.gg/JqjchUw9f5)! - We're happy to help you get going.
+[Join the Discord](https://discord.com/invite/3v9JCVr)! - We're happy to help you get going.
 
 [Other Frequently Asked Questions](Frequently-Asked-Questions) - For more advanced questions about forge mechanics and gameplay.
 
