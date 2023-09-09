@@ -1,16 +1,21 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of Commander Masters): 25 796
+Total number of unique cards in Forge (as of the release of Wilds of Eldraine): 26 195
 For the latests updates during spoiler season check out the "Projects" tab on Github for information which cards have been added.
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 2,208 | 0 | 99,9 % |
-| Modern |  17,589 | 3 | 99,9 % |
-| Historic (including Alchemy cards) | 8,820 | 3 | 99,9 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 25,346 | 143 | 99.3 % |
+| Standard | 2,479 | 2 | 99,9 % |
+| Modern |  17,856 | 5 | 99,8 % |
+| Historic (including Alchemy cards) | 9,121 | 5 | 99,9 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 25,597 | 145 | 99.3 % |
 
 ## Missing tournament legal cards
+
+### Wilds of Eldraine (WOE) [2 Cards]
+
+1. [Ashiok, Wicked Manipulator](https://scryfall.com/card/woe/78/ashiok-wicked-manipulator) - PayLife replacement
+1. [Imodane, the Pyrohammer](https://scryfall.com/card/woe/137/imodane-the-pyrohammer) - Damage done single target
 
 ### The Lord of the Rings: Tales of Middle-earth (LTR) [3 Cards]
 
