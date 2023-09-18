@@ -5,16 +5,12 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 2,479 | 1 | 99,9 % |
-| Modern |  17,856 | 4 | 99,8 % |
-| Historic (including Alchemy cards) | 9,121 | 4 | 99,9 % |
+| Standard | 2,479 | 0 | 100 % |
+| Modern |  17,856 | 3 | 99,8 % |
+| Historic (including Alchemy cards) | 9,121 | 3 | 99,9 % |
 | Vintage/Legacy/Commander (including banned & restricted cards)| 25,597 | 144 | 99.3 % |
 
 ## Missing tournament legal cards
-
-### Wilds of Eldraine (WOE) [1 Card]
-
-1. [Ashiok, Wicked Manipulator](https://scryfall.com/card/woe/78/ashiok-wicked-manipulator) - PayLife replacement
 
 ### The Lord of the Rings: Tales of Middle-earth (LTR) [3 Cards]
 
