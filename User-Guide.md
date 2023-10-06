@@ -34,13 +34,26 @@ Forge requires Java to run.
 
 Pro Tip: Don't mix _release_ and _snapshot_ downloads. _**Download and unpack snapshots to their own new folder!**_
 
+### Install Wizard (jar)
+* Run/Double click "forge..SNAPSHOT..**jar**" and click next until the Target Path window appears.
+* Browse to your preferred install directory (create a new directory for clean installation) and click next until installation starts.
+
+![image](https://github.com/Card-Forge/forge/assets/9781539/b7575f49-f6b3-4933-a15f-726314547c4f)
+
+* You can quit the installer after the installation finishes.
+* Run Forge app/exe
+
+
+
+### Manual Extraction (tar.bz2)
+
 * **Desktop Windows**:
-  * Unpack "forge..SNAPSHOT.tar.**bz2**" with any unpacking/unzipping app (e.g. 7-zip, winrar, etc) 
-    * You'll end up with "forge....SNAPSHOT.**tar**".
+  * Unpack "forge...tar.**bz2**" with any unpacking/unzipping app (e.g. 7-zip, winrar, etc) 
+    * You'll end up with "forge...**tar**".
   * Unpack that ".tar" file once more into its own folder. 
   * Run Forge app/exe
 * **Desktop Linux/Mac**:
-  * Unpack "forge..SNAPSHOT.**tar.bz2**" with any unpacking app. (Check your package repository, or app store.)
+  * Unpack "forge...**tar.bz2**" with any unpacking app. (Check your package repository, or app store.)
     * You'll probably end up with just a folder, and fully extracted.
     * If you do end up with a ".tar" file, unpack that file also into it's own folder.
   * Run Forge script; 
