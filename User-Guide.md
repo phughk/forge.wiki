@@ -35,13 +35,12 @@ Forge requires Java to run.
 Pro Tip: Don't mix _release_ and _snapshot_ downloads. _**Download and unpack snapshots to their own new folder!**_
 
 ### Install Wizard (jar)
-* Run/Double click "forge..SNAPSHOT..**jar**" and click next until the Target Path window appears.
+* Run/Double click "forge-desktop...**-installer.jar**" and click next until the Target Path window appears.
 * Browse to your preferred install directory (create a new directory for clean installation) and click next until installation starts.
 
 ![image](https://github.com/Card-Forge/forge/assets/9781539/b7575f49-f6b3-4933-a15f-726314547c4f)
 
-* You can quit the installer after the installation finishes.
-* Run Forge app/exe
+* After the installation finishes, close the installer. Run Forge app/exe
 
 
 
