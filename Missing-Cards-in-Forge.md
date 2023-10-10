@@ -6,16 +6,11 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
 | Standard | 2,479 | 0 | 100 % |
-| Modern |  17,856 | 2 | 99,8 % |
-| Historic (including Alchemy cards) | 9,121 | 2 | 99,9 % |
+| Modern |  17,856 | 0 | 100 % |
+| Historic (including Alchemy cards) | 9,121 | 0 | 100 % |
 | Vintage/Legacy/Commander (including banned & restricted cards)| 25,597 | 143 | 99.3 % |
 
 ## Missing tournament legal cards
-
-### The Lord of the Rings: Tales of Middle-earth (LTR) [2 Cards]
-
-1. [Pippin, Guard of the Citadel](https://scryfall.com/card/ltr/218/pippin-guard-of-the-citadel) - Protection changes
-1. [Display of Power](https://scryfall.com/card/ltr/119/display-of-power) - extend CopySpellAbilityEffect
 
 ### Unfinity (UNF) [99 Cards]
 
