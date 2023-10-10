@@ -8,7 +8,7 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 | Standard | 2,479 | 0 | 100 % |
 | Modern |  17,856 | 0 | 100 % |
 | Historic (including Alchemy cards) | 9,121 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 25,597 | 143 | 99.3 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 25,597 | 140 | 99.3 % |
 
 ## Missing tournament legal cards
 
