@@ -1,0 +1,1 @@
+Directions here to use a docker container to play Forge. Potentially in the future we can have one for developing Forge. 
