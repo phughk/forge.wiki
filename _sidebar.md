@@ -36,6 +36,7 @@
   - [Android Builds](android-builds)
   - [Ownership](ownership)
   - [Simulation AI](simai)
+  - [Docker Container](docker-setup)
 
 - [Customization and Themes](Themes)
   - Skins
