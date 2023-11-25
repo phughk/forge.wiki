@@ -1,6 +1,6 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of Wilds of Eldraine): 26 195
+Total number of unique cards in Forge (as of the release of Wilds of Eldraine): 26 800
 For the latests updates during spoiler season check out the "Projects" tab on Github for information which cards have been added.
 
 | Format  | Total Cards  | Missing Cards | % Completed |
@@ -12,7 +12,7 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 
 ## Missing tournament legal cards
 
-### Doctor Who (WHO) [16 Cards]
+### Doctor Who (WHO) [16 Cards] (not counting new planar cards)
 
 1. [Davros, Dalek Creator](https://scryfall.com/card/who/1/davros-dalek-creator) - Villainous Choice
 1. [Ensnared by the Mara](https://scryfall.com/card/who/84/ensnared-by-the-mara) - Villainous Choice
