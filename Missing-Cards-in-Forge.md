@@ -5,12 +5,35 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 2,479 | 0 | 100 % |
-| Modern |  17,856 | 0 | 100 % |
-| Historic (including Alchemy cards) | 9,121 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 25,597 | 138 | 99.3 % |
+| Standard | 2,764 | 0 | 100 % |
+| Modern |  18,136 | 0 | 100 % |
+| Historic (including Alchemy cards) | 9,436 | 1 | 99,9 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 26,202 | 154| 99.1 % |
 
 ## Missing tournament legal cards
+
+### Doctor Who (WHO) [16 Cards]
+
+1. [Davros, Dalek Creator](https://scryfall.com/card/who/1/davros-dalek-creator) - Villainous Choice
+1. [Ensnared by the Mara](https://scryfall.com/card/who/84/ensnared-by-the-mara) - Villainous Choice
+1. [Genesis of the Daleks](https://scryfall.com/card/who/69/genesis-of-the-daleks) - Villainous Choice
+1. [Great Intelligence's Plan](https://scryfall.com/card/who/133/great-intelligences-plan) - Villainous Choice
+1. [Hunted by The Family](https://scryfall.com/card/who/46/hunted-by-the-family) - Villainous Choice
+1. [Midnight Crusader Shuttle](https://scryfall.com/card/who/179/midnight-crusader-shuttle) - Villainous Choice
+1. [Missy](https://scryfall.com/card/who/8/missy) - Villainous Choice
+1. [Sycorax Commander](https://scryfall.com/card/who/161/sycorax-commander)- Villainous Choice
+1. [The Dalek Emperor](https://scryfall.com/card/who/120/the-dalek-emperor)- Villainous Choice
+1. [The Master, Gallifrey's End](https://scryfall.com/card/who/144/the-master-gallifreys-end)- Villainous Choice
+1. [The Valeyard](https://scryfall.com/card/who/165/the-valeyard) - Villainous Choice
+1. [This Is How It Ends](https://scryfall.com/card/who/70/this-is-how-it-ends)- Villainous Choice
+1. [Susan Foreman](https://scryfall.com/card/who/110/susan-foreman) "Scry" Planar deck
+1. [The Master, Multiplied](https://scryfall.com/card/who/146/the-master-multiplied) Triggered abilities can't cause you to exile
+1. [The Toymaker's Trap](https://scryfall.com/card/who/72/the-toymakers-trap) Number that hasn't been chosen
+1. [Barbara Wright](https://scryfall.com/card/who/14/barbara-wright) Sagas you control have read ahead. (Would require a complete rework on how Sagas work in Forge)
+
+### Alchemy: Wilds of Eldraine (YWOE) [1 Card]
+
+1. [High Fae Prankster](https://scryfall.com/card/ywoe/20/high-fae-prankster) - Perpetually exchange base power
 
 ### Unfinity (UNF) [97 Cards]
 
