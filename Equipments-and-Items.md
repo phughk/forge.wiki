@@ -1,0 +1,10 @@
+# NECK
+##### Phoenix Charm
+1. 
+
+# LEFT
+##### Chandra's Tome
+1. **Effect**:Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/e88b95ce-dd83-48ed-bf77-df997b71bbb6)
+1. **Location**:Chandra's Temple
+
+![Chandra’s Tome fullborder](https://github.com/Card-Forge/forge/assets/67333662/196a5f91-c51c-4dc4-afe6-9bb847ebffb7)
