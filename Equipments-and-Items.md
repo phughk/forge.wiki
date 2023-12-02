@@ -79,6 +79,11 @@
 
 ![afr-250-spare-dagger](https://github.com/Card-Forge/forge/assets/67333662/99a9bcd4-a486-42af-846c-82b34456ce36)
 
+#### Spell Book
+1. **Effect** : Starts with an extra card in your hand
+1. **Location** : Capital Cities
+1. **Price** : 3000 gold
+
 ## Right
 
 #### Iron Shield
@@ -119,6 +124,13 @@
 1. **Price** : 4000 gold
 
 ![Cursed Treasure fullborder](https://github.com/Card-Forge/forge/assets/67333662/27175670-7feb-4cbf-a98c-a55c1f38d4a9)
+
+#### Aladdin's Ring
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Location** : Capital Cities
+1. **Price** : 3000 gold
+
+![9ed-286★-aladdin-s-ring](https://github.com/Card-Forge/forge/assets/67333662/764b5d4f-80a9-4248-9e65-745b0e5a8401)
 
 ## Boots
 #### Leather Boots
