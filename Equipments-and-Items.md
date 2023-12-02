@@ -18,6 +18,7 @@
 1. **Price** : 4000 gold
 
 ## LEFT
+
 #### Chandra's Tome
 1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/e88b95ce-dd83-48ed-bf77-df997b71bbb6)
 1. **Location** : Chandra's Temple
@@ -50,7 +51,6 @@
 
 ![Hivestone fullborder](https://github.com/Card-Forge/forge/assets/67333662/1bdbc48b-ef3e-43a4-99fb-fbdc7861eb98)
 
-
 #### Axt
 1. **Effect** : Extra card starting in your battlefield zone.
 1. **Cost** : 2500
@@ -61,12 +61,31 @@
 #### Bronze Sword
 1. **Effect** : Extra card starting in your battlefield zone.
 1. **Cost** : 2500
-1. **Location** : Capital Cities
+1. **Location** : Waste towns
 
 ![thb-232-bronze-sword](https://github.com/Card-Forge/forge/assets/67333662/200cbfa8-7b97-42ae-be8b-fb3b9a34914f)
 
+#### Steel Sword
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Cost** : 4500
+1. **Location** : Waste towns
+
+![gn3-116-greatsword](https://github.com/Card-Forge/forge/assets/67333662/f4290e1f-9e88-4099-9e16-854cc73f69d9)
+
 
 ## Right
+
+#### Iron Shield
+1. **Effect** : + 2 starting life total
+1. **Location** : Waste Town
+1. **Cost** : 3500
+
+#### Steel Shield
+1. **Effect** : Extra card starting in your battlefield zone
+1. **Location** : Waste Town
+1. **Cost** : 6500
+
+![twar-4-wall](https://github.com/Card-Forge/forge/assets/67333662/8ee1f8ba-0ebf-4fd5-a192-3c27c37ab8fa)
 
 #### Demonic Contract
 1. **Effect** : Extra card starting in your command zone.
