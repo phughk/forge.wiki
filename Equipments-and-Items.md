@@ -5,6 +5,13 @@
 
 ![Phoenix Charm fullborder](https://github.com/Card-Forge/forge/assets/67333662/2d8bcdbd-c020-4ef9-b1cc-20240e197f6e)
 
+#### Piper's Charm
+1. **Effect** : Extra card starting in your command zone.
+1. **Location** : Capital Cities
+1. **Price** : 4000 gold
+
+![Piper's Charm fullborder](https://github.com/Card-Forge/forge/assets/67333662/ca4a4270-6e2e-4a80-bf76-19fa99d66c96)
+
 ## LEFT
 #### Chandra's Tome
 1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/e88b95ce-dd83-48ed-bf77-df997b71bbb6)
@@ -12,9 +19,43 @@
 
 ![Chandra’s Tome fullborder](https://github.com/Card-Forge/forge/assets/67333662/196a5f91-c51c-4dc4-afe6-9bb847ebffb7)
 
+#### Sleep Wand
+1. **Effect** : Extra card starting in your command zone.
+1. **Location** : Capital Cities
+1. **Price** : 4000 gold
+
+![Sleep Wand fullborder](https://github.com/Card-Forge/forge/assets/67333662/37b23723-ad6a-4bff-8919-ab029af23c8d)
+
+#### Farmer's Tools
+1. **Effect** : Extra card starting in your command zone.
+1. **Location** : Capital Cities
+1. **Price** : 6000 gold
+
+![Farmer's Tools fullborder](https://github.com/Card-Forge/forge/assets/67333662/93924eb8-c7d8-4ff6-9993-5489bef9e42e)
+
+#### Battle Standard
+1. **Effect** : Extra card starting in your battlefield zone. and -1 starting life total
+1. **Location** : Goblin encampments
+
+![r_1_1_goblin_ema](https://github.com/Card-Forge/forge/assets/67333662/75e130fa-5bd1-4136-8c97-e1e3557b6222)
+
 ## Right
 #### Demonic Contract
 1. **Effect** : Extra card starting in your command zone.
 1. **Location** : Temple of Liliana
 
 ![Demonic Contract fullborder](https://github.com/Card-Forge/forge/assets/67333662/539a29af-b599-4414-a119-e492078575f3)
+
+#### Hill Giant Club
+1. **Effect** : Extra card starting in your command zone.
+1. **Location** : Capital Cities
+1. **Price** : 2000 gold
+
+![Hill Giant Club fullborder](https://github.com/Card-Forge/forge/assets/67333662/f669a07c-b3a5-483e-a5ea-9b958595dd96)
+
+#### Cursed Treasure
+1. **Effect** : Extra card starting in your command zone.
+1. **Location** : Capital Cities
+1. **Price** : 4000 gold
+
+![Cursed Treasure fullborder](https://github.com/Card-Forge/forge/assets/67333662/27175670-7feb-4cbf-a98c-a55c1f38d4a9)
