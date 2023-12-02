@@ -72,6 +72,12 @@
 
 ![gn3-116-greatsword](https://github.com/Card-Forge/forge/assets/67333662/f4290e1f-9e88-4099-9e16-854cc73f69d9)
 
+#### Dagger
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Cost** : 2500
+1. **Location** : Capital Cities
+
+![afr-250-spare-dagger](https://github.com/Card-Forge/forge/assets/67333662/99a9bcd4-a486-42af-846c-82b34456ce36)
 
 ## Right
 
@@ -86,6 +92,13 @@
 1. **Cost** : 6500
 
 ![twar-4-wall](https://github.com/Card-Forge/forge/assets/67333662/8ee1f8ba-0ebf-4fd5-a192-3c27c37ab8fa)
+
+#### Jungle Shield
+1. **Effect** : Extra card starting in your battlefield zone
+1. **Location** : Capital cities
+1. **Cost** : 3500
+
+![tncc-27-plant](https://github.com/Card-Forge/forge/assets/67333662/a56d07e3-a059-4e15-ad3f-b7be4695a3aa)
 
 #### Demonic Contract
 1. **Effect** : Extra card starting in your command zone.
@@ -108,6 +121,9 @@
 ![Cursed Treasure fullborder](https://github.com/Card-Forge/forge/assets/67333662/27175670-7feb-4cbf-a98c-a55c1f38d4a9)
 
 ## Boots
+#### Leather Boots
+1. **Effect** : Movement speed + 15%.
+1. **Location** : Starting item on Easy and Medium difficulty
 
 #### Iron Boots
 1. **Effect** : Movement speed + 20%.
