@@ -50,7 +50,24 @@
 
 ![Hivestone fullborder](https://github.com/Card-Forge/forge/assets/67333662/1bdbc48b-ef3e-43a4-99fb-fbdc7861eb98)
 
+
+#### Axt
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Cost** : 2500
+1. **Location** : Capital Cities
+
+![Bonesplitter fullborder](https://github.com/Card-Forge/forge/assets/67333662/f83eebc9-4e6b-4f43-a1f1-c53396cffcf8)
+
+#### Bronze Sword
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Cost** : 2500
+1. **Location** : Capital Cities
+
+![thb-232-bronze-sword](https://github.com/Card-Forge/forge/assets/67333662/200cbfa8-7b97-42ae-be8b-fb3b9a34914f)
+
+
 ## Right
+
 #### Demonic Contract
 1. **Effect** : Extra card starting in your command zone.
 1. **Location** : Temple of Liliana
@@ -70,3 +87,27 @@
 1. **Price** : 4000 gold
 
 ![Cursed Treasure fullborder](https://github.com/Card-Forge/forge/assets/67333662/27175670-7feb-4cbf-a98c-a55c1f38d4a9)
+
+## Boots
+
+#### Iron Boots
+1. **Effect** : Movement speed + 20%.
+1. **Location** : Waste towns
+1. **Price** : 2000 gold
+
+#### Steel Boots
+1. **Effect** : Movement speed + 20%. +1 starting life total
+1. **Location** : Waste towns
+1. **Price** : 4500 gold
+
+## Body
+
+#### Iron Armor
+1. **Effect** : +2 starting life total
+1. **Location** : Waste towns
+1. **Price** : 3000 gold
+
+#### Steel Armor
+1. **Effect** : +3 starting life total
+1. **Location** : Waste towns
+1. **Price** : 5000 gold
