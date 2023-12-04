@@ -33,7 +33,7 @@
 
 - [Development]((SM-autoconverted)-how-to-get-started-developing-forge)
   - [IntelliJ Setup](IntelliJ-setup)
-  - [Snapshots and Releases](publishing)
+  - [Snapshots and Releases](Snapshots-and-Releases)
   - [Android Builds](android-builds)
   - [Ownership](ownership)
   - [Simulation AI](simai)
