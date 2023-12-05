@@ -25,8 +25,12 @@ It would be useful for other people to be comfortable with the release process. 
 * Run the https://github.com/Card-Forge/forge/actions/workflows/maven-publish.yml workflow on the new branch
 2. Verify
 * After it completes, download the finished package. Extract it and do a quick verification that it works.
+3. Merge
 * Create a PR from your branch and get it merged as quickly as you can (hopefully before other PRs are merged). 
 * Create a new release from https://github.com/Card-Forge/forge/releases
 * Upload the package and its sha to the create new release page
-3. Marketing
+* For snapshot updates, a few files currently need manual updates. Check out this PR for an example: https://github.com/Card-Forge/forge/pull/4293/files
+(Hopefully in the next few iterations, we'll have this automated during the release)
+
+4. Marketing
 * Advertise in the #announcements channel in the Discord
