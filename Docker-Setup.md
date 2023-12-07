@@ -5,16 +5,16 @@ First clone https://github.com/xanxer6rB/forge-kasm or download as a zip and ext
 # To create the image
 Open a terminal within either forge-kasmVNC or forge-kasmVNC-alpine directory and run: 
 
-" docker build -t forge-kasm . " 
+  docker build -t forge-kasm .
 
 # To run the container
 After the image is built run: 
 
-" docker run -it -p 3000:3000 forge-kasm bash " within chosen directory.
+  docker run -it -p 3000:3000 forge-kasm bash
 
 # To run the container detatched running in the background
 
-" docker run -d -it -p 3000:3000 forge-kasm bash " within chosen directory instead.
+  docker run -d -it -p 3000:3000 forge-kasm bash
 
 # To Access container
 After the container is running, access container at YOUR-IP:3000, localhost:3000 in your web browser.
