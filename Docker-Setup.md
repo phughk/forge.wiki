@@ -3,7 +3,7 @@ Directions here to use a docker container to play Forge:
 First clone https://github.com/xanxer6rB/forge-kasm or download as a zip and extract it in a chosen location
 
 # To create the image
-Open a terminal within either forge-kasmVNC or forge-kasVNC-alpine directory and run: 
+Open a terminal within either forge-kasmVNC or forge-kasmVNC-alpine directory and run: 
 
 " docker build -t forge-kasm . " 
 
