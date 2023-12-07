@@ -4,22 +4,25 @@ First clone https://github.com/xanxer6rB/forge-kasm or download as a zip and ext
 
 # To create the image
 Open a terminal within either forge-kasmVNC or forge-kasmVNC-alpine directory and run: 
-
-  docker build -t forge-kasm .
+```
+docker build -t forge-kasm .
+```
 
 # To run the container
 After the image is built run: 
-
-  docker run -it -p 3000:3000 forge-kasm bash
+```
+docker run -it -p 3000:3000 forge-kasm bash
+```
 
 # To run the container detatched running in the background
-
-  docker run -d -it -p 3000:3000 forge-kasm bash
-
+```
+docker run -d -it -p 3000:3000 forge-kasm bash
+```
+  
 # To Access container
 After the container is running, access container at YOUR-IP:3000, localhost:3000 in your web browser.
 After accessing the container in your browser run one of the following commands:
-
+```
   - To play forge-gui-dekstop: bash /forge.sh
   
   - To play forge-adventure: bash /forge-adventure.sh
@@ -28,5 +31,6 @@ After accessing the container in your browser run one of the following commands:
   - To remove forge directory: bash /remove-forge.sh
 
   - To update forge: bash /update-forge.sh
+```
 
 Potentially in the future we can have one for developing Forge. 
