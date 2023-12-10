@@ -133,6 +133,10 @@
 ![9ed-286★-aladdin-s-ring](https://github.com/Card-Forge/forge/assets/67333662/764b5d4f-80a9-4248-9e65-745b0e5a8401)
 
 ## Boots
+#### Sandals
+1. **Effect** : Movement speed + 10%.
+1. **Location** : Starting item on Hard and Insane difficulty 
+
 #### Leather Boots
 1. **Effect** : Movement speed + 15%.
 1. **Location** : Starting item on Easy and Medium difficulty
@@ -147,10 +151,26 @@
 1. **Location** : Waste towns
 1. **Price** : 4500 gold
 
-#### Slobad's Iron Boots
-1. **Effect** : Extra card starting in your command zone. + 1 life + movement speed + 35%
-1. **Location** : Slobad's Dungeon
+#### Gold Boots
+1. **Effect** : Movement speed + 30%. +2 starting life total
+1. **Location** : Plains Capital Arena
+1. **Price** : 7500 gold
 
+#### Mithril Boots
+1. **Effect** : Movement speed + 30%. +2 starting life total
+1. **Location** : Island Capital Arena 
+1. **Price** : 10000 gold
+
+#### Dark Boots
+1. **Effect** : Movement speed + 30%. -2 starting life total
+1. **Location** : Swamp Capital Shop
+1. **Price** : 3000 gold
+
+![snek](https://github.com/Card-Forge/forge/assets/67333662/ce574fe9-269e-4a62-9ec4-2ad4a43aa04d)
+
+#### Slobad's Iron Boots
+1. **Effect** : Extra card starting in your command zone. + 1 starting life total + movement speed + 35%
+1. **Location** : Slobad's Dungeon
 
 ![Slobad's Iron Boots fullborder](https://github.com/Card-Forge/forge/assets/67333662/df342a9f-b797-41d5-b93f-bec9dc12aa25)
 
