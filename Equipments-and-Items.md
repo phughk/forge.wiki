@@ -29,6 +29,13 @@
 
 ![Hallowed Sigil fullborder](https://github.com/Card-Forge/forge/assets/67333662/74052967-d8da-4d79-9999-6fbc903ef3db)
 
+#### Dark Amulet
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Location** : Swamp Capital Cities
+1. **Price** : 3000 gold
+
+![Necropolis of Azar fullborder](https://github.com/Card-Forge/forge/assets/67333662/38324a83-aa57-4aa4-89aa-007cbf76d0a2)
+
 ## LEFT
 
 #### Chandra's Tome
