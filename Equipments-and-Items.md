@@ -17,6 +17,18 @@
 1. **Location** : Capital Cities
 1. **Price** : 4000 gold
 
+#### Xira's Fancy Hat
+1. **Effect** : +2 starting life + Extra card starting in your command zone.
+1. **Location** : Xira's Hive
+
+![Xira's Hive fullborder](https://github.com/Card-Forge/forge/assets/67333662/5e852d00-60af-4a19-ad0b-3659d751cd19)
+
+#### Hallowed Sigil
+1. **Effect** : Extra card starting in your command zone.
+1. **Location** : Monastery
+
+![Hallowed Sigil fullborder](https://github.com/Card-Forge/forge/assets/67333662/74052967-d8da-4d79-9999-6fbc903ef3db)
+
 ## LEFT
 
 #### Chandra's Tome
