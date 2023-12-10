@@ -173,14 +173,17 @@
 1. **Effect** : Extra card starting in your battlefield zone. And -2 starting life
 1. **Location** : Black Capital Shop
 1. **Price** : 3000 gold
+
 ![snek](https://github.com/Card-Forge/forge/assets/67333662/5467c610-acf7-49ad-91ae-f581784a0cfe)
 
 #### Jace's Signature Hoodie
 1. **Effect** : Extra card starting in your command zone. And -1 starting life. And additional reward multiplier
 1. **Location** : Jace Boss
+
 ![Jace's Signature Hoodie fullborder](https://github.com/Card-Forge/forge/assets/67333662/44093afb-b5c1-4ed7-b0c2-bc5602688b5b)
 
 #### Mantle of Ancient Lore
 1. **Effect** : Extra card starting in your command zone. And +1 starting life
 1. **Location** : Zedruu dungeon
+
 ![Mantle of Ancient Lore fullborder](https://github.com/Card-Forge/forge/assets/67333662/f06e245c-c2e2-411f-8cac-1fade87bd957)
