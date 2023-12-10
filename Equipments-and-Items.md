@@ -147,6 +147,13 @@
 1. **Location** : Waste towns
 1. **Price** : 4500 gold
 
+#### Slobad's Iron Boots
+1. **Effect** : Extra card starting in your command zone. + 1 life + movement speed + 35%
+1. **Location** : Slobad's Dungeon
+
+
+![Slobad's Iron Boots fullborder](https://github.com/Card-Forge/forge/assets/67333662/df342a9f-b797-41d5-b93f-bec9dc12aa25)
+
 ## Body
 
 #### Iron Armor
