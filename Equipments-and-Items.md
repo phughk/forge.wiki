@@ -162,7 +162,7 @@
 1. **Price** : 10000 gold
 
 #### Dark Boots
-1. **Effect** : Movement speed + 30%. -2 starting life total
+1. **Effect** : Extra card starting in your battlefield zone. Movement speed + 30%. -2 starting life total
 1. **Location** : Swamp Capital Shop
 1. **Price** : 3000 gold
 
@@ -173,6 +173,12 @@
 1. **Location** : Slobad's Dungeon
 
 ![Slobad's Iron Boots fullborder](https://github.com/Card-Forge/forge/assets/67333662/df342a9f-b797-41d5-b93f-bec9dc12aa25)
+
+#### Slime-Covered Boots
+1. **Effect** : Extra card starting in your battlefield zone. Movement speed + 20%. -1 starting life total
+1. **Location** : Ooze Boss
+
+![snek](https://github.com/Card-Forge/forge/assets/67333662/70dc37f0-6568-43d4-8099-89f31715b7eb)
 
 ## Body
 
