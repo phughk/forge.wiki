@@ -114,7 +114,7 @@
 1. **Price** : 3000 gold
 
 #### Presence of the Hydra
-1. **Effect** : Extra card starting in your command zone.
+1. **Effect** : Extra card starting in your command zone. [Spellbook](https://scryfall.com/@Simidhimi/decks/86798768-3af5-49c0-a120-feb62e1a0e95)
 1. **Location** : Hydra boss
 
 ![Presence of the Hydra fullborder](https://github.com/Card-Forge/forge/assets/67333662/0b06d4ea-8e10-46be-b7c4-3aecaf9b6d32)
