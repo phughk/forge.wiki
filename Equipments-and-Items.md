@@ -103,12 +103,26 @@
 1. **Location** : Capital Cities
 1. **Price** : 3000 gold
 
+#### Presence of the Hydra
+1. **Effect** : Extra card starting in your command zone.
+1. **Location** : Hydra boss
+
+![Presence of the Hydra fullborder](https://github.com/Card-Forge/forge/assets/67333662/0800c77f-db66-4cf4-a2ee-66486d50c082)
+
+#### Flame Sword
+1. **Effect** : Extra card starting in your command zone.
+1. **Location** : Capital Cities
+1. **Cost** : 3500
+
+![Flame Sword fullborder](https://github.com/Card-Forge/forge/assets/67333662/92ba9d44-daad-44c8-ab42-beffb2a8c99a)
+
 ## Right
 
 #### Iron Shield
 1. **Effect** : + 2 starting life total
 1. **Location** : Waste Town
 1. **Cost** : 3500
+
 
 #### Steel Shield
 1. **Effect** : Extra card starting in your battlefield zone
@@ -150,6 +164,20 @@
 1. **Price** : 3000 gold
 
 ![9ed-286★-aladdin-s-ring](https://github.com/Card-Forge/forge/assets/67333662/764b5d4f-80a9-4248-9e65-745b0e5a8401)
+
+#### Cursed Ring
+1. **Effect** : 3 cards starting in **your opponents** battlefield zone.
+1. **Location** : Capital Cities
+1. **Price** : 3000 gold
+
+![tok](https://github.com/Card-Forge/forge/assets/67333662/1bf9f4ad-0030-4ea6-9905-f6764fbe278d)
+
+#### Death Ring
+1. **Effect** : Extra card starting in your command zone.
+1. **Location** : Capital Cities
+1. **Cost** : 3500
+
+![Death Ring fullborder](https://github.com/Card-Forge/forge/assets/67333662/7a692e73-f005-45c7-91e7-b1c56ddea13c)
 
 ## Boots
 #### Sandals
