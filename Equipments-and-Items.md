@@ -1,8 +1,10 @@
+# Quick Links 
+
 1. [Neck item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#neck)
 1. [Left item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#left)
 1. [Right item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#right)
 1. [Body item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#body)
-1: [Boot item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#boots)
+1. [Boot item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#boots)
 
 
 
@@ -115,7 +117,7 @@
 1. **Effect** : Extra card starting in your command zone.
 1. **Location** : Hydra boss
 
-![Presence of the Hydra fullborder](https://github.com/Card-Forge/forge/assets/67333662/0800c77f-db66-4cf4-a2ee-66486d50c082)
+![Presence of the Hydra fullborder](https://github.com/Card-Forge/forge/assets/67333662/0b06d4ea-8e10-46be-b7c4-3aecaf9b6d32)
 
 #### Flame Sword
 1. **Effect** : Extra card starting in your command zone.
@@ -205,7 +207,7 @@
 1. **Location** : Capital Cities
 1. **Price** : 3000 gold
 
-![thb-234-mirror-shield](https://github.com/Card-Forge/forge/assets/67333662/17f37023-ca3d-453d-b120-f7f90e5d5a03)
+![Uploading thb-234-mirror-shield.jpg…]()
 
 #### Dungeon Map
 1. **Effect** : Extra card starting in your battlefield zone.
