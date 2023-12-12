@@ -1,8 +1,8 @@
-1. [Neck items](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items/_edit#neck)
-1. [Left items](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items/_edit#left)
-1. Right
-1. Body
-1: Boots
+1. [Neck item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#neck)
+1. [Left item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#left)
+1. [Right item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#right)
+1. [Body item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#body)
+1: [Boot item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#boots)
 
 
 
