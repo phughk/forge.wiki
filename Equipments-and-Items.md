@@ -1,3 +1,11 @@
+1. [Neck items](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items/_edit#neck)
+1. [Left items](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items/_edit#left)
+1. Right
+1. Body
+1: Boots
+
+
+
 ## NECK
 #### Phoenix Charm
 1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/9c917d2c-c30d-4638-92ff-2df40120599c)
