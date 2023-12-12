@@ -116,6 +116,19 @@
 
 ![Flame Sword fullborder](https://github.com/Card-Forge/forge/assets/67333662/92ba9d44-daad-44c8-ab42-beffb2a8c99a)
 
+#### Heart-Piercer
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Location** : Capital Cities
+
+![cmm-390-heart-piercer-bow](https://github.com/Card-Forge/forge/assets/67333662/0800bc84-185e-401b-a570-4410693fd25a)
+
+#### Wood Bow
+
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Location** : Capital Cities
+
+![ice-318-fyndhorn-bow](https://github.com/Card-Forge/forge/assets/67333662/f42b169f-09ca-40d8-be04-6f21829e897c)
+
 ## Right
 
 #### Iron Shield
@@ -178,6 +191,28 @@
 1. **Cost** : 3500
 
 ![Death Ring fullborder](https://github.com/Card-Forge/forge/assets/67333662/7a692e73-f005-45c7-91e7-b1c56ddea13c)
+
+#### Mirror Shield
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Location** : Capital Cities
+1. **Price** : 3000 gold
+
+![thb-234-mirror-shield](https://github.com/Card-Forge/forge/assets/67333662/17f37023-ca3d-453d-b120-f7f90e5d5a03)
+
+#### Dungeon Map
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Location** : Capital Cities
+1. **Price** : 3000 gold
+
+![afr-242-dungeon-map](https://github.com/Card-Forge/forge/assets/67333662/d36d2a07-cb15-4ccf-9414-6b8b75253b90)
+
+#### Aladdin's Lamp
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Location** : Capital Cities
+1. **Price** : 3000 gold
+
+![arn-56-aladdin-s-lamp](https://github.com/Card-Forge/forge/assets/67333662/bb557cfc-342d-4545-823e-7e02c2a057a0)
+
 
 ## Boots
 #### Sandals
