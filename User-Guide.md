@@ -3,8 +3,7 @@
   * READ THESE NOTES BEFORE DOWNLOADING SNAPSHOTS:
     * **Please use snapshots for Adventure Mode!**
     * May contain more bugs, bug fixes, **definitely gets newest cards faster** and newer features.
-    * They are **NOT** automatically released, and they are **NOT** daily. (Despite what the folder is named.) 
-    * Snapshots are triggered manually, and provided when the dev team has time.
+    * These are **NOW** automatically released daily.
     * If the snapshot isn't in the location below, it's because its in the middle of uploading a new snapshot. Come back later to grab it.
   * [_**CLICK HERE FOR DOWNLOAD LINKS - Forge SNAPSHOT Version (DESKTOP/ANDROID)**_](https://downloads.cardforge.org/dailysnapshots/)
 * **Android Update Extra Info**
@@ -22,11 +21,11 @@
 
 **Forge Requires Java** to run, please make sure you have Java installed on your machine prior to attempting to run. You're free to choose either version, some newer 'java features' are not available in JRE8, but it does not affect the game play or performance. "Its just a number, it doesn't mean it's better."
 
-* **Java Runtime Environment 8 (JRE8)**; Oracle recommends JRE8 for consumers, and can be downloaded here
-  - Download - [https://www.java.com/download/ie_manual.jsp](https://www.java.com/download/ie_manual.jsp)
 * **Java Standard Edition (SE) 17, 19 or higher's Runtime Environment**; is "not for consumers", and can be acquired through the Standard Edition Development Kit (JDK) or the OpenJDK. Continued development provides new features in those editions, therefore you need the Java Development Kit to have those newer editions;
   - Download - [https://jdk.java.net/](https://jdk.java.net/)
   - Source Code - [https://github.com/openjdk/jdk/](https://github.com/openjdk/jdk/)
+* **Java Runtime Environment 8 (JRE8)**; Oracle recommends JRE8 for consumers but we prefer using 11+
+  - Download - [https://www.java.com/download/ie_manual.jsp](https://www.java.com/download/ie_manual.jsp)
 
 # Install and Run
 
