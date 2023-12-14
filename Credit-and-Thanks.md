@@ -22,7 +22,7 @@ Some of the sprites and tiles that are used in Adventure mode come from external
 ### Adventure
 1. Battle = Rising Legion - Derek Fiechter//Assyrian Fortress - Derek Fiechter//Goblin Raid - Brandon Fiechter//  As we Marched -  Vindsvept //  Mecha Dwarves - Derek Fiechter
 1. Boss = 
-1. Inn= Wild Boar's Inn - Brandon Fiechter// Friendly Village - Logan Epic Canto //The Land of Gnomes - Logan Epic Canto//Dance of the Red Lights- Logan Epic Canto
+1. Inn= Wild Boar's Inn - Brandon Fiechter// Black Rock - Logan Epic Canto //The Land of Gnomes - Logan Epic Canto//Dance of the Red Lights- Logan Epic Canto // Poland - Brandon Fiechter // Tir Nan Og - Logan Epic Canto // Village Consort -Kevin Macleod
 1. Dungeon = Swamp Witch - Derek Fiechter // Giant Mushrooms - Derek Fiechter// Cobweb Fairies - Derek Fiechter
 1. Menus = Vindsvept - Wanderer // Vindsvept - Lake of Light
 1. Waste biome = Vindsvept - Through the Woods we Ran // Vindsvept - Adventure
