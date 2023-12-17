@@ -7,8 +7,8 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 | --------------- | --------------- | --------------- | --------------- |
 | Standard | 2,764 | 0 | 100 % |
 | Modern |  18,136 | 0 | 100 % |
-| Historic (including Alchemy cards) | 9,436 | 1 | 99,9 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 26,202 | 154| 99.1 % |
+| Historic (including Alchemy cards) | 9,436 | 0 | 100 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 26,202 | 152 | 99.1 % |
 
 ## Missing tournament legal cards
 
@@ -28,12 +28,8 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 1. [This Is How It Ends](https://scryfall.com/card/who/70/this-is-how-it-ends)- Villainous Choice
 1. [Susan Foreman](https://scryfall.com/card/who/110/susan-foreman) "Scry" Planar deck
 1. [The Master, Multiplied](https://scryfall.com/card/who/146/the-master-multiplied) Triggered abilities can't cause you to exile
-1. [The Toymaker's Trap](https://scryfall.com/card/who/72/the-toymakers-trap) Number that hasn't been chosen
 1. [Barbara Wright](https://scryfall.com/card/who/14/barbara-wright) Sagas you control have read ahead. (Would require a complete rework on how Sagas work in Forge)
-
-### Alchemy: Wilds of Eldraine (YWOE) [1 Card]
-
-1. [High Fae Prankster](https://scryfall.com/card/ywoe/20/high-fae-prankster) - Perpetually exchange base power
+1. [The Celestial Toymaker](https://scryfall.com/card/sld/1582/the-celestial-toymaker) (Secret Lair) spell or ability that caused one or more players to guess or to group cards or permanents into a pile this turn
 
 ### Unfinity (UNF) [97 Cards]
 
