@@ -12,9 +12,9 @@
 
 * **Releases**;
   * READ THESE NOTES BEFORE DOWNLOADING RELEASES: 
-    - Our release bot broke around our move to Github, and is partially fixed for Desktop. Please use snapshots for Android users.
     - "Releases" are really intended where "99% cards implemented are working and stable."
     - If you are looking for newly spoiled cards as soon as possible, grab the snapshot instead.
+    - The current release mechanism is failing unexpectedly for Android. So just stick with snapshots for Android users. 
   * [_**CLICK HERE FOR DOWNLOAD LINKS - RELEASE DESKTOP**_](https://github.com/Card-Forge/forge/releases)
 
 # Java Requirement
@@ -31,17 +31,7 @@
 
 Forge requires Java to run.
 
-Pro Tip: Don't mix _release_ and _snapshot_ downloads. _**Download and unpack snapshots to their own new folder!**_
-
-### Install Wizard (jar)
-* Run/Double click "forge-desktop...**-installer.jar**" and click next until the Target Path window appears. If double clicking the .jar file doesn't load the main interface you can run it via terminal/command line ```java -jar FILENAME.jar``` where FILENAME is the name of the installer.
-* Browse to your preferred install directory (create a new directory for clean installation) and click next until installation starts.
-
-![image](https://github.com/Card-Forge/forge/assets/9781539/b7575f49-f6b3-4933-a15f-726314547c4f)
-
-* After the installation finishes, close the installer. Run Forge app/exe
-
-
+_**Download and unpack all packages to their own new folder!**_
 
 ### Manual Extraction (tar.bz2)
 
@@ -58,6 +48,7 @@ Pro Tip: Don't mix _release_ and _snapshot_ downloads. _**Download and unpack sn
     * Linux: Run the ".sh" file in a terminal (double clicking might work.)
     * MacOS/OSX: Run the ".command" file by double clicking in Finder, or run from the terminal.
        * If the command file doesn't appear to do anything, you'll need to [modify the permissions to be executable.](https://support.apple.com/guide/terminal/make-a-file-executable-apdd100908f-06b3-4e63-8a87-32e71241bab4/mac) (This is a temporary bug in the build process.)
+       * Additionally OSX needs to have a JRE AND a JDK installed because reasons. 
 * **Android**:
   * Sideload/Install "forge...apk"
   * Run Forge
@@ -74,14 +65,10 @@ Pro Tip: Don't mix _release_ and _snapshot_ downloads. _**Download and unpack sn
 # System Requirements and Historic Details
 
 Since Forge is written in Java, it is compatible on any Operating System
-that can run the Java Runtime Environment. As of version 1.5.65, the
-content downloader inside Forge requires Java 8(u101), and is the last
-version to support Java 7 - beginning with version 1.6.0 Forge requires
+that can run the Java Runtime Environment. Forge requires
 Java 8 (Forge is not backwards compatible with older versions of Java).
-Forge version 1.0.15 is the last version compatible with Java 5. Some
-previous beta versions may require JRE 6 as they have used methods that
-did not exist in JRE 5. If you have difficulties with your System not
-working with Forge, please come to the Discord so we can attempt to help.
+If you have difficulties with your System not working with Forge, 
+please come to the Discord so we can attempt to help.
 This program works best with a screen resolution of **1024 by 768** or
 better. Forge can now have it's window minimized to **800 by 600**
 pixels but this may make the display area cramped and possibly limit
