@@ -1,37 +1,24 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of Wilds of Eldraine): 26 800
+Total number of unique cards in Forge (as of the release of Lost Cavers on Ixalan: Alchemy): 26 800
 For the latests updates during spoiler season check out the "Projects" tab on Github for information which cards have been added.
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
 | Standard | 2,764 | 0 | 100 % |
-| Modern |  18,136 | 0 | 100 % |
-| Historic (including Alchemy cards) | 9,436 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 26,202 | 152 | 99.1 % |
+| Modern |  18.136 | 0 | 100 % |
+| Historic (including Alchemy cards) | 9,675 | 0 | 100 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 26.208 | 140 | 99.5 % |
 
 ## Missing tournament legal cards
 
-### Doctor Who (WHO) [16 Cards] (not counting new planar cards)
+### Doctor Who (WHO) [3 Cards] (not counting new planar cards)
 
-1. [Davros, Dalek Creator](https://scryfall.com/card/who/1/davros-dalek-creator) - Villainous Choice
-1. [Ensnared by the Mara](https://scryfall.com/card/who/84/ensnared-by-the-mara) - Villainous Choice
-1. [Genesis of the Daleks](https://scryfall.com/card/who/69/genesis-of-the-daleks) - Villainous Choice
-1. [Great Intelligence's Plan](https://scryfall.com/card/who/133/great-intelligences-plan) - Villainous Choice
-1. [Hunted by The Family](https://scryfall.com/card/who/46/hunted-by-the-family) - Villainous Choice
-1. [Midnight Crusader Shuttle](https://scryfall.com/card/who/179/midnight-crusader-shuttle) - Villainous Choice
-1. [Missy](https://scryfall.com/card/who/8/missy) - Villainous Choice
-1. [Sycorax Commander](https://scryfall.com/card/who/161/sycorax-commander)- Villainous Choice
-1. [The Dalek Emperor](https://scryfall.com/card/who/120/the-dalek-emperor)- Villainous Choice
-1. [The Master, Gallifrey's End](https://scryfall.com/card/who/144/the-master-gallifreys-end)- Villainous Choice
-1. [The Valeyard](https://scryfall.com/card/who/165/the-valeyard) - Villainous Choice
-1. [This Is How It Ends](https://scryfall.com/card/who/70/this-is-how-it-ends)- Villainous Choice
-1. [Susan Foreman](https://scryfall.com/card/who/110/susan-foreman) "Scry" Planar deck
 1. [The Master, Multiplied](https://scryfall.com/card/who/146/the-master-multiplied) Triggered abilities can't cause you to exile
 1. [Barbara Wright](https://scryfall.com/card/who/14/barbara-wright) Sagas you control have read ahead. (Would require a complete rework on how Sagas work in Forge)
 1. [The Celestial Toymaker](https://scryfall.com/card/sld/1582/the-celestial-toymaker) (Secret Lair) spell or ability that caused one or more players to guess or to group cards or permanents into a pile this turn
 
-### Unfinity (UNF) [97 Cards]
+### Unfinity (UNF) [96 Cards]
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code. 
 
@@ -39,7 +26,6 @@ Unfinity introduced around 125 new cards that are eternal-legal. Before we can i
 1. [Vedalken Squirrel-Whacker](https://scryfall.com/card/unf/63/vedalken-squirrel-whacker) - Dice Roll Changes
 1. [Night Shift of the Living Dead](https://scryfall.com/card/unf/81/night-shift-of-the-living-dead) Dice Roll Changes
 1. [Starlight Spectacular](https://scryfall.com/card/unf/28/starlight-spectacular) - "Each of those creatures gets +1/+1 until end of turn for each creature chosen before it. "
-1. [Magar of the Magic Strings](https://scryfall.com/card/unf/171/magar-of-the-magic-strings) - Noted Name
 1. [Exchange of Words](https://scryfall.com/card/unf/45/exchange-of-words) - Exchange text box
 1. [Embiggen](https://scryfall.com/card/unf/137/embiggen) - for each supertype, card type, and subtype it has
 1. [Baaallerina](https://scryfall.com/card/unf/35/baaallerina) - Sticker
