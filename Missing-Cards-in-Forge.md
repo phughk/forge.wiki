@@ -1,6 +1,6 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of Lost Cavers on Ixalan: Alchemy): 26 800
+Total number of unique cards in Forge (as of the release of Lost Cavers on Ixalan: Alchemy): 26 835
 For the latests updates during spoiler season check out the "Projects" tab on Github for information which cards have been added.
 
 | Format  | Total Cards  | Missing Cards | % Completed |
