@@ -48,6 +48,15 @@
 
 ## LEFT
 
+#### Kiora's Bident
+1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/7fdd8d06-c0c5-487e-a7e7-3050f6d19bed)
+Starting life Modifier": -1,
+Extra card starting in your battlefield zone: Kraken Hatchling
+1. **Location** : Kiora Island
+
+![Kiora's Bident fullborder](https://github.com/Card-Forge/forge/assets/67333662/bcc003e2-5195-41a3-a277-176ed0d123ec)
+![bbd-121-kraken-hatchling](https://github.com/Card-Forge/forge/assets/67333662/b5ae9dd9-7e7b-4cfe-9357-09e8d8c33af0)
+
 #### Chandra's Tome
 1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/e88b95ce-dd83-48ed-bf77-df997b71bbb6)
 1. **Location** : Chandra's Temple
@@ -92,14 +101,14 @@
 1. **Cost** : 2500
 1. **Location** : Waste towns
 
-![thb-232-bronze-sword](https://github.com/Card-Forge/forge/assets/67333662/200cbfa8-7b97-42ae-be8b-fb3b9a34914f)
+![thb-232-bronze-sword](https://github.com/Card-Forge/forge/assets/67333662/e58c82dd-3e70-4651-9620-d0e458c22ec1)
 
 #### Steel Sword
 1. **Effect** : Extra card starting in your battlefield zone.
 1. **Cost** : 4500
 1. **Location** : Waste towns
 
-![gn3-116-greatsword](https://github.com/Card-Forge/forge/assets/67333662/f4290e1f-9e88-4099-9e16-854cc73f69d9)
+![gn3-116-greatsword](https://github.com/Card-Forge/forge/assets/67333662/3ee57c21-0462-48f7-9a15-a25d361a7465)
 
 #### Dagger
 1. **Effect** : Extra card starting in your battlefield zone.
