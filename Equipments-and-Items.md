@@ -48,6 +48,15 @@
 
 ## LEFT
 
+#### Teferi's Staff
+1. **Effect** : Extra card starting in your command zone. 
+Life Modifier: + 2
+1. **Location** : Slimefoot's Swamp
+
+![Slimefoot's Slimy Staff fullborder](https://github.com/Card-Forge/forge/assets/67333662/89436738-210e-4e41-b3d3-01d3975ad2e3)
+
+![vma-293-bayou](https://github.com/Card-Forge/forge/assets/67333662/c3bfd5f7-ee72-4784-a7f2-59a7780007c3)
+
 #### Tibalt's Bag of Tricks
 
 1. **Effect** : Extra card starting in your command zone. 
