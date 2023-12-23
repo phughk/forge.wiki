@@ -5,8 +5,8 @@
 1. [Right item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#right)
 1. [Body item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#body)
 1. [Boot item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#boots)
-
-
+1. [Ability 1 item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#ability1)
+1. [Ability 2 item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#ability2)
 
 ## NECK
 #### Phoenix Charm
@@ -48,7 +48,13 @@
 
 ## LEFT
 
-#### Teferi's Staff
+#### The Underworld Cookbook
+1. **Effect** : Extra card starting in your battlefield zone. 
+1. **Location** : Zedruu's City
+
+![mh2-240-the-underworld-cookbook](https://github.com/Card-Forge/forge/assets/67333662/2fdb3032-8745-4b77-a78e-b4f405a4719d)
+
+#### Slimefoot's Slimy Staff
 1. **Effect** : Extra card starting in your command zone. 
 Life Modifier: + 2
 1. **Location** : Slimefoot's Swamp
@@ -298,6 +304,12 @@ Extra card starting in your battlefield zone: Kraken Hatchling
 
 ![Nahiri's Armory fullborder](https://github.com/Card-Forge/forge/assets/67333662/d46e4264-e004-4bcb-8454-8702d5716ae7)
 
+#### Chicken Egg
+1. **Effect** : Extra card starting in your battlefield zone. 
+1. **Location** : Secret :)
+
+![ugl-41-chicken-egg](https://github.com/Card-Forge/forge/assets/67333662/9af1d091-a3a4-4eb3-83bb-3bb34eaf0c92)
+
 ## Boots
 #### Sandals
 1. **Effect** : Movement speed + 10%.
@@ -387,3 +399,61 @@ Extra card starting in your battlefield zone: Kraken Hatchling
 1. **Location** : Zedruu dungeon
 
 ![Mantle of Ancient Lore fullborder](https://github.com/Card-Forge/forge/assets/67333662/f06e245c-c2e2-411f-8cac-1fade87bd957)
+
+## ability1
+
+#### White Staff
+1. **Effect**: Heals half of your life for 5 shards
+1. **Location** : Capital cities
+1. **Cost**: 5000
+
+#### Black Staff
+1. **Effect**: Hide from your enemies for 5 shards
+1. **Location** : Capital cities
+1. **Cost**: 5000
+
+#### Blue Staff
+1. **Effect**: Let's you fly for 5 shards
+1. **Location** : Capital cities
+1. **Cost**: 5000
+
+#### Red Staff
+1. **Effect**: Kills the closest enemy in the overworld (non-dungeon) for 5 shards
+1. **Location** : Capital cities
+1. **Cost**: 5000
+
+#### Green Staff
+1. **Effect**: Doubles your speed for 5 shards
+1. **Location** : Capital cities
+1. **Cost**: 5000
+
+## ability2
+
+#### Green Rune
+1. **Effect**: Teleports you to the forest capital for 1 shard.
+1. **Location** : Capital cities
+1. **Cost**: 500
+
+#### Black Rune
+1. **Effect**: Teleports you to the swamp capital for 1 shard.
+1. **Location** : Capital cities
+1. **Cost**: 500
+
+#### White Rune
+1. **Effect**: Teleports you to the plains capital for 1 shard.
+1. **Location** : Capital cities
+1. **Cost**: 500
+
+#### Red Rune
+1. **Effect**: Teleports you to the mountain capital for 1 shard.
+1. **Location** : Capital cities
+1. **Cost**: 500
+
+#### Blue Rune
+1. **Effect**: Teleports you to the island capital for 1 shard.
+1. **Location** : Capital cities
+1. **Cost**: 500
+
+#### Blue Rune
+1. **Effect**: Teleports you to the center for 1 shard.
+1. **Location** : Starting area
