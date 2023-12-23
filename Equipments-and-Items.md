@@ -48,6 +48,13 @@
 
 ## LEFT
 
+#### Teferi's Staff
+1. **Effect** : Extra card starting in your command zone. 
+Life Modfier: + 1, Card reward bonus +1
+1. **Location** : Teferi Hideout
+
+![Teferi's Staff fullborder](https://github.com/Card-Forge/forge/assets/67333662/7ce2d17c-4327-4705-b23e-aff2e49ffa70)
+
 #### Giant Scythe
 1. **Effect** : Extra card starting in your command zone. 
 Life Modfier: + 1
@@ -55,8 +62,16 @@ Life Modfier: + 1
 
 ![Giant Scythe fullborder](https://github.com/Card-Forge/forge/assets/67333662/3b9bb726-ee93-453b-a2d3-c64ee768ed72)
 
+#### Zedruu's Lantern
+1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/bdaa39ed-b4b3-4157-aa85-98e313750dd0)
+Starting life Modifier": +1
+1. **Location** : Zedruu's City
+
+![Zedruu's Lantern fullborder](https://github.com/Card-Forge/forge/assets/67333662/ac92c5ba-a994-41d8-a6a6-e169a70fa500)
+
+
 #### Garruk's Mighty Axe
-1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/7fdd8d06-c0c5-487e-a7e7-3050f6d19bed)
+1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/47041427-b5d3-4faf-8f7b-1e1e004fa8ab?as=visual&with=usd)
 Starting life Modifier": +3
 1. **Location** : Garruk Forest
 
