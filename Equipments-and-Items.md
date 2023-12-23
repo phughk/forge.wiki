@@ -320,6 +320,19 @@ Extra card starting in your battlefield zone: Kraken Hatchling
 
 ![snek](https://github.com/Card-Forge/forge/assets/67333662/70dc37f0-6568-43d4-8099-89f31715b7eb)
 
+#### Unhallowed Sigil
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Location** : Monastery
+
+![Sigil of Torment fullborder](https://github.com/Card-Forge/forge/assets/67333662/7a363922-62d7-4ec9-9cce-14e6bcb55782)
+
+#### Grolnok's Skin
+1. **Effect** : Extra card starting in your battlefield zone. Lifemodifier: +3  [Spellbook](https://scryfall.com/@Simidhimi/decks/bf16e555-4efb-488b-a05c-25296807777c)
+1. **Location** : Grolnok's Bog
+
+![Grolnok's Skin fullborder](https://github.com/Card-Forge/forge/assets/67333662/6d93aa0d-e726-4ecb-a763-fecfeb0cbda5)
+
+
 ## Body
 
 #### Iron Armor
