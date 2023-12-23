@@ -46,6 +46,11 @@
 
 ![Necropolis of Azar fullborder](https://github.com/Card-Forge/forge/assets/67333662/38324a83-aa57-4aa4-89aa-007cbf76d0a2)
 
+#### Manasight Amulet
+1. **Effect** : Grants Manasight, letting you know the colors used by your adversaries.
+1. **Location** : Capital Cities
+1. **Price** : 1000 gold
+
 ## LEFT
 
 #### The Underworld Cookbook
@@ -310,6 +315,31 @@ Extra card starting in your battlefield zone: Kraken Hatchling
 
 ![ugl-41-chicken-egg](https://github.com/Card-Forge/forge/assets/67333662/9af1d091-a3a4-4eb3-83bb-3bb34eaf0c92)
 
+#### Fortune Coin
+1. **Effect** : Better card rewards when defeating enemies but less gold reward
+1. **Location** : Capital cities
+
+#### Shell Wand
+1. **Effect** : Opponent starting life -2
+1. **Location** : Capital cities
+1. **Price** : 1000
+
+#### Kite Shield
+1. **Effect** : Opponent starting life -2
+1. **Location** : Capital cities
+
+#### Ring of Renewal
+1. **Effect** : Opponent starting life -2
+1. **Location** : Capital cities
+
+#### Prism Ring
+1. **Effect** : Opponent starting life -2
+1. **Location** : Capital cities
+
+#### Ring of Immortals
+1. **Effect** : Opponent starting life -2
+1. **Location** : Capital cities
+
 ## Boots
 #### Sandals
 1. **Effect** : Movement speed + 10%.
@@ -400,7 +430,7 @@ Extra card starting in your battlefield zone: Kraken Hatchling
 
 ![Mantle of Ancient Lore fullborder](https://github.com/Card-Forge/forge/assets/67333662/f06e245c-c2e2-411f-8cac-1fade87bd957)
 
-## ability1
+## ABILITY1
 
 #### White Staff
 1. **Effect**: Heals half of your life for 5 shards
@@ -427,7 +457,7 @@ Extra card starting in your battlefield zone: Kraken Hatchling
 1. **Location** : Capital cities
 1. **Cost**: 5000
 
-## ability2
+## ABILITY2
 
 #### Green Rune
 1. **Effect**: Teleports you to the forest capital for 1 shard.
