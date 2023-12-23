@@ -48,6 +48,20 @@
 
 ## LEFT
 
+#### Giant Scythe
+1. **Effect** : Extra card starting in your command zone. 
+Life Modfier: + 1
+1. **Location** : Scarecrow Farm
+
+![Giant Scythe fullborder](https://github.com/Card-Forge/forge/assets/67333662/3b9bb726-ee93-453b-a2d3-c64ee768ed72)
+
+#### Garruk's Mighty Axe
+1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/7fdd8d06-c0c5-487e-a7e7-3050f6d19bed)
+Starting life Modifier": +3
+1. **Location** : Garruk Forest
+
+![Garruk's Mighty Axe fullborder](https://github.com/Card-Forge/forge/assets/67333662/e8db8194-9d3b-44c3-a417-9ee9121686cf)
+
 #### Kiora's Bident
 1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/7fdd8d06-c0c5-487e-a7e7-3050f6d19bed)
 Starting life Modifier": -1,
