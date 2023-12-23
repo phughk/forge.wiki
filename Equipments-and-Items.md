@@ -48,27 +48,35 @@
 
 ## LEFT
 
+#### Tibalt's Bag of Tricks
+
+1. **Effect** : Extra card starting in your command zone. 
+[Tibalt's Devils](https://scryfall.com/@Simidhimi/decks/1d5cc465-ac4a-496f-bac1-dc313c540375)[Tibalt's Spells](https://scryfall.com/@Simidhimi/decks/8267bb6a-a226-4ec2-946e-a419372b97dc)[Tibalt's Spellbook](https://scryfall.com/@Simidhimi/decks/b2d248bc-e16f-49fe-94dc-28ac2b6ab5b5)
+Life Modifier: + 1, Card reward bonus +1
+1. **Location** : Tibalt's Fortress
+
+![Tibalt's Bag of Tricks fullborder](https://github.com/Card-Forge/forge/assets/67333662/ac9732a4-6276-45b2-bcae-68a9bed4a5f8)
+
 #### Teferi's Staff
 1. **Effect** : Extra card starting in your command zone. 
-Life Modfier: + 1, Card reward bonus +1
+Life Modifier: + 1, Card reward bonus +1
 1. **Location** : Teferi Hideout
 
 ![Teferi's Staff fullborder](https://github.com/Card-Forge/forge/assets/67333662/7ce2d17c-4327-4705-b23e-aff2e49ffa70)
 
 #### Giant Scythe
 1. **Effect** : Extra card starting in your command zone. 
-Life Modfier: + 1
+Life Modifier: + 1
 1. **Location** : Scarecrow Farm
 
 ![Giant Scythe fullborder](https://github.com/Card-Forge/forge/assets/67333662/3b9bb726-ee93-453b-a2d3-c64ee768ed72)
 
 #### Zedruu's Lantern
 1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/bdaa39ed-b4b3-4157-aa85-98e313750dd0)
-Starting life Modifier": +1
+Starting life Modifier: +1
 1. **Location** : Zedruu's City
 
 ![Zedruu's Lantern fullborder](https://github.com/Card-Forge/forge/assets/67333662/ac92c5ba-a994-41d8-a6a6-e169a70fa500)
-
 
 #### Garruk's Mighty Axe
 1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/47041427-b5d3-4faf-8f7b-1e1e004fa8ab?as=visual&with=usd)
