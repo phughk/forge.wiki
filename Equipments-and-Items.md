@@ -271,6 +271,23 @@ Extra card starting in your battlefield zone: Kraken Hatchling
 
 ![arn-56-aladdin-s-lamp](https://github.com/Card-Forge/forge/assets/67333662/bb557cfc-342d-4545-823e-7e02c2a057a0)
 
+#### Unhallowed Sigil
+1. **Effect** : Extra card starting in your battlefield zone.
+1. **Location** : Monastery
+
+![Sigil of Torment fullborder](https://github.com/Card-Forge/forge/assets/67333662/7a363922-62d7-4ec9-9cce-14e6bcb55782)
+
+#### Grolnok's Skin
+1. **Effect** : Extra card starting in your battlefield zone. Lifemodifier: +3  [Spellbook](https://scryfall.com/@Simidhimi/decks/bf16e555-4efb-488b-a05c-25296807777c)
+1. **Location** : Grolnok's Bog
+
+![Grolnok's Skin fullborder](https://github.com/Card-Forge/forge/assets/67333662/6d93aa0d-e726-4ecb-a763-fecfeb0cbda5)
+
+#### Nahiri's Armory
+1. **Effect** : Extra card starting in your battlefield zone. Lifemodifier: +3  [Spellbook](https://scryfall.com/@Simidhimi/decks/b7a18cab-c10c-4ad4-80ba-aba88649ef27)
+1. **Location** : Nahiri's Outpost
+
+![Nahiri's Armory fullborder](https://github.com/Card-Forge/forge/assets/67333662/d46e4264-e004-4bcb-8454-8702d5716ae7)
 
 ## Boots
 #### Sandals
@@ -319,18 +336,6 @@ Extra card starting in your battlefield zone: Kraken Hatchling
 1. **Location** : Ooze Boss
 
 ![snek](https://github.com/Card-Forge/forge/assets/67333662/70dc37f0-6568-43d4-8099-89f31715b7eb)
-
-#### Unhallowed Sigil
-1. **Effect** : Extra card starting in your battlefield zone.
-1. **Location** : Monastery
-
-![Sigil of Torment fullborder](https://github.com/Card-Forge/forge/assets/67333662/7a363922-62d7-4ec9-9cce-14e6bcb55782)
-
-#### Grolnok's Skin
-1. **Effect** : Extra card starting in your battlefield zone. Lifemodifier: +3  [Spellbook](https://scryfall.com/@Simidhimi/decks/bf16e555-4efb-488b-a05c-25296807777c)
-1. **Location** : Grolnok's Bog
-
-![Grolnok's Skin fullborder](https://github.com/Card-Forge/forge/assets/67333662/6d93aa0d-e726-4ecb-a763-fecfeb0cbda5)
 
 
 ## Body
