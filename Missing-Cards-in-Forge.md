@@ -8,14 +8,13 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 | Standard | 2,764 | 0 | 100 % |
 | Modern |  18.136 | 0 | 100 % |
 | Historic (including Alchemy cards) | 9,675 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 26.208 | 140 | 99.5 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 26.208 | 139 | 99.5 % |
 
 ## Missing tournament legal cards
 
-### Doctor Who (WHO) [3 Cards] (not counting new planar cards)
+### Doctor Who (WHO) [2 Cards] (not counting new planar cards)
 
 1. [The Master, Multiplied](https://scryfall.com/card/who/146/the-master-multiplied) Triggered abilities can't cause you to exile
-1. [Barbara Wright](https://scryfall.com/card/who/14/barbara-wright) Sagas you control have read ahead. (Would require a complete rework on how Sagas work in Forge)
 1. [The Celestial Toymaker](https://scryfall.com/card/sld/1582/the-celestial-toymaker) (Secret Lair) spell or ability that caused one or more players to guess or to group cards or permanents into a pile this turn
 
 ### Unfinity (UNF) [96 Cards]
