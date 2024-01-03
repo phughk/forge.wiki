@@ -19,7 +19,9 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 
 ### Unfinity (UNF) [96 Cards]
 
-Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code. 
+Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code.
+
+Attraction break the "Same Card = same logic" Rule which having different cards with different Attraction Lights on.
 
 1. [Xenosquirrels](https://scryfall.com/card/unf/96/xenosquirrels) - Dice Roll Changes
 1. [Vedalken Squirrel-Whacker](https://scryfall.com/card/unf/63/vedalken-squirrel-whacker) - Dice Roll Changes
