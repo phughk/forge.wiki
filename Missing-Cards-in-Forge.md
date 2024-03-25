@@ -8,13 +8,9 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 | Standard | 2,764 | 0 | 100 % |
 | Modern |  18.136 | 0 | 100 % |
 | Historic (including Alchemy cards) | 9,675 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 26.208 | 138 | 99.5 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 26.208 | 137 | 99.5 % |
 
 ## Missing tournament legal cards
-
-### Secret Lair Drop (SLD) [1 Cards] 
-
-1. [The Celestial Toymaker](https://scryfall.com/card/sld/1582/the-celestial-toymaker) (Secret Lair) spell or ability that caused one or more players to guess or to group cards or permanents into a pile this turn
 
 ### Unfinity (UNF) (October 2022) [96 Cards]
 
