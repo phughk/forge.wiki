@@ -5,10 +5,10 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 2,764 | 0 | 100 % |
-| Modern |  18.136 | 0 | 100 % |
-| Historic (including Alchemy cards) | 9,675 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 26.208 | 137 | 99.5 % |
+| Standard | 3,037 | 0 | 100 % |
+| Modern |  18,402 | 0 | 100 % |
+| Historic (including Alchemy cards) | 10,000 | 0 | 100 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 26,679 | 137 | 99.5 % |
 
 ## Missing tournament legal cards
 
