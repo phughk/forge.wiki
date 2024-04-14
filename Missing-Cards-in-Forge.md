@@ -1,18 +1,18 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of Lost Cavers on Ixalan: Alchemy): 26 835
+Total number of unique cards in Forge (as of the release of Outlaws of Thunder Junction): 27 697
 For the latests updates during spoiler season check out the "Projects" tab on Github for information which cards have been added.
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 3,037 | 0 | 100 % |
-| Modern |  18,402 | 0 | 100 % |
-| Historic (including Alchemy cards) | 10,000 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 26,679 | 137 | 99.5 % |
+| Standard | 3,335 | 0 | 100 % |
+| Modern |  18,688 | 0 | 100 % |
+| Historic (including Alchemy cards) | 10,315  | 0 | 100 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 26,999 | 119 | 99.6 % |
 
 ## Missing tournament legal cards
 
-### Unfinity (UNF) (October 2022) [96 Cards]
+### Unfinity (UNF) (October 2022) [94 Cards]
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code.
 
@@ -21,9 +21,7 @@ Attraction break the "Same Card = same logic" Rule which having different cards 
 1. [Xenosquirrels](https://scryfall.com/card/unf/96/xenosquirrels) - Dice Roll Changes
 1. [Vedalken Squirrel-Whacker](https://scryfall.com/card/unf/63/vedalken-squirrel-whacker) - Dice Roll Changes
 1. [Night Shift of the Living Dead](https://scryfall.com/card/unf/81/night-shift-of-the-living-dead) Dice Roll Changes
-1. [Starlight Spectacular](https://scryfall.com/card/unf/28/starlight-spectacular) - "Each of those creatures gets +1/+1 until end of turn for each creature chosen before it. "
 1. [Exchange of Words](https://scryfall.com/card/unf/45/exchange-of-words) - Exchange text box
-1. [Embiggen](https://scryfall.com/card/unf/137/embiggen) - for each supertype, card type, and subtype it has
 1. [Baaallerina](https://scryfall.com/card/unf/35/baaallerina) - Sticker
 1. [Bioluminary](https://scryfall.com/card/unf/38/bioluminary) - Sticker
 1. [Croakid Amphibonaut](https://scryfall.com/card/unf/43/croakid-amphibonaut) - Sticker
@@ -114,27 +112,6 @@ Attraction break the "Same Card = same logic" Rule which having different cards 
 1. [Black Hole](https://scryfall.com/card/unf/67/black-hole) - Attraction
 1. [Trash Bin](https://scryfall.com/card/unf/232a/trash-bin) - Attraction
 1. [Tunnel of Love](https://scryfall.com/card/unf/234a/tunnel-of-love) - Attraction
-
-### Battlebond (BBD) (May 2018) [16 cards]
-
-Forge is missing all the cards with the "Assist" mechanic. This mechanic allows other players to help cast the spell by paying part of the mana cost. Engine wise, the main problem is that there are problems with how this mechanic interacts with restricted mana (like for instance mana that you can only use to cast creature spells). 
-
-1. [Bloodborn Scoundrels](https://scryfall.com/card/bbd/45/bloodborn-scoundrels) - Assist
-1. [Bring Down](https://scryfall.com/card/bbd/26/bring-down) - Assist
-1. [Charging Binox](https://scryfall.com/card/bbd/66/charging-binox) - Assist
-1. [Dwarven Lightsmith](https://scryfall.com/card/bbd/27/dwarven-lightsmith) - Assist
-1. [Fan Favorite](https://scryfall.com/card/bbd/46/fan-favorite) - Assist
-1. [Game Plan](https://scryfall.com/card/bbd/35/game-plan) - Assist
-1. [Gang Up](https://scryfall.com/card/bbd/47/gang-up) - Assist
-1. [Huddle Up](https://scryfall.com/card/bbd/36/huddle-up) - Assist
-1. [Lava-Field Overlord](https://scryfall.com/card/bbd/60/lava-field-overlord) - Assist
-1. [Magma Hellion](https://scryfall.com/card/bbd/61/magma-hellion) - Assist
-1. [Out of Bounds](https://scryfall.com/card/bbd/38/out-of-bounds) - Assist
-1. [Play of the Game](https://scryfall.com/card/bbd/29/play-of-the-game) - Assist
-1. [Skystreamer](https://scryfall.com/card/bbd/31/skystreamer) - Assist
-1. [Spellweaver Duo](https://scryfall.com/card/bbd/42/spellweaver-duo) - Assist
-1. [The Crowd Goes Wild](https://scryfall.com/card/bbd/68/the-crowd-goes-wild) -Assist
-1. [Vampire Charmseeker](https://scryfall.com/card/bbd/78/vampire-charmseeker) - Assist
 
 ### Conspiracy: Take The Crown (CN2) (August 2016) [12 Cards]
 
