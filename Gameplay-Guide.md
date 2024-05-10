@@ -27,3 +27,9 @@ When you use this option, it is recommended that you create a 40 card deck (mini
 2. Make sure to travel to the biome capitals early in your run. Every capital contains a shop that sells 1 life and an item that allows you to teleport back to that capital. Also they sell items that can't be found elsewhere. 
 3. Every boss gives you +1 starting life. So if you're having trouble with a certain boss, it might be better to try your hand with other bosses.
 4. Arena challenges in the capitals can be a good source of money, items and cards. Though you need a rather strong deck to consistently win there.
+
+### Insane Guide
+
+If you are playing on Insane and need some pointers, user KingNishi has wrote up a nice doc about it
+
+https://docs.google.com/document/d/1RgO20QpdVOpU-g_E1RL8q1r0C5GUy6y-nnxgXNbi9Wg/pub
