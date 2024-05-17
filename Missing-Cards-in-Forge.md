@@ -18,6 +18,8 @@ Unfinity introduced around 125 new cards that are eternal-legal. Before we can i
 
 Attraction break the "Same Card = same logic" Rule which having different cards with different Attraction Lights on.
 
+Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions into play but not actually the Stickers or Attractions themselves (or other things that reference them). Practically, all Sticker and Attraction cards are not legal in non-Commander formats. Given those changes, only the Dice Roll Changes below are legal in Vintage+
+
 1. [Xenosquirrels](https://scryfall.com/card/unf/96/xenosquirrels) - Dice Roll Changes
 1. [Vedalken Squirrel-Whacker](https://scryfall.com/card/unf/63/vedalken-squirrel-whacker) - Dice Roll Changes
 1. [Night Shift of the Living Dead](https://scryfall.com/card/unf/81/night-shift-of-the-living-dead) Dice Roll Changes
