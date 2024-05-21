@@ -1,75 +1,60 @@
+Everyone is free to work on whatever part they're interested in. This is just meant to be a rough overview for new contributors which areas are currently "understaffed" and could use some love.
+The "Ancestors" column is basically there to list currently inactive developers that might still be around to provide implementation details on Discord. In that case please use the Search function and make a decent effort to understand the code first, unnecessary pinging for simple things might give you a bad reputation :P
+
 ## DevOps
 
-| Concept | Owners |
-| ------- | ------- | 
-| PC Releases | Krazy, Jamin |
-| Android Releases | Agetian, Jamin | 
-| MacOS Releases | Agetian |
+| Concept | Owners | Ancestors |
+| - | - | - |
+| PC Releases | friarsol | |
+| Android Releases | | |
+| Sentry | JaminCollins | |
 
-## Game Engine
-| Concept | Owners |
-| ------- | ------- | 
-| Ability Effects | Sol, Hanmac |
-| Static Abilities | Hanmac |
-| Triggers | |
-| Replacement | |
-| Combat | |
-| Mana | |
+## Ingame Engine
+| Concept | Owners | Ancestors |
+| - | - | - |
+| Ability Effects | friarsol, Hanmac | |
+| Adventure | TabletopGeneral | Grimm, magpie |
 
-## Decks 
-| Concept | Owners |
-| ------- | ------- | 
-| Deck generation | Austinio |
+## Magic Metadata
+| Concept | Owners | Ancestors |
+| - | - | - |
+| Deck generation | | Austinio |
+| Netdecks | churrufli | |
+| Editions | Snoops | |
+| Images | | kevlahnota |
 
 ## User Interface
-| Concept | Owners |
-| ------- | ------- | 
-| Desktop UI | Jamin, Krazy  |
-| Android UI | ~~DrDev~~, Jamin, Krazy  |
+| Concept | Owners | Ancestors |
+| - | - | - |
+| Desktop | | |
+| Android | | DrDev, kevlahnota |
 
 ## Forge Script DSL
-| Concept | Owners |
-| ------- | ------- | 
-| [Card Scripting](cardscripting) | Marek, Swordshine |
-| ForgeScribe | Austinio |
+| Concept | Owners | Ancestors |
+| - | - | - |
+| [Card Scripting](cardscripting) | TRT, Northmoc, Simisays |
+| ForgeScribe | | Austinino |
 
 ## Modes
-| Concept | Owners |
-| ------- | ------- | 
-| Quest Mode | Sol |
-| [Network Play](network-play) | Jamin |
-| Gauntlet | |
-| Draft | |
-| Conquest | ~~DrDev~~ |
-| Puzzle | Sol, Agetian |
-| Headless | Sol |
+| Concept | Owners | Ancestors |
+| - | - | - |
+| Quest | friarsol | |
+| [Network Play](network-play) | | JaminCollins |
+| Gauntlet | | |
+| Draft | | |
+| Planar Conquest | | DrDev |
+| Puzzle | Agetian | |
+| Headless | | |
+| Adventure (Content) | TabletopGeneral, Simisays | Grimm |
 
 ## Artificial Intelligence
-| Concept | Owners |
-| ------- | ------- | 
-| Effect AI | Hanmac, Agetian |
-| Combat Ai | Agetian |
-| Limited AI | |
-
-## Large Features
-| Concept | Owners |
-| ------- | ------- | 
-| Sorting | Schnautzr |
-| Token Script Architecture | Sol |
-| Historic Formats | Schnautzr, Austinio |
-| Planar Conquest plane generator | Austinio |
-| Precon Deck normalization | Schnautzr |
-| Online Formats | Austinio | Schnautzr |
+| Concept | Owners | Ancestors |
+| - | - | - |
+| Effect APIs | Hanmac, Agetian | |
+| Combat | Agetian, tool4ever | |
+| Limited | | |
+| Simulation | | Myrd |
 
 ## Miscellaneous
-| Concept | Owners |
-| ------- | ------- | 
-| Un-Forged | Schnautzr | 
-| Innistrad World | Schnautzr |
-| Shandalar World Revamp | Schnautzr |
-
-
-
-
-
-
+| Concept | Owners | Ancestors |
+| - | - | - |
