@@ -5,22 +5,22 @@ The "Ancestors" column is basically there to list currently inactive developers 
 
 | Concept | Owners | Ancestors |
 | - | - | - |
-| PC Releases | friarsol | |
-| Android Releases | | |
+| PC Releases | friarsol | Agetian |
+| Android Releases | | kevlahnota |
 | Sentry | JaminCollins | |
 
 ## Ingame Engine
 | Concept | Owners | Ancestors |
 | - | - | - |
-| Ability Effects | friarsol, Hanmac | |
-| Adventure | TabletopGeneral | Grimm, magpie |
+| Ability Effects | friarsol, Hanmac, Northmoc, TRT | |
+| Adventure | TabletopGeneral | Grimm |
 
 ## Magic Metadata
 | Concept | Owners | Ancestors |
 | - | - | - |
 | Deck generation | | Austinio |
 | Netdecks | churrufli | |
-| Editions | Snoops | |
+| Editions | Snoops | friarsol |
 | Images | | kevlahnota |
 
 ## User Interface
@@ -51,7 +51,7 @@ The "Ancestors" column is basically there to list currently inactive developers 
 | Concept | Owners | Ancestors |
 | - | - | - |
 | Effect APIs | Hanmac, Agetian | |
-| Combat | Agetian, tool4ever | |
+| Combat | Agetian, TRT | |
 | Limited | | |
 | Simulation | | Myrd |
 
