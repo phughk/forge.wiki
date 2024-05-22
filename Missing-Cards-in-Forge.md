@@ -8,7 +8,7 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 | Standard | 3,335 | 0 | 100 % |
 | Modern |  18,688 | 0 | 100 % |
 | Historic (including Alchemy cards) | 10,315  | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 26,999 | 119 | 99.6 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 26,999 | 115 | 99.6 % |
 
 ## Missing tournament legal cards
 
@@ -115,24 +115,21 @@ Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions
 1. [Trash Bin](https://scryfall.com/card/unf/232a/trash-bin) - Attraction
 1. [Tunnel of Love](https://scryfall.com/card/unf/234a/tunnel-of-love) - Attraction
 
-### Conspiracy: Take The Crown (CN2) (August 2016) [12 Cards]
+### Conspiracy: Take The Crown (CN2) (August 2016) [9 Cards]
 
 Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy sets. These cards allow you to reveal the card during draft and change the ways the drafting process work. To implement these cards, it would require a substantial rework of how drafts work in Forge. Thankfully these cards are pretty much unplayable outside their limited environment. 
 
 1. [Animus of Predation](https://scryfall.com/card/cn2/60/animus-of-predation) - Meta-Draft
 1. [Archdemon of Paliano](https://scryfall.com/card/cn2/39/archdemon-of-paliano) - Meta-Draft
-1. [Custodi Peacekeeper](https://scryfall.com/card/cn2/14/custodi-peacekeeper) - Meta-Draft
-1. [Garbage Fire](https://scryfall.com/card/cn2/52/garbage-fire) - Meta-Draft
 1. [Illusionary Informant](https://scryfall.com/card/cn2/32/illusionary-informant) - Meta-Draft
 1. [Paliano Vanguard](https://scryfall.com/card/cn2/20/paliano-vanguard) - Meta-Draft
 1. [Spire Phantasm](https://scryfall.com/card/cn2/37/spire-phantasm) - Meta-Draft
-1. [Pyretic Hunter](https://scryfall.com/card/cn2/56/pyretic-hunter) - Meta-Draft
 1. [Leovold's Operative](https://scryfall.com/card/cn2/66/leovolds-operative) - Meta-Draft
 1. [Noble Banneret](https://scryfall.com/card/cn2/17/noble-banneret) - Meta-Draft
 1. [Volatile Chimera](https://scryfall.com/card/cn2/59/volatile-chimera) - Meta-Draft
 1. [Regicide](https://scryfall.com/card/cn2/45/regicide) - Meta-Draft
 
-### Conspiracy (CNS) (June 2014) [13 cards]
+### Conspiracy (CNS) (June 2014) [12 cards]
 
 1. [Aether Searcher](https://scryfall.com/card/cns/53/aether-searcher) - Meta-Draft
 1. [Agent of Acquisitions](https://scryfall.com/card/cns/54/agent-of-acquisitions) - Meta-Draft
@@ -144,6 +141,5 @@ Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy 
 1. [Cogwork Tracker](https://scryfall.com/card/cns/60/cogwork-tracker) - Meta-Draft
 1. [Deal Broker](https://scryfall.com/card/cns/61/deal-broker) - Meta-Draft
 1. [Lore Seeker](https://scryfall.com/card/cns/62/lore-seeker) - Meta-Draft
-1. [Lurking Automaton](https://scryfall.com/card/cns/63/lurking-automaton) - Meta-Draft
 1. [Paliano, the High City](https://scryfall.com/card/cns/65/paliano-the-high-city) - Meta-Draft
 1. [Whispergear Sneak](https://scryfall.com/card/cns/64/whispergear-sneak) - Meta-Draft
