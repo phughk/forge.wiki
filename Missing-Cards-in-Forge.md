@@ -126,7 +126,6 @@ Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy 
 1. [Spire Phantasm](https://scryfall.com/card/cn2/37/spire-phantasm) - Meta-Draft
 1. [Leovold's Operative](https://scryfall.com/card/cn2/66/leovolds-operative) - Meta-Draft
 1. [Noble Banneret](https://scryfall.com/card/cn2/17/noble-banneret) - Meta-Draft
-1. [Volatile Chimera](https://scryfall.com/card/cn2/59/volatile-chimera) - Meta-Draft
 1. [Regicide](https://scryfall.com/card/cn2/45/regicide) - Meta-Draft
 
 ### Conspiracy (CNS) (June 2014) [12 cards]
