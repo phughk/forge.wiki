@@ -8,7 +8,7 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 | Standard | 3,335 | 0 | 100 % |
 | Modern |  18,688 | 0 | 100 % |
 | Historic (including Alchemy cards) | 10,315  | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 26,999 | 108 | 99.6 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 26,999 | 103 | 99.6 % |
 
 ## Missing tournament legal cards
 
@@ -115,7 +115,7 @@ Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions
 1. [Trash Bin](https://scryfall.com/card/unf/232a/trash-bin) - Attraction
 1. [Tunnel of Love](https://scryfall.com/card/unf/234a/tunnel-of-love) - Attraction
 
-### Conspiracy: Take The Crown (CN2) (August 2016) [4 Cards]
+### Conspiracy: Take The Crown (CN2) (August 2016) [3 Cards]
 
 Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy sets. These cards allow you to reveal the card during draft and change the ways the drafting process work. To implement these cards, it would require a substantial rework of how drafts work in Forge. Thankfully these cards are pretty much unplayable outside their limited environment. 
 
@@ -123,7 +123,7 @@ Forge is missing the "Draft matters" or "Meta-Draft" cards from both Conspiracy 
 1. [Spire Phantasm](https://scryfall.com/card/cn2/37/spire-phantasm) - Meta-Draft
 1. [Leovold's Operative](https://scryfall.com/card/cn2/66/leovolds-operative) - Meta-Draft
 
-### Conspiracy (CNS) (June 2014) [10 cards]
+### Conspiracy (CNS) (June 2014) [6 cards]
 
 1. [Agent of Acquisitions](https://scryfall.com/card/cns/54/agent-of-acquisitions) - Meta-Draft
 1. [Backup Plan](https://scryfall.com/card/cns/2/backup-plan) - Extra Hand to start game
