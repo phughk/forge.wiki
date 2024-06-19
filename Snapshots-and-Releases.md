@@ -6,7 +6,9 @@ You can see the workflows here.
 [![Create Android Snapshot](https://github.com/Card-Forge/forge/actions/workflows/snapshots-android.yml/badge.svg)](https://github.com/Card-Forge/forge/actions/workflows/snapshots-android.yml)
 [![Create Desktop Snapshot](https://github.com/Card-Forge/forge/actions/workflows/snapshots-pc.yml/badge.svg)](https://github.com/Card-Forge/forge/actions/workflows/snapshots-pc.yml)
 
-These run daily at around 2pm ET time for people looking for them. The upload scripts should take care of removing the previous files uploaded on the last run. If necessary, you can run these scripts manually. 
+These run daily at around 2pm ET time for people looking for them. The upload scripts should take care of removing the previous files uploaded on the last run. If necessary, you can run these scripts manually.
+
+The latest daily snapshots can be found [here](https://downloads.cardforge.org/dailysnapshots/).
 
 ## Releases
 
