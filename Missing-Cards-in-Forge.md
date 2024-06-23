@@ -12,7 +12,7 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 
 ## Missing tournament legal cards
 
-### Unfinity (UNF) (October 2022) [94 Cards]
+### Unfinity (UNF) (October 2022) [74 Cards]
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code.
 
