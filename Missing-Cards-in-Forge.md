@@ -1,14 +1,14 @@
 ## Missing Cards in Forge
 
-Total number of unique cards in Forge (as of the release of Outlaws of Thunder Junction): 27 697
+Total number of unique cards in Forge (as of the release of Modern Horizons 3): 28,120
 For the latests updates during spoiler season check out the "Projects" tab on Github for information which cards have been added.
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
 | Standard | 3,335 | 0 | 100 % |
-| Modern |  18,688 | 0 | 100 % |
-| Historic (including Alchemy cards) | 10,315  | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 26,999 | 75 | 99.7 % |
+| Modern |  18,986 | 0 | 100 % |
+| Historic (including Alchemy cards) | 10,645 | 0 | 100 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 27,344 | 75 | 99.7 % |
 
 ## Missing tournament legal cards
 
