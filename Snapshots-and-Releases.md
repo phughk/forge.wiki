@@ -6,7 +6,7 @@ You can see the workflows here.
 [![Create Android Snapshot](https://github.com/Card-Forge/forge/actions/workflows/snapshots-android.yml/badge.svg)](https://github.com/Card-Forge/forge/actions/workflows/snapshots-android.yml)
 [![Create Desktop Snapshot](https://github.com/Card-Forge/forge/actions/workflows/snapshots-pc.yml/badge.svg)](https://github.com/Card-Forge/forge/actions/workflows/snapshots-pc.yml)
 
-These run daily at around 2pm ET time for people looking for them. The upload scripts should take care of removing the previous files uploaded on the last run. If necessary, you can run these scripts manually.
+These run daily at around 2pm ET time for people looking for them. The upload scripts should take care of removing the previous files uploaded on the last run. If necessary, you can run these scripts manually. Occassionally these builds fail to upload due to unclear reasons. Retrying the snapshot usually seems to fix the issue. 
 
 The latest daily snapshots can be found [here](https://downloads.cardforge.org/dailysnapshots/).
 
@@ -27,12 +27,24 @@ It would be useful for other people to be comfortable with the release process. 
 * Run the https://github.com/Card-Forge/forge/actions/workflows/maven-publish.yml workflow on the new branch
 2. Verify
 * After it completes, download the finished package. Extract it and do a quick verification that it works.
-3. Merge
-* Create a PR from your branch and get it merged as quickly as you can (hopefully before other PRs are merged). 
+3. * For snapshot updates, a few files currently need manual updates. Check out this PR for an example: https://github.com/Card-Forge/forge/pull/4293/files
+(Hopefully in the next few iterations, we'll have this automated during the release)
+** forge-gui-desktop/pom.xml 
+*** fromRef
+** forge-gui-android/AndroidManifest.xml
+*** android::versionCode
+*** android::versionName
+** forge-gui-android/pom.xml
+*** alpha-version
+** forge-gui-mobile/src/forge/Forge.java
+*** CURRENT_VERSION
+4. Merge
+
+
+* Create a PR from your branch and get it merged as quickly as you can (ideally before other PRs are merged). 
 * Create a new release from https://github.com/Card-Forge/forge/releases
 * Upload the package and its sha to the create new release page
-* For snapshot updates, a few files currently need manual updates. Check out this PR for an example: https://github.com/Card-Forge/forge/pull/4293/files
-(Hopefully in the next few iterations, we'll have this automated during the release)
+
 
 4. Marketing
 * Advertise in the #announcements channel in the Discord
