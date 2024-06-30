@@ -986,167 +986,150 @@ Visitor from Planet Q
 Lightning Colt
 
 
----Tier 5---
+### Tier 5
 (Theoretically possible to do digitally, but in practice there is no good way to do these in Forge)
 
-R&D's Secret Lair - Would have to maintain separate cardscripts for every print that functions differently. 
-
-Vorthos, Steward of Myth - Named character, appearing in art, name, or flavor text. Besides the art (see Art Elements below), would need the list of named characters and any variants of their name to look for.
-
-Spelling Bee - Beyond the issues of "Text Matters" from Tier 3 and "Memory" from Tier 4, the biggest issue here is prompting a player to spell a word without showing them how to spell the word. Would need a Text-to-speech implementation.
-
-Byode, Inverse Sun - Universes Beyond setting. Would have to be manually maintained, possibly as a list of editions plus individual cards for stuff like SLD. 
+1. R&D's Secret Lair - Would have to maintain separate cardscripts for every print that functions differently. 
+1. Vorthos, Steward of Myth - Named character, appearing in art, name, or flavor text. Besides the art (see Art Elements below), would need the list of named characters and any variants of their name to look for.
+1. Spelling Bee - Beyond the issues of "Text Matters" from Tier 3 and "Memory" from Tier 4, the biggest issue here is prompting a player to spell a word without showing them how to spell the word. Would need a Text-to-speech implementation.
+1. Byode, Inverse Sun - Universes Beyond setting. Would have to be manually maintained, possibly as a list of editions plus individual cards for stuff like SLD. 
 
 
--Noninteger Numbers-
-Bosom Buddy
-Little Girl
-Flaccify
-Cheap Ass
-Smart Ass
-Bad Ass
-Dumb Ass
-Fat Ass
-Assquatch
-Necro-Impotence
-Wet Willie of the Damned
-Mons's Goblin Waiters
-Saute
-Fraction Jackson
-Supersize
-Letter Bomb
-Mox Lotus
-City of Ass
-Infinity Elemental
-Just Desserts
-Octo Opus
-Omniclown Colossus // Pie-roclasm
-Urza's Fun House
+#### Noninteger Numbers
+1. Bosom Buddy
+1. Little Girl
+1. Flaccify
+1. Cheap Ass
+1. Smart Ass
+1. Bad Ass
+1. Dumb Ass
+1. Fat Ass
+1. Assquatch
+1. Necro-Impotence
+1. Wet Willie of the Damned
+1. Mons's Goblin Waiters
+1. Saute
+1. Fraction Jackson
+1. Supersize
+1. Letter Bomb
+1. Mox Lotus
+1. City of Ass
+1. Infinity Elemental
+1. Just Desserts
+1. Octo Opus
+1. Omniclown Colossus // Pie-roclasm
+1. Urza's Fun House
 
--NonWUBRG Colors-
+#### NonWUBRG Colors-
 (These could be done colorless like Sword of DnD)
-Water Gun Balloon Game - Pink token (Also "Pop!" counters)
-Gift Shop - Pink token, (Also Attraction and Stickers)
-Push Your Luck - Pink token
+1. Water Gun Balloon Game - Pink token (Also "Pop!" counters)
+1. Gift Shop - Pink token, (Also Attraction and Stickers)
+1. Push Your Luck - Pink token
 
--Number or Text Adjustment-
+#### Number or Text Adjustment-
 (There's no direct link between numbers within the text and numbers used in the script.)
-Look at Me, I'm R&D
-Magical Hacker
-More or Less
-Very Cryptic Command F
-Truss, Chief Engineer
+1. Look at Me, I'm R&D
+1. Magical Hacker
+1. More or Less
+1. Very Cryptic Command F
+1. Truss, Chief Engineer
 
--Count Lines of Text-
+#### Count Lines of Text-
 (Scryfall doesn't seem to carry this info.)
-Lexivore
-Frazzled Editor - Wordy (4+ lines of rules text)
-Garbage Elemental A - Wordy
-Alexander Clamilton - Wordy
-Hardy of Myra's Marvels - Flavor Text
-Meet and Greet "Sisay" - Flavor Text (Also Expansion Symbol Matters)
+1. Lexivore
+1. Frazzled Editor - Wordy (4+ lines of rules text)
+1. Garbage Elemental A - Wordy
+1. Alexander Clamilton - Wordy
+1. Hardy of Myra's Marvels - Flavor Text
+1. Meet and Greet "Sisay" - Flavor Text (Also Expansion Symbol Matters)
 
--Art Rampage-
-Our Market Research Shows That Players Like Really Long Card Names So We Made this Card to Have the Absolute Longest Card Name Ever Elemental
-Garbage Elemental E
+#### Art Rampage
 
--Art Elements-
+1. Our Market Research Shows That Players Like Really Long Card Names So We Made this Card to Have the Absolute Longest Card Name Ever Elemental
+1. Garbage Elemental E
+
+#### Art Elements-
 (If scryfall included tagger tags in their API, these could go up to tier 3)
-Knight of the Kitchen Sink C
-Sly Spy B
-Sly Spy D
-Selfie Preservation
-Acornelia, Fashionable Filcher
-Don't Try This at Home
-Ignacio of Myra's Marvels
-Nightmare Moon - (Also, Friendship)
-Pinkie Pie
+1. Knight of the Kitchen Sink C
+1. Sly Spy B
+1. Sly Spy D
+1. Selfie Preservation
+1. Acornelia, Fashionable Filcher
+1. Don't Try This at Home
+1. Ignacio of Myra's Marvels
+1. Nightmare Moon - (Also, Friendship)
+1. Pinkie Pie
 
--Art Elements, (unsupported by tagger)-
-Bar Entry - Head above the bar in Bar Entry's art.
-Jermane, Pride of the Circus - Four or more legs.
+#### Art Elements, (unsupported by tagger)-
+1. Bar Entry - Head above the bar in Bar Entry's art.
+1. Jermane, Pride of the Circus - Four or more legs.
+1. Assembled Ensemble - "artifact creature in its art"; could possibly cross together a bunch of other tags for artificial creature types.
 
-Assembled Ensemble - "artifact creature in its art"; could possibly cross together a bunch of other tags for artificial creature types.
-
-
--Hat Wearing-
+#### Hat Wearing-
 (Tagger's "Hat" tag doesn't exactly fit this. Per ruling: "The creature that the card represents must be wearing a hat to have menace. A background character or a scale bird wearing a hat wouldn’t count." Could ignore that caveat and have it fit for the majority of cases though.)
-Goblin Haberdasher
-Hat Trick
-Park Re-Entry
-T.A.P.P.E.R.
-Haberthrasher
-Rat in the Hat
-Goblin Girder Gang
+1. Goblin Haberdasher
+1. Hat Trick
+1. Park Re-Entry
+1. T.A.P.P.E.R.
+1. Haberthrasher
+1. Rat in the Hat
+1. Goblin Girder Gang
 
--Arbitrary Words-
-(Cards where to apply the rules, we'd need to maintain a list of all words in the player's language, because the AI doesn't know to complain if a player chooses "qwxbzrkl")
-Goblin Cruciverbalist
+#### Arbitrary Words (Cards where to apply the rules, we'd need to maintain a list of all words in the player's language, because the AI doesn't know to complain if a player chooses "qwxbzrkl")
+1. Goblin Cruciverbalist
+1. Hangman - Guessing letters of a word is the easy part. Getting the AI to play along is harder. 
 
-Hangman - Guessing letters of a word is the easy part. Getting the AI to play along is harder. 
+#### Time Limits
+1. (Interacting with the Forge UI under time pressure will not be a fun experience for anyone. The AI being able to do it instantly just throws salt in the wound.)
+1. Hot Fix
+1. Modular Monstrosity
+1. Scavenger Hunt - (Attraction)
+1. Trivia Contest - (Attraction)
 
+### **Tier 6 (Could at best do a rough imitation, partial implementation, or would require its own minigame to work digitally)**
 
--Time Limits-
-(Interacting with the Forge UI under time pressure will not be a fun experience for anyone. The AI being able to do it instantly just throws salt in the wound.)
-Hot Fix
-Modular Monstrosity
-Scavenger Hunt - (Attraction)
-Trivia Contest - (Attraction)
+1. Sorry
+1. Jalum Grifter
+1. Frankie Peanuts
+1. Head to Head
+1. Cramped Bunker
+1. Boomstacker
+1. Devil K. Nevil
+1. Tchotchke Elemental
+1. Cover the Spot - (Attraction)
+1. Squirrel Stack - (Attraction)
+1. Chaos Wrap
+1. Nerf War
+1. Goblin Mime - Triggered by any dialog. Could at least watch for other dialog-costs being paid.
+1. Pointy Finger of Doom - Could simulate similar to Chaos Orb, would work better than a lot of others.
+1. Phone a Friend - Could just be randomly chosen and/or let the opponent choose?
+1. Yule Ooze - Could change the cost from eating food to sacrificing a Food to keep the spirit of the card, but that is a rules change.
+1. Fluttershy - Stare down could be implemented as a designation. But even so, "creature with a tail" would make this at best a Tier 5.
+1. The Secret Lair - Can't implement accurately without knowing the secret word.
 
-
----Tier 6---
-(Could at best do a rough imitation, partial implementation, or would require its own minigame to work digitally)
-Sorry
-Jalum Grifter
-Frankie Peanuts
-Head to Head
-Cramped Bunker
-Boomstacker
-Devil K. Nevil
-Tchotchke Elemental
-Cover the Spot - (Attraction)
-Squirrel Stack - (Attraction)
-Chaos Wrap
-Nerf War
-
-Goblin Mime - Triggered by any dialog. Could at least watch for other dialog-costs being paid.
-
-Pointy Finger of Doom - Could simulate similar to Chaos Orb, would work better than a lot of others.
-
-Phone a Friend - Could just be randomly chosen and/or let the opponent choose?
-
-Yule Ooze - Could change the cost from eating food to sacrificing a Food to keep the spirit of the card, but that is a rules change.
-
-Fluttershy - Stare down could be implemented as a designation. But even so, "creature with a tail" would make this at best a Tier 5.
-
-The Secret Lair - Can't implement accurately without knowing the secret word.
-
--Dexterity; tossing cards at other cards-
-Landfill
-Chaos Confetti
-Slaying Mantis
-Knife and Death
-Dart Throw - (Attraction)
-Goblin Sleigh Ride
-
-Ol' Buzzbark - Dice, not cards, but similar in principle.
+#### Dexterity; tossing cards at other cards-
+1. Landfill
+1. Chaos Confetti
+1. Slaying Mantis
+1. Knife and Death
+1. Dart Throw - (Attraction)
+1. Goblin Sleigh Ride
+1. Ol' Buzzbark - Dice, not cards, but similar in principle.
 
 
--Sneak onto Battlefield-
-Cheatyface
-Entirely Normal Armchair
-Surprise Party
+#### Sneak onto Battlefield-
+1. Cheatyface
+1. Entirely Normal Armchair
+1. Surprise Party
 
--Placement of Stickers within Art-
-Astroquarium
-Juggletron
+#### Placement of Stickers within Art-
+1. Astroquarium
+1. Juggletron
 
--Toys-
-(Could provide a pre-defined pool of these)
-Applejack
-Rarity
-
-Grimlock, Dinobot Leader // Grimlock, Ferocious King - Also looks for Transformers creatures.
+#### Toys (Could provide a pre-defined pool of these)
+1. Applejack
+1. Rarity
+1. Grimlock, Dinobot Leader // Grimlock, Ferocious King - Also looks for Transformers creatures.
 
 
 ### **Tier 7(Impossible in a rules engine, no good way to approximate it)**
