@@ -21,6 +21,7 @@ Attraction break the "Same Card = same logic" Rule which having different cards 
 Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions into play but not actually the Stickers or Attractions themselves (or other things that reference them). Practically, all Sticker and Attraction cards are not legal in non-Commander formats. Given those changes, only the Dice Roll Changes below are legal in Vintage+
 
 1. [Xenosquirrels](https://scryfall.com/card/unf/96/xenosquirrels) - Dice Roll Changes
+1. [Monitor Monitor](https://scryfall.com/card/unf/52/monitor-monitor) - Dice Roll Changes
 1. [Vedalken Squirrel-Whacker](https://scryfall.com/card/unf/63/vedalken-squirrel-whacker) - Dice Roll Changes
 1. [Night Shift of the Living Dead](https://scryfall.com/card/unf/81/night-shift-of-the-living-dead) Dice Roll Changes
 1. [Exchange of Words](https://scryfall.com/card/unf/45/exchange-of-words) - Exchange text box
@@ -66,20 +67,19 @@ Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions
 1. [Lineprancers](https://scryfall.com/card/unf/146/lineprancers) - Sticker
 1. [_____-o-saurus](https://scryfall.com/card/unf/148/_____-o-saurus) - Sticker
 1. [Stiltstrider](https://scryfall.com/card/unf/157/stiltstrider) - Sticker
+1. [Costume Shop](https://scryfall.com/card/unf/206a/costume-shop) - Sticker
 1. [Ambassador Blorpityblorpboop](https://scryfall.com/card/unf/161/ambassador-blorpityblorpboop) - Sticker
-1. [Command Performance](https://scryfall.com/card/unf/42/command-performance) - Attraction/Sticker
+1. [Command Performance](https://scryfall.com/card/unf/42/command-performance) - Sticker
 1. [Dee Kay, Finder of the Lost](https://scryfall.com/card/unf/167/dee-kay-finder-of-the-lost) - Attraction
 1. [Myra the Magnificent](https://scryfall.com/card/unf/175/myra-the-magnificent) - Attraction
 1. [Soul Swindler](https://scryfall.com/card/unf/93/soul-swindler) - Attraction
 1. [Step Right Up](https://scryfall.com/card/unf/94/step-right-up) - Attraction
-1. [Monitor Monitor](https://scryfall.com/card/unf/52/monitor-monitor) - Attraction
 1. [Motion Sickness](https://scryfall.com/card/unf/53/motionx-sickness) - Attraction
 1. [Spinnerette, Arachnobat](https://scryfall.com/card/unf/180/spinnerette-arachnobat) - Attraction
 1. [Draconian Gate-Bot](https://scryfall.com/card/unf/188/draconian-gate-bot) - Attraction
 1. [Balloon Stand](https://scryfall.com/card/unf/200a/balloon-stand) - Attraction
 1. [Coming Attraction](https://scryfall.com/card/unf/135/coming-attraction) - Attraction
 1. [Bumper Cars](https://scryfall.com/card/unf/202a/bumper-cars) - Attraction
-1. [Costume Shop](https://scryfall.com/card/unf/206a/costume-shop) - Attraction
 1. [Drop Tower](https://scryfall.com/card/unf/209a/drop-tower) - Attraction
 1. [Complaints Clerk](https://scryfall.com/card/unf/7/complaints-clerk) - Attraction
 1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie) - Attraction
