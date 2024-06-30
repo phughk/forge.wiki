@@ -110,181 +110,168 @@ Potential alterations to keep the spirit of the card are considered, and the pos
 This document is subject to updates as challenges to implementing these cards are discovered or resolved.
 
 
----Tier 0: Done---
-The Cheese Stands Alone
-Chicken a la King
-Clambassadors
-Denied
-Fowl Play
-Free-for-All
-Jumbo Imp
-Organ Harvest
-Poultrygeist
-Temp of the Damned
-Chicken Egg
-Goblin Bowling Team
-Goblin Tutor
-Krazy Kow
-Spark Fiend
-Strategy, Schmategy
-Elvish Impersonators
-Flock of Rabid Sheep
-Growth Spurt
-Hungry Hungry Heifer
-Incoming!
-Mine, Mine, Mine!
-Timmy, Power Gamer
-Jack-in-the-Mox
-Paper Tiger
-Rock Lobster
-Scissors Lizard
-AWOL
-Johnny, Combo Player
-Mise
-Topsy Turvy
-Enter the Dungeon
-Blast from the Past
-Face to Face
-Goblin Secret Agent
-Form of the Squirrel
-Old Fogey
-Uktabi Kong
-Mana Screw
-Amateur Auteur
-Crow Storm
-Novellamental
-Time Out
-Inhumaniac
-Sly Spy F
-Box of Free-Range Goblins
-The Countdown is at One
-Garbage Elemental C
-Garbage Elemental D
-Hammer Helper
-Hammer Jammer
-Painiac
-Target Minotaur
-As Luck Would Have It
-Beast in Show
-Chittering Doom
-Ground Pounder
-Hydradoodle
-Willing Test Subject
-Buzzing Whack-a-Doodle
-Curious Killbot
-Delighted Killbot
-Despondent Killbot
-Enraged Killbot
-Everythingamajig C
-Lobe Lobber
-Mad Science Fair Project
-Steel Squirrel
-Killer Cosplay
-Banding Sliver
-Frontier Explorer
-Imaginary Friends
-Sarah's Wings
-Scaled Destruction
-Wizened Arbiter
-Command the Chaff
-Control Win Condition
-Enchantmentize
-Khod, Etlan Shiis Envoy
-Recycla-bird
-The Grand Tour
-Time Sidewalk
-Bone Rattler
-Celestine Cave Witch
-Chimney Goyf
-Corrupted Key
-Frogkin Kidnapper
-Largepox
-One With Death
-Underdark Beholder
-Xyru Specter
-Yawgmoth's Testament
-Impatient Iguana
-Tibalt the Chaotic
-Domesticated Mammoth
-Frenemy of the Guildpact
-Generated Horizons
-Growth Charm
-Krosan Adaptation
-Plane-Merge Elf
-Vazal, the Compleat
-Evil Boros Charm
-Golgari Death Swarm
-Graveyard Dig
-How to Keep an Izzet Mage Busy
-Personal Decoy
-Sliv-Mizzet, Hivemind
-Slivdrazi Monstrosity
-Wrath of Sod
-Lantern of Undersight
-Mirrored Lotus
-Puresteel Angel
-Unicycle
-Aggressive Crag
-Domesticated Watercourse
-Enchanted Prairie
-Jasconian Isle
-Noxious Bayou
-Taiga Stadium
-Waste Land
-Fruitcake Elemental
-Season's Beatings
-Andrios, Roaming Explorer
-Arteeoh, Dread Scavenger
-Chandra, Gremlin Wrangler
-Diabolical Salvation
-Discord, Lord of Disharmony
-Dungeon Master
-Euroakus
-Inzerva, Master of Insights
-Kharis & the Beholder
-M'Odo, the Gnarled Oracle
-Nira, Hellkite Duelist
-The Cinematic Phoenix
-The Legend of Arena
+### Tier 0: Done
+1. The Cheese Stands Alone
+1. Chicken a la King
+1. Clambassadors
+1. Denied
+1. Fowl Play
+1. Free-for-All
+1. Jumbo Imp
+1. Organ Harvest
+1. Poultrygeist
+1. Temp of the Damned
+1. Chicken Egg
+1. Goblin Bowling Team
+1. Goblin Tutor
+1. Krazy Kow
+1. Spark Fiend
+1. Strategy, Schmategy
+1. Elvish Impersonators
+1. Flock of Rabid Sheep
+1. Growth Spurt
+1. Hungry Hungry Heifer
+1. Incoming!
+1. Mine, Mine, Mine!
+1. Timmy, Power Gamer
+1. Jack-in-the-Mox
+1. Paper Tiger
+1. Rock Lobster
+1. Scissors Lizard
+1. AWOL
+1. Johnny, Combo Player
+1. Mise
+1. Topsy Turvy
+1. Enter the Dungeon
+1. Blast from the Past
+1. Face to Face
+1. Goblin Secret Agent
+1. Form of the Squirrel
+1. Old Fogey
+1. Uktabi Kong
+1. Mana Screw
+1. Amateur Auteur
+1. Crow Storm
+1. Novellamental
+1. Time Out
+1. Inhumaniac
+1. Sly Spy F
+1. Box of Free-Range Goblins
+1. The Countdown is at One
+1. Garbage Elemental C
+1. Garbage Elemental D
+1. Hammer Helper
+1. Hammer Jammer
+1. Painiac
+1. Target Minotaur
+1. As Luck Would Have It
+1. Beast in Show
+1. Chittering Doom
+1. Ground Pounder
+1. Hydradoodle
+1. Willing Test Subject
+1. Buzzing Whack-a-Doodle
+1. Curious Killbot
+1. Delighted Killbot
+1. Despondent Killbot
+1. Enraged Killbot
+1. Everythingamajig C
+1. Lobe Lobber
+1. Mad Science Fair Project
+1. Steel Squirrel
+1. Killer Cosplay
+1. Banding Sliver
+1. Frontier Explorer
+1. Imaginary Friends
+1. Sarah's Wings
+1. Scaled Destruction
+1. Wizened Arbiter
+1. Command the Chaff
+1. Control Win Condition
+1. Enchantmentize
+1. Khod, Etlan Shiis Envoy
+1. Recycla-bird
+1. The Grand Tour
+1. Time Sidewalk
+1. Bone Rattler
+1. Celestine Cave Witch
+1. Chimney Goyf
+1. Corrupted Key
+1. Frogkin Kidnapper
+1. Largepox
+1. One With Death
+1. Underdark Beholder
+1. Xyru Specter
+1. Yawgmoth's Testament
+1. Impatient Iguana
+1. Tibalt the Chaotic
+1. Domesticated Mammoth
+1. Frenemy of the Guildpact
+1. Generated Horizons
+1. Growth Charm
+1. Krosan Adaptation
+1. Plane-Merge Elf
+1. Vazal, the Compleat
+1. Evil Boros Charm
+1. Golgari Death Swarm
+1. Graveyard Dig
+1. How to Keep an Izzet Mage Busy
+1. Personal Decoy
+1. Sliv-Mizzet, Hivemind
+1. Slivdrazi Monstrosity
+1. Wrath of Sod
+1. Lantern of Undersight
+1. Mirrored Lotus
+1. Puresteel Angel
+1. Unicycle
+1. Aggressive Crag
+1. Domesticated Watercourse
+1. Enchanted Prairie
+1. Jasconian Isle
+1. Noxious Bayou
+1. Taiga Stadium
+1. Waste Land
+1. Fruitcake Elemental
+1. Season's Beatings
+1. Andrios, Roaming Explorer
+1. Arteeoh, Dread Scavenger
+1. Chandra, Gremlin Wrangler
+1. Diabolical Salvation
+1. Discord, Lord of Disharmony
+1. Dungeon Master
+1. Euroakus
+1. Inzerva, Master of Insights
+1. Kharis & the Beholder
+1. M'Odo, the Gnarled Oracle
+1. Nira, Hellkite Duelist
+1. The Cinematic Phoenix
+1. The Legend of Arena
+1. Cardboard Carapace - Counts copies in the sideboard. Not exactly as written but very little room for improvement. Adventure+Quest Inventories?
+1. Shoe Tree - Can't use actual shoes for counters sadly.
+1. "Ach! Hans, Run!" - Just have to name the card.
+1. Booster Tutor - Might want to expand to letting the player choose the pack instead of a random one, for consistency with Lore Seeker.
+1. Earl of Squirrel - Static trigger instead of a keyword, but shouldn't matter.
+1. Urza, Academy Headmaster - Just chooses a random effect from his list, no internet connection required.
+1. B.O.B. (Bevy of Beebles) - Link between loyalty counters and beebles is implemented as a state based action and static trigger. Probably fine? May need an exception to implement Rules Lawyer.
+1. War of the Spark - "from War of the Spark" is currently implemented as "originally printed in War of the Spark". Unclear if that's supposed to mean the same thing. Compare "Apocalypse Chime", "Heroes of Kamigawa", "Keeper of the Secret Lair"
 
-Cardboard Carapace - Counts copies in the sideboard. Not exactly as written but very little room for improvement. Adventure+Quest Inventories?
+### Tier 0.5: Done*-
 
-Shoe Tree - Can't use actual shoes for counters sadly.
-
-"Ach! Hans, Run!" - Just have to name the card.
-
-Booster Tutor - Might want to expand to letting the player choose the pack instead of a random one, for consistency with Lore Seeker.
-
-Earl of Squirrel - Static trigger instead of a keyword, but shouldn't matter.
-
-Urza, Academy Headmaster - Just chooses a random effect from his list, no internet connection required.
-
-B.O.B. (Bevy of Beebles) - Link between loyalty counters and beebles is implemented as a state based action and static trigger. Probably fine? May need an exception to implement Rules Lawyer.
-
-War of the Spark - "from War of the Spark" is currently implemented as "originally printed in War of the Spark". Unclear if that's supposed to mean the same thing. Compare "Apocalypse Chime", "Heroes of Kamigawa", "Keeper of the Secret Lair"
-
-
----Tier 0.5: Done*---
-Blacker Lotus - Only removes from match. Should delete from deck and/or collection in limited and adventure-like modes.
-
-Ass Whuppin - Implemented as "Destroy target silver bordered permanent," leaving off the Acorn errata and the ability to target other games.
-
-Spatula of the Ages - Implemented to look for silver border, but has since been errata'd to include acorn cards. (See also: "Un-cards", Tier 2.)
-
-Border Guardian - Borders are only tracked on an edition level. Silver-bordered SLD cards and borderless prints won't behave correctly.
-
-Planequake - "Uncovered Cavern" plot booster still doesn't exist.
-
-Sword of Dungeons & Dragons - Dragon token is colorless, not gold. See "NonWUBRG Colors" in Tier 5.
+1. Blacker Lotus - Only removes from match. Should delete from deck and/or collection in limited and adventure-like modes.
+1. Ass Whuppin - Implemented as "Destroy target silver bordered permanent," leaving off the Acorn errata and the ability to target other games.
+1. Spatula of the Ages - Implemented to look for silver border, but has since been errata'd to include acorn cards. (See also: "Un-cards", Tier 2.)
+1. Border Guardian - Borders are only tracked on an edition level. Silver-bordered SLD cards and borderless prints won't behave correctly.
+1. Planequake - "Uncovered Cavern" plot booster still doesn't exist.
+1. Sword of Dungeons & Dragons - Dragon token is colorless, not gold. See "NonWUBRG Colors" in Tier 5.
 
 
--Banned and Restricted as an effect-
+#### Banned and Restricted as an effect-
 (These cards "ban" themselves or other cards via their text, but won't register alongside format bans. Can matter for wish effects.)
 Once More With Feeling
 Look at Me, I'm the DCI
 Gleemox
 
--Host Cards-
+#### Host Cards-
 (These work fine on their own, but can't reach their full potential without the Augment cards)
 Adorable Kitten
 Shaggy Camel
@@ -303,11 +290,10 @@ Gnome-Made Engine
 Labro Bot
 Voracious Vacuum
 
--Contraption Adjacent-
+#### Contraption Adjacent-
 (These work fine on their own, but can't reach their full potential without Contraption cards)
-Jackknight
-Steamflogger Boss - (Not an Un-card)
-
+1. Jackknight
+1. Steamflogger Boss - (Not an Un-card)
 
 ### Tier 1 (Either works within the rules, or could be scripted without engine changes)
 
@@ -547,385 +533,323 @@ Steamflogger Boss - (Not an Un-card)
 1. Cogmentor
 1. Contraption Cannon
 
----Tier 3---
-(Possible to implement, but needs whole new features and/or substantial engine changes)
+### Tier 3 (Possible to implement, but needs whole new features and/or substantial engine changes)
 
-The Ultimate Nightmare of Wizards of the Coast® Customer Service - Y and Z costs. Comet Storm is functionally the same 99% of the time, but why implement this at all if you're not accounting for the other 1%?
-
-Collector Protector - Giving away a card. Could work similar to Ante. Only really meaningful in limited and adventure-like formats.
-
-Rocket-Powered Turbo Slug - Essentially a Pact, but as a keyword and the cost can be paid any time on the next turn. Unclear how this interacts with cost adjustments. FAQ also adamant that Super haste is not a form of Haste.
-
-Gleemax - Control all targets.
-
-Magic Word - Choose arbitrary word, whisper it as cost. Could make it another zero cost but loses spirit of card.
-
-The Grand Calcutron - Hands are all public, ordered, have to be played in order, and cards added to hand are put at a position chosen by the player.
-
-Infernius Spawnington III, Esq. - Number of cards "revealed" this turn. 
-
-Goblin Blastronauts - "Copy the spell, ability, or Attraction visit that caused you to roll that die." Might be possible to get this in RollDiceEffect and pass it on?
-
-Sole Performer - Taps for {T}{T}, a resource used to pay {T} costs. 
-
-Claire D'Loon, Joy Sculptor - Tokens become "Tokens that are also Cards", which count as tokens but can exist outside the battlefield. Mystery Booster apparently has "Token Cards" (See: Time Sidewalk); are those the same thing?
-
-Metagamer - Could just hard-code the list since the errata promised in the rulings is still forthcoming. If/when it does happen though, would need to be maintained, or a solution for auto-updating it would need to be implemented.
-
-Do-Over - Restart the turn. Possible with Undo Restore logic?
-
-Memory Bank - Affects future game in match. See also, "Between Games" in Tier 4.
-
-High Troller - All targets chosen randomly. (Number of targets still chosen by player)
-
-Mana Abundance - ReplaceMana, except it changes who gets it.
-
-Siege Elemental - Untapped creatures can't block, tapped creatures can.
-
-Maro's Gone Nuts - "Double any effect that doubles." No catch-all way to detect this but there aren't that many effects that this applies to...
-
-Zymm, Mesemeric Lord - Opponent orders their hand, reveals it one by one until you stop them.
-
-Weaponized Scrap - Upgrade. Similar to mutate for artifacts? Somewhat different merge rules though.
-
-Decorated Knight // Present Arms - Swap deck with one outside the game, while still being able to draw from it. Could possibly use the extra zones used by Backup Plan?
+1. The Ultimate Nightmare of Wizards of the Coast® Customer Service - Y and Z costs. Comet Storm is functionally the same 99% of the time, but why implement this at all if you're not accounting for the other 1%?
+1. Collector Protector - Giving away a card. Could work similar to Ante. Only really meaningful in limited and adventure-like formats.
+1. Rocket-Powered Turbo Slug - Essentially a Pact, but as a keyword and the cost can be paid any time on the next turn. Unclear how this interacts with cost adjustments. FAQ also adamant that Super haste is not a form of Haste.
+1. Gleemax - Control all targets.
+1. Magic Word - Choose arbitrary word, whisper it as cost. Could make it another zero cost but loses spirit of card.
+1. The Grand Calcutron - Hands are all public, ordered, have to be played in order, and cards added to hand are put at a position chosen by the player.
+1. Infernius Spawnington III, Esq. - Number of cards "revealed" this turn. 
+1. Goblin Blastronauts - "Copy the spell, ability, or Attraction visit that caused you to roll that die." Might be possible to get this in RollDiceEffect and pass it on?
+1. Sole Performer - Taps for {T}{T}, a resource used to pay {T} costs. 
+1. Claire D'Loon, Joy Sculptor - Tokens become "Tokens that are also Cards", which count as tokens but can exist outside the battlefield. Mystery Booster apparently has "Token Cards" (See: Time Sidewalk); are those the same thing?
+1. Metagamer - Could just hard-code the list since the errata promised in the rulings is still forthcoming. If/when it does happen though, would need to be maintained, or a solution for auto-updating it would need to be implemented.
+1. Do-Over - Restart the turn. Possible with Undo Restore logic?
+1. Memory Bank - Affects future game in match. See also, "Between Games" in Tier 4.
+1. High Troller - All targets chosen randomly. (Number of targets still chosen by player)
+1. Mana Abundance - ReplaceMana, except it changes who gets it.
+1. Siege Elemental - Untapped creatures can't block, tapped creatures can.
+1. Maro's Gone Nuts - "Double any effect that doubles." No catch-all way to detect this but there aren't that many effects that this applies to...
+1. Zymm, Mesemeric Lord - Opponent orders their hand, reveals it one by one until you stop them.
+1. Weaponized Scrap - Upgrade. Similar to mutate for artifacts? Somewhat different merge rules though.
+1. Decorated Knight // Present Arms - Swap deck with one outside the game, while still being able to draw from it. Could possibly use the extra zones used by Backup Plan?
 
 
--Cast Cards as Other Cards-
-(The latter rules that the Evoke cost may be paid. The former does not rule Alternative Costs either way.)
-Richard Garfield, Ph.D. - Any card with same mana cost.
-Form of the Mulldrifter - Specifically as Mulldrifter.
+#### Cast Cards as Other Cards- (The latter rules that the Evoke cost may be paid. The former does not rule Alternative Costs either way.)
+1. Richard Garfield, Ph.D. - Any card with same mana cost.
+1. Form of the Mulldrifter - Specifically as Mulldrifter.
 
--Text Boxes-
+#### Text Boxes-
 (Usually just refers to all the abilities and keywords, and Exchange of Words does this in black border. But it has different rulings in Un-Games, where flavor text and watermarks also matter.)
-Do-It-Yourself Seraph
-Pheobe, Head of S.N.E.A.K. - (Also Flavor Text Matters)
-
-Grusilda, Monster Masher - Merges two dead creatures into one living one.
-
-It Came from Planet Glurg - Becomes a copy of X different creatures.
+1. Do-It-Yourself Seraph
+1. Pheobe, Head of S.N.E.A.K. - (Also Flavor Text Matters)
+1. Grusilda, Monster Masher - Merges two dead creatures into one living one.
+1. It Came from Planet Glurg - Becomes a copy of X different creatures.
 
 
--Multi-Split Cards-
+#### Multi-Split Cards-
 (Most split card logic currently assumes only two parts)
-Who // What // When // Where // Why
-Smelt // Herd // Saw
+1. Who // What // When // Where // Why
+1. Smelt // Herd // Saw
 
 -Phases out of Turn-
-Clocknapper - Steal phase from opponent
-
-Throat Wolf - Create its own combat phase during opponent's turn (Also Firstest Strike)
-
-Chronobot - Switch upkeep steps with an opponent
+1. Clocknapper - Steal phase from opponent
+1. Throat Wolf - Create its own combat phase during opponent's turn (Also Firstest Strike)
+1. Chronobot - Switch upkeep steps with an opponent
 
 
--Animate Zone-
+#### Animate Zone-
 (Attaching an enchantment to a zone is a bit weird, but the resulting creature in these cases doesn't seem to be all that complicated to handle...)
-Animate Library
-Animate Graveyard
+1. Animate Library
+1. Animate Graveyard
 
--Last or Triple Strike-
+#### Last or Triple Strike-
 (Might not be that difficult, but would want it to only show up in the phase UI when relevant)
-Extremely Slow Zombie
-Garbage Elemental F
-Three-Headed Goblin
+1. Extremely Slow Zombie
+1. Garbage Elemental F
+1. Three-Headed Goblin
 (See also: Throat Wolf)
 
--Activate in Any Zone-
-(Including while it's in your library and you're about to search for a card with certain characteristics...)
-_____ - (Also flavor text matters. Also having no name by default.)
+#### Activate in Any Zone- (Including while it's in your library and you're about to search for a card with certain characteristics...)
+1. _____ - (Also flavor text matters. Also having no name by default.)
 Shellephant
 
--People Outside the Game Joining the Game-
+#### People Outside the Game Joining the Game-
 (Could be done by introducing an AI.)
-Better Than One - (Needs two-headed giant rules support.)
-Kindslaver
+1. Better Than One - (Needs two-headed giant rules support.)
+1. Kindslaver
 
--Extend Duration of Effects-
+#### Extend Duration of Effects-
 (Particularly "until end of turn" or "this turn" effects)
-Staying Power
-Grand Marshal Macie - Choose an ongoing effect, it lasts as long as this remains tapped.
+1. Staying Power
+1. Grand Marshal Macie - Choose an ongoing effect, it lasts as long as this remains tapped.
 
 
--Permanently Mark Cards-
+#### Permanently Mark Cards-
 (Storing the markings with the deck would be ideal, though it will usually only matter in a non-constructed mode, when you're not free to replace the card with a fresh copy each match.)
 
-Inspirational Antelope - Same ballpark as Cryptic Spires.
+1. Inspirational Antelope - Same ballpark as Cryptic Spires.
+1. Gold Mine - Mark nodes during the game.
+1. Autograph Book - Collect signatures from opponents? Adventure enemies?
 
-Gold Mine - Mark nodes during the game.
+#### Cards Outside the Battlefield become Copies-
+1. Bombardment - Transform your into Missiles. 
+1. Transcantation - Transform spell on the stack.
 
-Autograph Book - Collect signatures from opponents? Adventure enemies?
-
-
--Cards Outside the Battlefield become Copies-
-Bombardment - Transform your into Missiles. 
-Transcantation - Transform spell on the stack.
-
---Augment--
+#### Augment--
 (Could possibly use the groundwork laid by Mutate to do these)
-Half-Kitten, Half-
-Humming-
-Rhino-
-Half-Shark, Half-
-Ninja
-Zombified
-Half-Orc, Half-
-Half-Squirrel, Half-
-Monkey-
-Multi-Headed
-Serpentine
-Robo-
-Steam-Powered
-Bat-
+1. Half-Kitten, Half-
+1. Humming-
+1. Rhino-
+1. Half-Shark, Half-
+1. Ninja
+1. Zombified
+1. Half-Orc, Half-
+1. Half-Squirrel, Half-
+1. Monkey-
+1. Multi-Headed
+1. Serpentine
+1. Robo-
+1. Steam-Powered
+1. Bat-
 
--Augment Support-
-Success!
-Teacher's Pet
-Clever Combo
-Really Epic Punch
-Dr. Julius Jumblemorph
-Surgeon <s>General</s> Commander
+#### Augment Support-
+1. Success!
+1. Teacher's Pet
+1. Clever Combo
+1. Really Epic Punch
+1. Dr. Julius Jumblemorph
+1. Surgeon <s>General</s> Commander
 
--Host Cards-
-Ordinary Pony
-Crafty Octopus - Also Contraptions
-Strutting Turkey
+#### Host Cards-
+1. Ordinary Pony
+1. Crafty Octopus - Also Contraptions
+1. Strutting Turkey
 
-
---Print Characteristics--
+#### Print Characteristics--
 (Main complication with these is the golden rule of Un-games, that these characteristics are derived from the printing, not the central Oracle info that normal characteristics use. They may vary from one print to another based on language, edition, or just for stylistic reasons. One permanent can also have multiple sets of these merged into one by something like Grusilda. Only saving grace here keeping this out of Tier 5 is that we could in theory extract most of these from the Scryfall API...)
 
-Super Secret Tech - Premium
-Abstract Iguanart - First letter of artist's name
-Park Map - Art
-Collectigull // Only the Best - Booster Fun
-Treizeci, Sun of Serra - Retro Frame
+1. Super Secret Tech - Premium
+1. Abstract Iguanart - First letter of artist's name
+1. Park Map - Art
+1. Collectigull // Only the Best - Booster Fun
+1. Treizeci, Sun of Serra - Retro Frame
+1. Stet, Draconic Proofreader - First letter of card name, first letter of player's name, and can also delete letters from either.
+1. Topdeck the Halls - Premium, promos, alternate frames, and the vaguely defined "alternate art".
+1. -Artist Matters-
+1. (Forge does keep track of this for most sets.)
+1. Circle of Protection: Art
+1. Drawn Together
+1. Erase (Not the Urza's Legacy One)
+1. Fascist Art Director
+1. Artful Looter
+1. Brushstroke Paintermage
+1. Bursting Beebles
+1. Framed
+1. Greater Morphling - (Also Expansion Stamp Matters)
+1. Aesthetic Consultation
+1. Persecute Artist
+1. Zombie Fanboy
+1. Mana Flair
+1. Graphic Violence
+1. Remodel
+1. Very Cryptic Command A - (Also Contraptions)
+1. Ineffable Blessing B
+1. Greatest Show in the Multiverse
 
-Stet, Draconic Proofreader - First letter of card name, first letter of player's name, and can also delete letters from either.
+#### Expansion Symbol Matters-
+1. Symbol Status
+1. World-Bottling Kit
 
-Topdeck the Halls - Premium, promos, alternate frames, and the vaguely defined "alternate art".
+#### Rarity Matters-
+1. (Currently tracked by Forge)
+1. Rare-B-Gone
+1. Ineffable Blessing D
+1. Well Done
+1. Lila, Hospitality Hostess
 
--Artist Matters-
-(Forge does keep track of this for most sets.)
-Circle of Protection: Art
-Drawn Together
-Erase (Not the Urza's Legacy One)
-Fascist Art Director
-Artful Looter
-Brushstroke Paintermage
-Bursting Beebles
-Framed
-Greater Morphling - (Also Expansion Stamp Matters)
-Aesthetic Consultation
-Persecute Artist
-Zombie Fanboy
-Mana Flair
-Graphic Violence
-Remodel
-Very Cryptic Command A - (Also Contraptions)
-Ineffable Blessing B
-Greatest Show in the Multiverse
+#### Collector Number Matters-
+1. First Come, First Served
+1. Knight of the Kitchen Sink B
+1. Knight of the Kitchen Sink D
+1. Ineffable Blessing E
 
--Expansion Symbol Matters-
-Symbol Status
-World-Bottling Kit
+#### Name Text Matters-
+1. Wordmail
+1. Double Header
+1. Now I Know My ABC's
+1. Bloodletter
+1. When Fluffy Bunnies Attack
+1. Zzzyxas's Abyss
+1. Monkey Monkey Monkey
+1. Urza's Hot Tub
+1. Knight of the Kitchen Sink E
+1. Oddly Uneven
+1. Very Cryptic Command B
+1. Sly Spy A
+1. Ineffable Blessing F
+1. Everythingamajig E
+1. Staff of the Letter Magus
+1. Jetpack Janitor - Alpha strike
+1. Katerina of Myra's Marvels
+1. Knight in _____ Armor - (Also Stickers)
+1. Leading Performance
+1. Main Event Horizon
+1. Busted!
+1. Decisions, Decisions
+1. How is This a Par Three?!
+1. Treacherorus Trapezist
+1. Disemvowel
+1. Gray Merchant of the Alphabet
+1. Aardwolf's Advantage - Alpha strike
+1. Alpha Guard
+1. Angelic Harold - (Also Stickers)
 
--Rarity Matters-
-(Currently tracked by Forge)
-Rare-B-Gone
-Ineffable Blessing D
-Well Done
-Lila, Hospitality Hostess
+#### Text Box Text Matters-
+1. Tainted Monkey
+1. Punctuate
+1. Pygmy Giant
+1. Meddling Kids
 
--Collector Number Matters-
-First Come, First Served
-Knight of the Kitchen Sink B
-Knight of the Kitchen Sink D
-Ineffable Blessing E
+#### Rules Text Matters-
+1. capital offense
+1. Nocturno of Myra's Marvels
 
--Name Text Matters-
-Wordmail
-Double Header
-Now I Know My ABC's
-Bloodletter
-When Fluffy Bunnies Attack
-Zzzyxas's Abyss
-Monkey Monkey Monkey
-Urza's Hot Tub
-Knight of the Kitchen Sink E
-Oddly Uneven
-Very Cryptic Command B
-Sly Spy A
-Ineffable Blessing F
-Everythingamajig E
-Staff of the Letter Magus
-Jetpack Janitor - Alpha strike
-Katerina of Myra's Marvels
-Knight in _____ Armor - (Also Stickers)
-Leading Performance
-Main Event Horizon
-Busted!
-Decisions, Decisions
-How is This a Par Three?!
-Treacherorus Trapezist
-Disemvowel
-Gray Merchant of the Alphabet
-Aardwolf's Advantage - Alpha strike
-Alpha Guard
-Angelic Harold - (Also Stickers)
+#### Reminder Text Matters-
+1. Duh
+1. Old Guard
 
--Text Box Text Matters-
-Tainted Monkey
-Punctuate
-Pygmy Giant
-Meddling Kids
+#### Flavor Text Matters-
+1. Ineffable Blessing A
+1. Plot Armor
+1. Carnivorous Death-Parrot - Does this become an unpayable cost if copied onto a card without flavor text?
 
--Rules Text Matters-
-capital offense
-Nocturno of Myra's Marvels
-
--Reminder Text Matters-
-Duh
-Old Guard
-
--Flavor Text Matters-
-Ineffable Blessing A
-Plot Armor
-
-Carnivorous Death-Parrot - Does this become an unpayable cost if copied onto a card without flavor text?
-
-
--Border Color Matters-
+#### Border Color Matters-
 (Border color is currently supported on an edition level, but not for individual cards. Some cards that use it to look for silver borders have also since been errata'd to include acorns.)
-Kinght of the Kitchen Sink A
-Ineffable Blessing C
+1. Kinght of the Kitchen Sink A
+1. Ineffable Blessing C
 
--Watermark Matters-
-Knight of the Kitchen Sink F
-S.N.E.A.K. Dispatcher
-Very Cryptic Command E - Also border color
-"Rumors of My Death..."
-Hammerfest Boomtacular
-Druid of the Sacred Beaker
-Stamp of Approval
-Secret Base
-Watermarket
-
-
----Tier 4---
-(Either poorly defined rules, or other logistical complications exist. Often can be figured out case-by-case but general solutions are hard to come up with)
-
-B.F.M. (Big Furry Monster) - Maybe "Can only enter the battlefield simultaneously with its other half," plus a SA to cast them both, plus a replacement that merges them?
-
-S.N.O.T. - Unclear what sticking them together means. Merging permanents perhaps?
-
-Graveyard Busybody - "All graveyards are also your graveyards." (Also Flavor Text Matters)
-
-Over My Dead Bodies - Creatures in graveyards can attack as though they were on the battlefield.
-
-Super-Duper Death Ray - Trample on an instant. Very similar to Flame Spill but nuances of it being a keyword need to be investigated. Option to assign more damage to target?
-
-Mary O'Kill - Switching places with another card. Conveys all statuses, like an advanced Ninjutsu? Gets a dozen times more complicated when someone drops Conspiracy and names Killbot.
-
-Proper Laboratory Attire - Identify cards that allow or require die rolls.
-
-Split Screen - Multiple Libraries, choose which one each time you interact with one.
-
-Solaflora, Intergalactic Icon - Shares equipment and auras across your board. Could possibly get 90% there with a static ability meddling with EquippedBy or AttachedBy, but plenty of edge cases out there. Does the same with counters and stickers.
-
-Mobile Clone - Copying the physically visible characteristics and modifiers of a card and baking them into the copy.
-
-Trigger Happy - Trigger an ability. Sounds possible on paper, and rulings cover a lot of edge cases. May just have to try it and see if it breaks.
-
-Icing Manipulator - +1/+1 counters are also food tokens. Not even sure how the UI for this would even work. Summon in food tokens to represent them, then add or remove them in lockstep with the counters B.O.B. style?
-
-Log Flume - Creatures in a log together can't be blocked unless they're all blocked, and spells that target one of them target all of them. (Attraction)
-
-Five Kids in a Trenchcoat - Counts as five creatures when counted.
-
-Stack of Paperwork - Combat damage uses the stack.
-
-Animate Spell - Enchants a spell on the stack, turns it into a creature.
-
-Queue of Beetles - Turns Stack into a FIFO queue.
-
-Seasoned Weaponsmith - Creature can be attacked directly
-
-Interplanar Brushwagg - Neutral creature that attacks on its own.
-
-Soulmates - "Enchant two creatures"
-
-Abian, Luvion Usurper - You become a planeswalker, with your life as loyalty counters. B.O.B. style link again?
-
-Louvaq, the Aberrant - Different, more complicated definition of "Modified" in its reminder text. Unclear if this should be overwritten by game rules. If so, would fall into Tier 1.
-
-Pithing Spyglass - Remove ability words and their corresponding abilities. Could possibly search for them in a trigger or ability description?
-
-Elusen, the Giving - "Whenever a player donates a permanent to another player". Whenever a spell or ability they control would give a permanent they control to another player?
+#### Watermark Matters-
+1. Knight of the Kitchen Sink F
+1. S.N.E.A.K. Dispatcher
+1. Very Cryptic Command E - Also border color
+1. "Rumors of My Death..."
+1. Hammerfest Boomtacular
+1. Druid of the Sacred Beaker
+1. Stamp of Approval
+1. Secret Base
+1. Watermarket
 
 
--Rerolling Dice (using the stack)-
+### Tier 4 (Either poorly defined rules, or other logistical complications exist. Often can be figured out case-by-case but general solutions are hard to come up with)
+
+1. B.F.M. (Big Furry Monster) - Maybe "Can only enter the battlefield simultaneously with its other half," plus a SA to cast them both, plus a replacement that merges them?
+1. S.N.O.T. - Unclear what sticking them together means. Merging permanents perhaps?
+1. Graveyard Busybody - "All graveyards are also your graveyards." (Also Flavor Text Matters)
+1. Over My Dead Bodies - Creatures in graveyards can attack as though they were on the battlefield.
+1. Super-Duper Death Ray - Trample on an instant. Very similar to Flame Spill but nuances of it being a keyword need to be investigated. Option to assign more damage to target?
+1. Mary O'Kill - Switching places with another card. Conveys all statuses, like an advanced Ninjutsu? Gets a dozen times more complicated when someone drops Conspiracy and names Killbot.
+1. Proper Laboratory Attire - Identify cards that allow or require die rolls.
+1. Split Screen - Multiple Libraries, choose which one each time you interact with one.
+1. Solaflora, Intergalactic Icon - Shares equipment and auras across your board. Could possibly get 90% there with a static ability meddling with EquippedBy or AttachedBy, but plenty of edge cases out there. Does the same with counters and stickers.
+1. Mobile Clone - Copying the physically visible characteristics and modifiers of a card and baking them into the copy.
+1. Trigger Happy - Trigger an ability. Sounds possible on paper, and rulings cover a lot of edge cases. May just have to try it and see if it breaks.
+1. Icing Manipulator - +1/+1 counters are also food tokens. Not even sure how the UI for this would even work. Summon in food tokens to represent them, then add or remove them in lockstep with the counters B.O.B. style?
+1. Log Flume - Creatures in a log together can't be blocked unless they're all blocked, and spells that target one of them target all of them. (Attraction)
+1. Five Kids in a Trenchcoat - Counts as five creatures when counted.
+1. Stack of Paperwork - Combat damage uses the stack.
+1. Animate Spell - Enchants a spell on the stack, turns it into a creature.
+1. Queue of Beetles - Turns Stack into a FIFO queue.
+1. Seasoned Weaponsmith - Creature can be attacked directly
+1. Interplanar Brushwagg - Neutral creature that attacks on its own.
+1. Soulmates - "Enchant two creatures"
+1. Abian, Luvion Usurper - You become a planeswalker, with your life as loyalty counters. B.O.B. style link again?
+1. Louvaq, the Aberrant - Different, more complicated definition of "Modified" in its reminder text. Unclear if this should be overwritten by game rules. If so, would fall into Tier 1.
+1. Pithing Spyglass - Remove ability words and their corresponding abilities. Could possibly search for them in a trigger or ability description?
+1. Elusen, the Giving - "Whenever a player donates a permanent to another player". Whenever a spell or ability they control would give a permanent they control to another player?
+
+
+#### Rerolling Dice (using the stack)-
 (Would probably be best to approximate these as static abilities)
-Goblin Bookie - Also reflip coin.
-Pippa, Duchess of Dice
-Scooch - Even the rulings have no idea how this works.
+1. Goblin Bookie - Also reflip coin.
+1. Pippa, Duchess of Dice
+1. Scooch - Even the rulings have no idea how this works.
 
--Between Games-
+#### Between Games-
 (Effects across multiple games of the same match is straightforward enough. Ideally could include rematches with adventure enemies or similar. Rematches in custom matches however gets iffy - what makes an AI the same individual? Name? Avatar? Human opponents can pose similar problems, and tracking this across different hosts becomes complicated.)
-Double Dip
-Double Take
-Double Cross
-Double Deal
-Double Play
-Ghazban Ogress - Number of games won today
-Gus - Win streak against player
-Time Machine
+1. Double Dip
+1. Double Take
+1. Double Cross
+1. Double Deal
+1. Double Play
+1. Ghazban Ogress - Number of games won today
+1. Gus - Win streak against player
+1. Time Machine
 
--Converting Counters-
+#### Converting Counters-
 (Move a counter, and convert it based on the destination's rules text and/or card types.)
-Giant Fan
-Everythingamajig A
+1. Giant Fan
+1. Everythingamajig A
 
--Swap Player Places-
+#### Swap Player Places-
 (Exact implementations of these two would be straightforward. However, the FAQ for Unglued and the rulings of the latter suggest that these should swap more than what's described on the card.)
-Mirror Mirror
-Everythingamajig F
+1. Mirror Mirror
+1. Everythingamajig F
 
--Lookahead-
-Ambiguity - Reacts to counterspells or permanents that would enter with counters.
+#### Lookahead-
 
-Mishra's Toy Workshop - Generates mana for token-creating abilities.
+1. Ambiguity - Reacts to counterspells or permanents that would enter with counters.
+1. Mishra's Toy Workshop - Generates mana for token-creating abilities.
 
-
--Memory-
+#### Memory-
 (The AI for "accidentally" forgetting certain bits of info is a bit weird conceptually but not impossible)
-Squirrel Farm
-My First Tome
-Everythingamajig D
-Memory
+1. Squirrel Farm
+1. My First Tome
+1. Everythingamajig D
+1. Memory
+1. Common Courtesy - Remembering to ask permission. Possibly implement "Asking" by clicking on Common Courtesy between casting and passing priority?
 
-Common Courtesy - Remembering to ask permission. Possibly implement "Asking" by clicking on Common Courtesy between casting and passing priority?
+#### Attack Active Player-
+1. Party Crasher - Attacks during opponent's combat phase.
+1. Evil Presents - Attacks own controller.
 
+#### In Multiple Zones at Once-
+1. Yet Another Aether Vortex
+1. Masterful Ninja
 
--Attack Active Player-
-Party Crasher - Attacks during opponent's combat phase.
-Evil Presents - Attacks own controller.
-
--In Multiple Zones at Once-
-Yet Another Aether Vortex
-Masterful Ninja
-
--Time-
+#### Time-
 (Can use the system clock, but the question is which player's clock to use when online)
-Elvish House Party
-Old-Fashioned Vampire - Does isitdarkoutside.com have an API?
-Syr Cadian, Knight Owl
-Spirit of the Season - Season of the year. Shifts the complication from timezones to regional calendars...
-Some Disassembly Required - "If it's December", also distributing keyword abilities.
+1. Elvish House Party
+1. Old-Fashioned Vampire - Does isitdarkoutside.com have an API?
+1. Syr Cadian, Knight Owl
+1. Spirit of the Season - Season of the year. Shifts the complication from timezones to regional calendars...
+1. Some Disassembly Required - "If it's December", also distributing keyword abilities.
 
--Instant Creature-
-Visitor from Planet Q
-Lightning Colt
+#### Instant Creature-
+1. Visitor from Planet Q
+1. Lightning Colt
 
 
 ### Tier 5
