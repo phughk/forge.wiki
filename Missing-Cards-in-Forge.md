@@ -25,6 +25,7 @@ Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions
 1. [Vedalken Squirrel-Whacker](https://scryfall.com/card/unf/63/vedalken-squirrel-whacker) - Dice Roll Changes
 1. [Night Shift of the Living Dead](https://scryfall.com/card/unf/81/night-shift-of-the-living-dead) Dice Roll Changes
 1. [Exchange of Words](https://scryfall.com/card/unf/45/exchange-of-words) - Exchange text box
+1. [Ferris Wheel](https://scryfall.com/card/unf/210/ferris-wheel) - Phases until you roll die
 1. [Baaallerina](https://scryfall.com/card/unf/35/baaallerina) - Sticker
 1. [Bioluminary](https://scryfall.com/card/unf/38/bioluminary) - Sticker
 1. [Croakid Amphibonaut](https://scryfall.com/card/unf/43/croakid-amphibonaut) - Sticker
@@ -83,7 +84,6 @@ Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions
 1. [Drop Tower](https://scryfall.com/card/unf/209a/drop-tower) - Attraction
 1. [Complaints Clerk](https://scryfall.com/card/unf/7/complaints-clerk) - Attraction
 1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie) - Attraction
-1. [Ferris Wheel](https://scryfall.com/card/unf/210/ferris-wheel) - Attraction
 1. ["Lifetime" Pass Holder](https://scryfall.com/card/unf/79/lifetime-pass-holder) - Attraction
 1. [Line Cutter](https://scryfall.com/card/unf/80/line-cutter) - Attraction
 1. [Hall of Mirrors](https://scryfall.com/card/unf/216a/hall-of-mirrors) - Attraction
