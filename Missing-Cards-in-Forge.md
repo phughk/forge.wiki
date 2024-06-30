@@ -1149,64 +1149,62 @@ Rarity
 Grimlock, Dinobot Leader // Grimlock, Ferocious King - Also looks for Transformers creatures.
 
 
----Tier 7---
-(Impossible in a rules engine, no good way to approximate it)
-Ashnod's Coupon
-Blufferfish
-D00-DL, Caricaturist
-Thopter Pie Network
+### **Tier 7(Impossible in a rules engine, no good way to approximate it)**
 
-Photo Op - Due to restrictions on Twitter's API, this sadly can't go in Tier 5.
+1. Ashnod's Coupon
+1. Blufferfish
+1. D00-DL, Caricaturist
+1. Thopter Pie Network
+1. Photo Op - Due to restrictions on Twitter's API, this sadly can't go in Tier 5.
 
+#### Surrounding Room-
+1. Sex Appeal
+1. Now You See Me...
+1. Super-Duper Lost
+1. Questionable Cuisine
+1. Amped Up
+1. Mistakes Were Made
 
--Surrounding Room-
-Sex Appeal
-Now You See Me...
-Super-Duper Lost
-Questionable Cuisine
-Amped Up
-Mistakes Were Made
+#### Clothing Matters
+1. Prismatic Wardrobe
+1. Hurloon Wrangler
+1. Ladies' Knight
+1. "Brims" Barone, Midway Mobster
+1. Souvenir T-Shirt
+1. The Big Top
 
--Clothing Matters-
-Prismatic Wardrobe
-Hurloon Wrangler
-Ladies' Knight
-"Brims" Barone, Midway Mobster
-Souvenir T-Shirt
-The Big Top
+#### Dialog
+1. (Stuff that involves table chat, or just doesn't work in spirit if converted to a zero cost)
+1. I'm Rubber, You're Glue
+1. Censorship
+1. Clam Session
+1. Ow
+1. Bronze Calendar
+1. Atinlay Igpay
+1. Loose Lips
+1. Question Elemental?
+1. Goblin S.W.A.T. Team - (Also time limits)
+1. Red-Hot Hottie
+1. Keeper of the Sacred Word
+1. Land Aid '04
+1. Stone Cold Basilisk
+1. Toy Boat
+1. Rings a Bell
+1. Bog Humbugs
+1. Seasonal Sequels
 
--Dialog-
-(Stuff that involves table chat, or just doesn't work in spirit if converted to a zero cost)
-I'm Rubber, You're Glue
-Censorship
-Clam Session
-Ow
-Bronze Calendar
-Atinlay Igpay
-Loose Lips
-Question Elemental?
-Goblin S.W.A.T. Team - (Also time limits)
-Red-Hot Hottie
-Keeper of the Sacred Word
-Land Aid '04
-Stone Cold Basilisk
-Toy Boat
-Rings a Bell
-Bog Humbugs
-Seasonal Sequels
-
--Gotcha Cycle-
-Cardpecker
-Save Life
-Number Crunch
-Spell Counter
-Kill Destroy
-Stop That
-Deal Damage
-Touch and Go
-Creature Guy
-Laughing Hyena
-Name Dropping
+#### Gotcha Cycle
+1. Cardpecker
+1. Save Life
+1. Number Crunch
+1. Spell Counter
+1. Kill Destroy
+1. Stop That
+1. Deal Damage
+1. Touch and Go
+1. Creature Guy
+1. Laughing Hyena
+1. Name Dropping
 
 #### Physical Actions-
 1. Standing Army
