@@ -1208,60 +1208,60 @@ Creature Guy
 Laughing Hyena
 Name Dropping
 
--Physical Actions-
-Standing Army
-Charm School
-Bureaucracy
-Volrath's Motion Sensor
-Clay Pigeon
-Phyrexian Librarian
-Vile Bile
-Mouth to Mouth
-Eye to Eye
-Side to Side
-Hazmat Suit (Used)
-Hoisted Hireling
-Skull Saucer
-Form of the Approach of the Second Sun
-Get Your Head in the Game
-Plate Spinning
+#### Physical Actions-
+1. Standing Army
+1. Charm School
+1. Bureaucracy
+1. Volrath's Motion Sensor
+1. Clay Pigeon
+1. Phyrexian Librarian
+1. Vile Bile
+1. Mouth to Mouth
+1. Eye to Eye
+1. Side to Side
+1. Hazmat Suit (Used)
+1. Hoisted Hireling
+1. Skull Saucer
+1. Form of the Approach of the Second Sun
+1. Get Your Head in the Game
+1. Plate Spinning
 
--Player Characteristics-
-Man of Measure
-Avatar of Me
-Moniker Mage
-Granny's Payback
-Blurry Beeble
+#### Player Characteristics-
+1. Man of Measure
+1. Avatar of Me
+1. Moniker Mage
+1. Granny's Payback
+1. Blurry Beeble
 
--Physical Hands Matter-
-Deadhead
-Handcuffs
-Farewell to Arms
-Working Stiff
-Gluetius Maximus
-Sly Spy C
-Handy Dandy Clone Machine
-A Real Handful
+#### Physical Hands Matter-
+1. Deadhead
+1. Handcuffs
+1. Farewell to Arms
+1. Working Stiff
+1. Gluetius Maximus
+1. Sly Spy C
+1. Handy Dandy Clone Machine
+1. A Real Handful
 
--People Outside the Game-
-Gimme Five
-Sacrifice Play
-Defective Detective
-Subcontract
-It That Gets Left Hanging
-Squirrel Dealer
-Flavor Judge
-Gobsmacked
-Bag Check
-Focused Funambulist
-Art Appreciation
-Carnival Barker
-Rock Star
-Ticking Mime Bomb
-Pietra, Crafter of Clowns
-Blue Ribbon
-Guess Your Fate - (Attraction)
-The Superlatorium - (Attraction)
+#### People Outside the Game-
+1. Gimme Five
+1. Sacrifice Play
+1. Defective Detective
+1. Subcontract
+1. It That Gets Left Hanging
+1. Squirrel Dealer
+1. Flavor Judge
+1. Gobsmacked
+1. Bag Check
+1. Focused Funambulist
+1. Art Appreciation
+1. Carnival Barker
+1. Rock Star
+1. Ticking Mime Bomb
+1. Pietra, Crafter of Clowns
+1. Blue Ribbon
+1. Guess Your Fate - (Attraction)
+1. The Superlatorium - (Attraction)
 
 
 
