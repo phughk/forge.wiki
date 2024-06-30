@@ -70,6 +70,7 @@ Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions
 1. [Stiltstrider](https://scryfall.com/card/unf/157/stiltstrider) - Sticker
 1. [Costume Shop](https://scryfall.com/card/unf/206a/costume-shop) - Sticker
 1. [Ambassador Blorpityblorpboop](https://scryfall.com/card/unf/161/ambassador-blorpityblorpboop) - Sticker
+1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie) - Sticker
 1. [Command Performance](https://scryfall.com/card/unf/42/command-performance) - Sticker
 1. [Dee Kay, Finder of the Lost](https://scryfall.com/card/unf/167/dee-kay-finder-of-the-lost) - Attraction
 1. [Myra the Magnificent](https://scryfall.com/card/unf/175/myra-the-magnificent) - Attraction
@@ -83,7 +84,6 @@ Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions
 1. [Bumper Cars](https://scryfall.com/card/unf/202a/bumper-cars) - Attraction
 1. [Drop Tower](https://scryfall.com/card/unf/209a/drop-tower) - Attraction
 1. [Complaints Clerk](https://scryfall.com/card/unf/7/complaints-clerk) - Attraction
-1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie) - Attraction
 1. ["Lifetime" Pass Holder](https://scryfall.com/card/unf/79/lifetime-pass-holder) - Attraction
 1. [Line Cutter](https://scryfall.com/card/unf/80/line-cutter) - Attraction
 1. [Hall of Mirrors](https://scryfall.com/card/unf/216a/hall-of-mirrors) - Attraction
