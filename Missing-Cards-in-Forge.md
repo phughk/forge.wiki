@@ -309,301 +309,243 @@ Jackknight
 Steamflogger Boss - (Not an Un-card)
 
 
----Tier 1---
-(Either works within the rules, or could be scripted without engine changes)
-Burning Cinder Fury of Crimson Chaos Fire
-Ricochet
-Free-Range Chicken
-Gerrymandering
-Team Spirit
-Urza's Science Fair Project
-GO TO JAIL
-The Big Idea
-Krark's Other Thumb
-Fluros of Myra's Marvels
-Baneslayer Aspirant
-Priority Avenger
-Innocuous Insect
-Truth or Dare
-Buried Ogre
-Gorilla Tactics
-A Good Thing
-Barry's Land
-Gifts Given
-Ersta, Friend to All
-Fabled Path of Searo Point
-Svega, the Unconventional
+### Tier 1 (Either works within the rules, or could be scripted without engine changes)
 
-Jester's Sombrero - May be able to do this with RemoveFromMatch?
+1. Burning Cinder Fury of Crimson Chaos Fire
+1. Ricochet
+1. Free-Range Chicken
+1. Gerrymandering
+1. Team Spirit
+1. Urza's Science Fair Project
+1. GO TO JAIL
+1. The Big Idea
+1. Krark's Other Thumb
+1. Fluros of Myra's Marvels
+1. Baneslayer Aspirant
+1. Priority Avenger
+1. Innocuous Insect
+1. Truth or Dare
+1. Buried Ogre
+1. Gorilla Tactics
+1. A Good Thing
+1. Barry's Land
+1. Gifts Given
+1. Ersta, Friend to All
+1. Fabled Path of Searo Point
+1. Svega, the Unconventional
+1. Jester's Sombrero - May be able to do this with RemoveFromMatch?
+1. Gallery of Legends - Similar to Killer Cosplay? (Attraction)
+1. Gunk Slug - Similar to Time Sidewalk and Bone Rattler?
+1. Problematic Volcano - Similar to Raging River?
+1. -Rerolling Dice (statically)- (Difficult, but feature is needed for some legal UNF like Monitor Monitor and Xenosquirrels)
+1. Clam-I-Am - Option to reroll threes.
+1. Wall of Fortune
+1. Snickering Squirrel
 
-Gallery of Legends - Similar to Killer Cosplay? (Attraction)
-
-Gunk Slug - Similar to Time Sidewalk and Bone Rattler?
-
-Problematic Volcano - Similar to Raging River?
-
-
--Rerolling Dice (statically)-
-(Difficult, but feature is needed for some legal UNF like Monitor Monitor and Xenosquirrels)
-Clam-I-Am - Option to reroll threes.
-Wall of Fortune
-Snickering Squirrel
 (See also: Socketed Sprocketer, Tier 2)
 (See also: "Rerolling Dice (using the stack)", Tier 4.)
 
--Card Packs-
+#### Card Packs-
 (We have Booster Tutor. MakeCard can probably support these?)
-Summon the Pack
-Opening Ceremony
+1. Summon the Pack
+1. Opening Ceremony
 
 
----Tier 2---
-(Spiritually works within rules, new variations on existing features, and/or minor engine changes needed)
+### Tier 2-(Spiritually works within rules, new variations on existing features, and/or minor engine changes needed)
 
-Psychic Network - Top cards of decks visible to all opponents. Maybe not by holding it against the player's head but revealing it would work fine.
-
-Get a Life - Exchange life with teammates. Unclear how this exchange works with more than 2 players on a team, but could probably dig that info up somewhere.
-
-Curse of the Fire Penguin - Enchantment that replaces typeline, stats, and textbox. Unsure if this is a different layer than normal.
-
-Six-y Beast - May need its own AI flag. It would want to favor higher numbers both when placing counters and guessing them. Also needs to account for counter-doublers in play.
-
-By Gnome Means - "Choose any kind of counter a printed card refers to"
-
-Rules Lawyer - Think there are a few complications to just skipping over SBA's, but seemed doable.
-
-Kindly Cognician - Text matters, but only the Oracle text, not the printed text like most Un-cards.
-
-Socketed Sprocketer - Already have diceroll storage from Centaur of Attention, just need uninstall as a cost and the diceroll changes for Monitor Monitor
-
-Spike, Tournament Grinder - Wishes for banned cards.
-
-Squirrel-Powered Scheme - +2 to all dice rolls. Might be possible with current replacement effects?
-
-Standard Procedure - "currently legal in Standard"
-
-Far Out - Makes Modal Choices into "Choose one or more". Maybe just a replacement effect on Charm?
-
-Animate Object - Effect doesn't really care what the object is. Could just be a token. Might be fun to have a selection of images of random household items to represent the token. (But also Stickers)
-
-Pie-Eating Contest - Can't physically eat food to pay the X cost, but can still sacrifice food tokens.
-
-Tug of War - Start subgame with 3 chosen cards in battlefield.
-
-Nearby Planet - Rangeling (Is all land types)
-
-Ral's Vanguard - Vanguard with "Requirement"
-
-Enroll in the Coalition - Player is a Flagbearer.
-
-Ruff, Underdog Champ - Count games lost this match. 
-
-Learned Learner - Maximum hand size other than 7. Does this include "no maximum hand size"?
-
-Squidnapper - Ransom keyword ability, a cost an opponent may pay statically to nullify an ongoing effect.
-
-Blood Poet - Spark abilities.
-
-Everlasting Lich - "Can't die."
-
-Spellmorph Raise Dead - Basically morph for instants and sorceries.
-
-Swarm of Locus - Creature with Land Type
-
-Witty Demon - Starting deck size compared to minimum, similar to Yorion.
-
-Motivate - Can't attack or block until one-time cost is paid.
-
-P-Red Herring - Swaps itself from the hand with a permanent in play, swapping targets on the original to itself.
-
-Trial and Error - Triggers when countered or fizzled. Elemental Card Type.
-
-Geometric Weird - "Greatest number of spells and abilities from different sources that were on the stack simultaneously this turn"
-
-Bear with Set's Mechanic - Aggressive keyword. Similar to Last Night Together? Could possibly do it through a unique effect like Gollum, Obsessed Stalker.
-
-Experiment Five - Mana from a source that could produce two or more colors of mana. Similar to snow costs, crossed with production awareness like Exotic Orchard?
-
-Patient Turtle - Player went first this game.
-
-Kaya, Ghost Haunter - Haunt target creature, target haunted creature.
-
-P-Pick Your Poison - Modal options worth points, points must add up to exact value.
-
-Seek Bolas's Counsel - Planeswalk in a non-planechase game.
-
-Rift - Can start in your opening hand.
-
-Snow Mercy - Cost of Tap, Untap, Tap, Untap, Tap. 
-
-Stocking Tiger - Comes with booster pack when it enters, opens it when it deals damage.
-
-Heroes of Kamigawa - "Name printed in a Kamigawa expansion". Maybe a variation on Apocalypse Chime's set filter, to include reprints? Also booster pack, but of a specific type.
-
-Keeper of the Secret Lair - Another set filter like above, but matching the set of the current print.
-
-Princess Twilight Sparkle - Unclear if everybody winning is the same as a draw, but otherwise works fine within the rules. Shame the cards it depends on don't.
+1. Psychic Network - Top cards of decks visible to all opponents. Maybe not by holding it against the player's head but revealing it would work fine.
+1. Get a Life - Exchange life with teammates. Unclear how this exchange works with more than 2 players on a team, but could probably dig that info up somewhere.
+1. Curse of the Fire Penguin - Enchantment that replaces typeline, stats, and textbox. Unsure if this is a different layer than normal.
+1. Six-y Beast - May need its own AI flag. It would want to favor higher numbers both when placing counters and guessing them. Also needs to account for counter-doublers in play.
+1. By Gnome Means - "Choose any kind of counter a printed card refers to"
+1. Rules Lawyer - Think there are a few complications to just skipping over SBA's, but seemed doable.
+1. Kindly Cognician - Text matters, but only the Oracle text, not the printed text like most Un-cards.
+1. Socketed Sprocketer - Already have diceroll storage from Centaur of Attention, just need uninstall as a cost and the diceroll changes for Monitor Monitor
+1. Spike, Tournament Grinder - Wishes for banned cards.
+1. Squirrel-Powered Scheme - +2 to all dice rolls. Might be possible with current replacement effects?
+1. Standard Procedure - "currently legal in Standard"
+1. Far Out - Makes Modal Choices into "Choose one or more". Maybe just a replacement effect on Charm?
+1. Animate Object - Effect doesn't really care what the object is. Could just be a token. Might be fun to have a selection of images of random household items to represent the token. (But also Stickers)
+1. Pie-Eating Contest - Can't physically eat food to pay the X cost, but can still sacrifice food tokens.
+1. Tug of War - Start subgame with 3 chosen cards in battlefield.
+1. Nearby Planet - Rangeling (Is all land types)
+1. Ral's Vanguard - Vanguard with "Requirement"
+1. Enroll in the Coalition - Player is a Flagbearer.
+1. Ruff, Underdog Champ - Count games lost this match. 
+1. Learned Learner - Maximum hand size other than 7. Does this include "no maximum hand size"?
+1. Squidnapper - Ransom keyword ability, a cost an opponent may pay statically to nullify an ongoing effect.
+1. Blood Poet - Spark abilities.
+1. Everlasting Lich - "Can't die."
+1. Spellmorph Raise Dead - Basically morph for instants and sorceries.
+1. Swarm of Locus - Creature with Land Type
+1. Witty Demon - Starting deck size compared to minimum, similar to Yorion.
+1. Motivate - Can't attack or block until one-time cost is paid.
+1. P-Red Herring - Swaps itself from the hand with a permanent in play, swapping targets on the original to itself.
+1. Trial and Error - Triggers when countered or fizzled. Elemental Card Type.
+1. Geometric Weird - "Greatest number of spells and abilities from different sources that were on the stack simultaneously this turn"
+1. Bear with Set's Mechanic - Aggressive keyword. Similar to Last Night Together? Could possibly do it through a unique effect like Gollum, Obsessed Stalker.
+1. Experiment Five - Mana from a source that could produce two or more colors of mana. Similar to snow costs, crossed with production awareness like Exotic Orchard?
+1. Patient Turtle - Player went first this game.
+1. Kaya, Ghost Haunter - Haunt target creature, target haunted creature.
+1. P-Pick Your Poison - Modal options worth points, points must add up to exact value.
+1. Seek Bolas's Counsel - Planeswalk in a non-planechase game.
+1. Rift - Can start in your opening hand.
+1. Snow Mercy - Cost of Tap, Untap, Tap, Untap, Tap. 
+1. Stocking Tiger - Comes with booster pack when it enters, opens it when it deals damage.
+1. Heroes of Kamigawa - "Name printed in a Kamigawa expansion". Maybe a variation on Apocalypse Chime's set filter, to include reprints? Also booster pack, but of a specific type.
+1. Keeper of the Secret Lair - Another set filter like above, but matching the set of the current print.
+1. Princess Twilight Sparkle - Unclear if everybody winning is the same as a draw, but otherwise works fine within the rules. Shame the cards it depends on don't.
 
 
--Flip Self-
-(Doesn't care about where it lands, only whether it's face up or down. Essentially a coin flip.)
-Orcish Paratroopers
-Trapeze Artist
+#### Flip Self (Doesn't care about where it lands, only whether it's face up or down. Essentially a coin flip.)
+1. Orcish Paratroopers
+1. Trapeze Artist
 
--Specific Action or Dialog as payment-
-(Could implement these as zero costs. Would be more fun to declare actions with popups or chat messages though.)
-Knight of the Hokey Pokey
-Mesa Chicken
-Infernal Spawn of Evil
-Urza's Contact Lenses
-Emcee
-Rod of Spanking
-Impounding Lot-Bot
+#### Specific Action or Dialog as payment-(Could implement these as zero costs. Would be more fun to declare actions with popups or chat messages though.)
+
+1. Knight of the Hokey Pokey
+1. Mesa Chicken
+1. Infernal Spawn of Evil
+1. Urza's Contact Lenses
+1. Emcee
+1. Rod of Spanking
+1. Impounding Lot-Bot
 (See also: Magic Word, Tier 3)
 
--Compliments, Insults, Apologies-
+#### Compliments, Insults, Apologies-
 (Similar to above, but less specific wording. Could be done in spirit by keeping pre-defined list of phrases and let the player choose one.)
-Miss Demeanor - Possibly an activated ability.
-Mother of Goons
-Chivalrous Chevalier
-An Incident Has Occurred
+1. Miss Demeanor - Possibly an activated ability.
+1. Mother of Goons
+1. Chivalrous Chevalier
+1. An Incident Has Occurred
 
--Trackers, Markers, and Unique Designations-
-The Fallen Apart - Arms and Legs
-B-I-N-G-O - Chips on bingo board in art
-Togglodyte - ON/OFF
-Baron Von Count - Doom Counter
-Loopy Lobster - Stages
-Bucket List - Check off card types
-Rainbow Dash - Player Coolness
+#### Trackers, Markers, and Unique Designations-
+1. The Fallen Apart - Arms and Legs
+1. B-I-N-G-O - Chips on bingo board in art
+1. Togglodyte - ON/OFF
+1. Baron Von Count - Doom Counter
+1. Loopy Lobster - Stages
+1. Bucket List - Check off card types
+1. Rainbow Dash - Player Coolness
 
--Panglacial Worm-likes-
-Infernal Spawn of Infernal Spawn of Evil - (Also dialog as payment)
-Biting Remark - Cast while scrying.
-Sunimret - Cast from bottom of library.
+#### Panglacial Worm-likes-
+1. Infernal Spawn of Infernal Spawn of Evil - (Also dialog as payment)
+1. Biting Remark - Cast while scrying.
+1. Sunimret - Cast from bottom of library.
 
--Split Card made from Two Existing Cards-
-(Might work fine as-is?)
-Bind // Liberate
-Start // Fire - From two halves from other split cards
+#### Split Card made from Two Existing Cards-(Might work fine as-is?)
+1. Bind // Liberate
+1. Start // Fire - From two halves from other split cards
 
--Cards in Non-owner's Hidden Zones-
-Five-Finger Discount
-Spy Eye
-Very Cryptic Command C
-Sly Spy E
-X
-Centrifuge - (Attraction)
-Naughty // Nice
-Last-Minute Chopping
+#### Cards in Non-owner's Hidden Zones-
+1. Five-Finger Discount
+1. Spy Eye
+1. Very Cryptic Command C
+1. Sly Spy E
+1. X
+1. Centrifuge - (Attraction)
+1. Naughty // Nice
+1. Last-Minute Chopping
 
--Other Un-Games-
+#### Other Un-Games-
 (It would be fun to include concurrent games running in other tabs. Aside from that, seeing only the current game misses the spirit of the card but technically works fine, and these would otherwise be in Tier 6 or 7.)
-Side Quest
-Exit Through the Grift Shop
+1. Side Quest
+1. Exit Through the Grift Shop
 
--Turn Over Card-
-(Transform if it's a DFC, becomes a 2/2 if it's a normal card, splits up melded cards...)
-Very Cryptic Command D - Also put card in controller's hand
-Optimus Prime, Inspiring Leader
+#### Turn Over Card (Transform if it's a DFC, becomes a 2/2 if it's a normal card, splits up melded cards...)
+1. Very Cryptic Command D - Also put card in controller's hand
+1. Optimus Prime, Inspiring Leader
 
--Un-Cards-
-(Looks for Silver Bordered or Acorn cards, but not playtest or Heroes cards. This category probably needs to be defined anyway.)
-Everythingamajig B
-Underdome
+#### Un-Cards (Looks for Silver Bordered or Acorn cards, but not playtest or Heroes cards. This category probably needs to be defined anyway.)
+1. Everythingamajig B
+1. Underdome
 (See also: Spatula of the Ages, Tier 0.5)
 
--Extra Zones-
-Whammy Burn - Whammy deck.
-Myntasha, Honored One - Booster pile, Booster cascade, Open a Booster as a cost.
+#### Extra Zones
+1. Whammy Burn - Whammy deck.
+1. Myntasha, Honored One - Booster pile, Booster cascade, Open a Booster as a cost.
+1. Mountain Mover - "Underneath" Mountain Mover. Could approximate by storing Mountains in exile instead.
 
-Mountain Mover - "Underneath" Mountain Mover. Could approximate by storing Mountains in exile instead.
+#### Change Commanders-
+1. You're in Command
+1. Champions of Archery // Join the Group
 
-
--Change Commanders-
-You're in Command
-Champions of Archery // Join the Group
-
--Partner Variant-
+#### Partner Variant-
 (Needs some fleshing out of the Partner conformity checks and deckbuilder logic)
-Sol, Advocate Eternal - Partners with any creature.
-Wizard from Beyond - Background that partners with any nonlegendary creature.
+1. Sol, Advocate Eternal - Partners with any creature.
+1. Wizard from Beyond - Background that partners with any nonlegendary creature.
 
-
---Contraptions--
+#### Contraptions
 (With Attraction deck support, much of the groundwork is in place for these)
-Accessories to Murder
-Applied Aeronautics
-Arms Depot
-Auto-Key
-Bee-Bee Gun
-Boomflinger
-Buzz Buggy
-Deadly Poison Sampler
-Dictation Quillograph
-Dispatch Dispensary
-Division Table
-Dogsnail Engine
-Dual Doomsuits
-Duplication Device
-Faerie Aerie
-Genetic Recombinator
-Gift Horse
-Gnomeball Machine
-Goblin Slingshot
-Guest List
-Hard Hat Area
-Head Banger
-Hypnotic Swirly Disc
-Inflation Station
-Insufferable Syphon
-Jamming Device
-Lackey Recycler
-Mandatory Friendship Shackles
-Neural Network
-Oaken Power Suit
-Optical Optimizer
-Pet Project
-Quick-Stick Lick Trick
-Rapid Prototyper
-Record Store
-Refibrillator
-Sundering Fork
-Targeting Rocket
-Thud-for-Duds
-Top-Secret Tunnel
-Tread Mill
-Turbo-Thwacking Auto-Hammer
-Twiddlestick Charger
-Widget Contraption
+1. Accessories to Murder
+1. Applied Aeronautics
+1. Arms Depot
+1. Auto-Key
+1. Bee-Bee Gun
+1. Boomflinger
+1. Buzz Buggy
+1. Deadly Poison Sampler
+1. Dictation Quillograph
+1. Dispatch Dispensary
+1. Division Table
+1. Dogsnail Engine
+1. Dual Doomsuits
+1. Duplication Device
+1. Faerie Aerie
+1. Genetic Recombinator
+1. Gift Horse
+1. Gnomeball Machine
+1. Goblin Slingshot
+1. Guest List
+1. Hard Hat Area
+1. Head Banger
+1. Hypnotic Swirly Disc
+1. Inflation Station
+1. Insufferable Syphon
+1. Jamming Device
+1. Lackey Recycler
+1. Mandatory Friendship Shackles
+1. Neural Network
+1. Oaken Power Suit
+1. Optical Optimizer
+1. Pet Project
+1. Quick-Stick Lick Trick
+1. Rapid Prototyper
+1. Record Store
+1. Refibrillator
+1. Sundering Fork
+1. Targeting Rocket
+1. Thud-for-Duds
+1. Top-Secret Tunnel
+1. Tread Mill
+1. Turbo-Thwacking Auto-Hammer
+1. Twiddlestick Charger
+1. Widget Contraption
+1. Sap Sucker - Does color identity apply to contraption decks?
 
-Sap Sucker - Does color identity apply to contraption decks?
-
-
--Contraption Support-
-Aerial Toastmaster
-Midlife Upgrade
-Riveting Rigger
-Chipper Chopper
-Incite Insight
-Spell Suck
-Suspicious Nanny
-Finders, Keepers
-Overt Operative
-Steady-Handed Mook
-Garbage Elemental B
-Steamflogger of the Month
-Steamflogger Temp
-Steamfloggery
-Work a Double
-Wrench-Rigger
-First Pick
-Joyride Rigger
-Steamflogger Service Rep
-Clock of DOOOOOOOOOOOOM!
-Cogmentor
-Contraption Cannon
-
+#### Contraption Support-
+1. Aerial Toastmaster
+1. Midlife Upgrade
+1. Riveting Rigger
+1. Chipper Chopper
+1. Incite Insight
+1. Spell Suck
+1. Suspicious Nanny
+1. Finders, Keepers
+1. Overt Operative
+1. Steady-Handed Mook
+1. Garbage Elemental B
+1. Steamflogger of the Month
+1. Steamflogger Temp
+1. Steamfloggery
+1. Work a Double
+1. Wrench-Rigger
+1. First Pick
+1. Joyride Rigger
+1. Steamflogger Service Rep
+1. Clock of DOOOOOOOOOOOOM!
+1. Cogmentor
+1. Contraption Cannon
 
 ---Tier 3---
 (Possible to implement, but needs whole new features and/or substantial engine changes)
