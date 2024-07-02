@@ -8,9 +8,9 @@ For the latests updates during spoiler season check out the "Projects" tab on Gi
 | Standard | 3,335 | 0 | 100 % |
 | Modern |  18,986 | 0 | 100 % |
 | Historic (including Alchemy cards) | 10,645 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 27,344 | 75 | 99.7 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 27,344 | 52 | 99.8 % |
 
-### Unfinity (UNF) (October 2022) [74 Cards]
+### Unfinity (UNF) (October 2022) [52 Cards]
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code.
 
