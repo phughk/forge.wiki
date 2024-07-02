@@ -70,28 +70,6 @@ Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions
 1. [Ambassador Blorpityblorpboop](https://scryfall.com/card/unf/161/ambassador-blorpityblorpboop) - Sticker
 1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie) - Sticker
 1. [Command Performance](https://scryfall.com/card/unf/42/command-performance) - Sticker
-1. [Dee Kay, Finder of the Lost](https://scryfall.com/card/unf/167/dee-kay-finder-of-the-lost) - Attraction
-1. [Myra the Magnificent](https://scryfall.com/card/unf/175/myra-the-magnificent) - Attraction
-1. [Soul Swindler](https://scryfall.com/card/unf/93/soul-swindler) - Attraction
-1. [Step Right Up](https://scryfall.com/card/unf/94/step-right-up) - Attraction
-1. [Motion Sickness](https://scryfall.com/card/unf/53/motionx-sickness) - Attraction
-1. [Spinnerette, Arachnobat](https://scryfall.com/card/unf/180/spinnerette-arachnobat) - Attraction
-1. [Draconian Gate-Bot](https://scryfall.com/card/unf/188/draconian-gate-bot) - Attraction
-1. [Balloon Stand](https://scryfall.com/card/unf/200a/balloon-stand) - Attraction
-1. [Coming Attraction](https://scryfall.com/card/unf/135/coming-attraction) - Attraction
-1. [Bumper Cars](https://scryfall.com/card/unf/202a/bumper-cars) - Attraction
-1. [Drop Tower](https://scryfall.com/card/unf/209a/drop-tower) - Attraction
-1. [Complaints Clerk](https://scryfall.com/card/unf/7/complaints-clerk) - Attraction
-1. ["Lifetime" Pass Holder](https://scryfall.com/card/unf/79/lifetime-pass-holder) - Attraction
-1. [Line Cutter](https://scryfall.com/card/unf/80/line-cutter) - Attraction
-1. [Hall of Mirrors](https://scryfall.com/card/unf/216a/hall-of-mirrors) - Attraction
-1. [Storybook Ride](https://scryfall.com/card/unf/229a/storybook-ride) - Attraction
-1. [Swinging Ship](https://scryfall.com/card/unf/231a/swinging-ship) - Attraction
-1. [Deadbeat Attendant](https://scryfall.com/card/unf/69/deadbeat-attendant) - Attraction
-1. [Discourtesy Clerk](https://scryfall.com/card/unf/70/discourtesy-clerk) - Attraction
-1. [Down for Repairs](https://scryfall.com/card/unf/73/down-for-repairs) - Attraction
-1. [Black Hole](https://scryfall.com/card/unf/67/black-hole) - Attraction
-1. [Tunnel of Love](https://scryfall.com/card/unf/234a/tunnel-of-love) - Attraction
 
 ## Missing variant cards
 
