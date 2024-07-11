@@ -245,9 +245,9 @@ This document is subject to updates as challenges to implementing these cards ar
 
 #### Banned and Restricted as an effect
 (These cards "ban" themselves or other cards via their text, but won't register alongside format bans. Can matter for wish effects.)
-Once More With Feeling
-Look at Me, I'm the DCI
-Gleemox
+1. Once More With Feeling
+1. Look at Me, I'm the DCI
+1. Gleemox
 
 #### Host Cards
 (These work fine on their own, but can't reach their full potential without the Augment cards)
@@ -354,7 +354,7 @@ Gleemox
 1. Experiment Five - Mana from a source that could produce two or more colors of mana. Similar to snow costs, crossed with production awareness like Exotic Orchard?
 1. Patient Turtle - Player went first this game.
 1. Kaya, Ghost Haunter - Haunt target creature, target haunted creature.
-1. P-Pick Your Poison - Modal options worth points, points must add up to exact value.
+1. P-Pick Your Poison - Nearly identical to point value modal choices seen in Bloomburrow, but no icon and points must add up to exact value.
 1. Seek Bolas's Counsel - Planeswalk in a non-planechase game.
 1. Rift - Can start in your opening hand.
 1. Snow Mercy - Cost of Tap, Untap, Tap, Untap, Tap. 
