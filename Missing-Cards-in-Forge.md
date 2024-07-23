@@ -228,7 +228,6 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Shoe Tree - Can't use actual shoes for counters sadly.
 1. "Ach! Hans, Run!" - Just have to name the card.
 1. Booster Tutor - Might want to expand to letting the player choose the pack instead of a random one, for consistency with Lore Seeker.
-1. Earl of Squirrel - Static trigger instead of a keyword, but shouldn't matter.
 1. Urza, Academy Headmaster - Just chooses a random effect from his list, no internet connection required.
 1. B.O.B. (Bevy of Beebles) - Link between loyalty counters and beebles is implemented as a state based action and static trigger. Probably fine? May need an exception to implement Rules Lawyer.
 1. War of the Spark - "from War of the Spark" is currently implemented as "originally printed in War of the Spark". Unclear if that's supposed to mean the same thing. Compare "Apocalypse Chime", "Heroes of Kamigawa", "Keeper of the Secret Lair"
@@ -272,6 +271,13 @@ This document is subject to updates as challenges to implementing these cards ar
 (These work fine on their own, but can't reach their full potential without Contraption cards)
 1. Jackknight
 1. Steamflogger Boss - (Not an Un-card)
+
+#### Keyword or Mechanic Recreated via Card Script
+(These cards have unique un-keywords or mechanics which haven't been implemented within the engine, but should work as intended for the most part. Edge case interactions may exist however, and a "keyword-matters" un-effect wouldn't be able to include them.)
+1. Earl of Squirrel - Squirrellink; Uses a static trigger instead.
+1. Nearby Planet - Rangeling; Uses a continuous "is all basic land types and all non-basic land types" ability.
+1. Rainbow Dash - Player Coolness; Creates "Coolness Badge" effects to represent every 20% of coolness.
+
 
 ### Tier 1
 **Either works within the rules, or could be scripted without engine changes.**
@@ -335,7 +341,6 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Animate Object - Effect doesn't really care what the object is. Could just be a token. Might be fun to have a selection of images of random household items to represent the token. (But also Stickers)
 1. Pie-Eating Contest - Can't physically eat food to pay the X cost, but can still sacrifice food tokens.
 1. Tug of War - Start subgame with 3 chosen cards in battlefield.
-1. Nearby Planet - Rangeling (Is all land types)
 1. Ral's Vanguard - Vanguard with "Requirement"
 1. Enroll in the Coalition - Player is a Flagbearer.
 1. Ruff, Underdog Champ - Count games lost this match. 
@@ -394,7 +399,6 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Baron Von Count - Doom Counter
 1. Loopy Lobster - Stages
 1. Bucket List - Check off card types
-1. Rainbow Dash - Player Coolness
 
 #### Panglacial Worm-likes
 1. Infernal Spawn of Infernal Spawn of Evil - (Also dialog as payment)
@@ -672,7 +676,7 @@ This document is subject to updates as challenges to implementing these cards ar
 1. World-Bottling Kit
 
 ##### Rarity Matters
-1. (Currently tracked by Forge)
+(Currently tracked by Forge)
 1. Rare-B-Gone
 1. Ineffable Blessing D
 1. Well Done
