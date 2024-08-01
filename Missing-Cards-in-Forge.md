@@ -1,7 +1,7 @@
 ## Missing tournament legal cards
 
 Total number of unique cards in Forge (as of the release of Modern Horizons 3): 28,135
-For the latests updates during spoiler season check out the "Projects" tab on Github for information which cards have been added.
+**For the latest updates during spoiler season** check out the "Projects" tab on Github for information which cards have been added. It takes some time to implement cards, and WotC doesn't send us spoilers ahead of time, so we barely have any time to implement new cards. Please be patient, and don't ask when cards will be ready. 
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
