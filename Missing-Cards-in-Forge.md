@@ -1,14 +1,14 @@
 ## Missing tournament legal cards
 
-Total number of unique cards in Forge (as of the release of Modern Horizons 3): 28,135
+Total number of unique cards in Forge (as of the release of Bloomburrow): 28,553
 **For the latest updates during spoiler season** check out the "Projects" tab on Github for information which cards have been added. It takes some time to implement cards, and WotC doesn't send us spoilers ahead of time, so we barely have any time to implement new cards. Please be patient, and don't ask when cards will be ready. 
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 3,335 | 0 | 100 % |
-| Modern |  18,986 | 0 | 100 % |
-| Historic (including Alchemy cards) | 10,645 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 27,344 | 55 | 99.8 % |
+| Standard | 2,551 | 0 | 100 % |
+| Modern |  19,353 | 0 | 100 % |
+| Historic (including Alchemy cards) | 10,920 | 0 | 100 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 27,598 | 55 | 99.8 % |
 
 ### Unfinity (UNF) (October 2022) [55 Cards]
 
