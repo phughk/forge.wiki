@@ -8,9 +8,9 @@ Total number of unique cards in Forge (as of the release of Bloomburrow): 28,553
 | Standard | 2,551 | 0 | 100 % |
 | Modern |  19,353 | 0 | 100 % |
 | Historic (including Alchemy cards) | 10,920 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 27,598 | 55 | 99.8 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 27,598 | 54 | 99.8 % |
 
-### Unfinity (UNF) (October 2022) [55 Cards]
+### Unfinity (UNF) (October 2022) [54 Cards]
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code.
 
@@ -70,7 +70,6 @@ Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions
 1. [Ambassador Blorpityblorpboop](https://scryfall.com/card/unf/161/ambassador-blorpityblorpboop) - Sticker
 1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie) - Sticker
 1. [Command Performance](https://scryfall.com/card/unf/42/command-performance) - Sticker
-1. [Myra the Magnificent](https://scryfall.com/card/unf/175/myra-the-magnificent) - Attraction
 1. [Swinging Ship](https://scryfall.com/card/unf/231a/swinging-ship) - Attraction
 1. [Tunnel of Love](https://scryfall.com/card/unf/234a/tunnel-of-love) - Attraction
 
