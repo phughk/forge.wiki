@@ -23,7 +23,6 @@ Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions
 1. [Vedalken Squirrel-Whacker](https://scryfall.com/card/unf/63/vedalken-squirrel-whacker) - Dice Roll Changes
 1. [Night Shift of the Living Dead](https://scryfall.com/card/unf/81/night-shift-of-the-living-dead) Dice Roll Changes
 1. [Exchange of Words](https://scryfall.com/card/unf/45/exchange-of-words) - Exchange text box
-1. [Ferris Wheel](https://scryfall.com/card/unf/210/ferris-wheel) - Phases until you roll die
 1. [Baaallerina](https://scryfall.com/card/unf/35/baaallerina) - Sticker
 1. [Bioluminary](https://scryfall.com/card/unf/38/bioluminary) - Sticker
 1. [Croakid Amphibonaut](https://scryfall.com/card/unf/43/croakid-amphibonaut) - Sticker
@@ -70,8 +69,6 @@ Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions
 1. [Ambassador Blorpityblorpboop](https://scryfall.com/card/unf/161/ambassador-blorpityblorpboop) - Sticker
 1. [A Good Day to Pie](https://scryfall.com/card/unf/12/a-good-day-to-pie) - Sticker
 1. [Command Performance](https://scryfall.com/card/unf/42/command-performance) - Sticker
-1. [Swinging Ship](https://scryfall.com/card/unf/231a/swinging-ship) - Attraction
-1. [Tunnel of Love](https://scryfall.com/card/unf/234a/tunnel-of-love) - Attraction
 
 ## Missing variant cards
 
