@@ -8,9 +8,9 @@ Total number of unique cards in Forge (as of the release of Bloomburrow): 28,553
 | Standard | 2,551 | 0 | 100 % |
 | Modern |  19,353 | 0 | 100 % |
 | Historic (including Alchemy cards) | 10,920 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 27,598 | 54 | 99.8 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 27,598 | 51 | 99.8 % |
 
-### Unfinity (UNF) (October 2022) [54 Cards]
+### Unfinity (UNF) (October 2022) [51 Cards]
 
 Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code.
 
