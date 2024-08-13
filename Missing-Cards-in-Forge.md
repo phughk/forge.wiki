@@ -223,6 +223,7 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Nira, Hellkite Duelist
 1. The Cinematic Phoenix
 1. The Legend of Arena
+1. Fabled Path of Searo Point
 1. Cardboard Carapace - Counts copies in the sideboard. Not exactly as written but very little room for improvement. Adventure+Quest Inventories?
 1. Shoe Tree - Can't use actual shoes for counters sadly.
 1. "Ach! Hans, Run!" - Just have to name the card.
@@ -301,12 +302,56 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Barry's Land
 1. Gifts Given
 1. Ersta, Friend to All
-1. Fabled Path of Searo Point
 1. Svega, the Unconventional
+1. Anax and Cymede & Kynaios and Tiro
+1. Common Black Removal
+1. Call from the Grave
+1. Chatzuk, Mighty Guitarist
+1. Dwarven Confluncer
+1. Fetching Garden
+1. Fludge, Gunk Guardian
+1. Flanking Licid
+1. Gobland
+1. Hish of the Snake Cult
+1. Halving Season
+1. Indicate
+1. Jeskai Baller
+1. Jund 'Em Out
+1. Lazotep Archway
+1. Microscope
+1. Magus of the Chains
+1. Mox Poison
+1. Meandered Towershell
+1. New Master of Arms
+1. Noble Ox
+1. Omenpath to Naya
+1. Pinchy McStingbutt
+1. Processing Plant
+1. Penumbra Umbra
+1. Questing Cosplayer
+1. Rin and Seri, Inseparabler
+1. Rule with an Even Hand
+1. Stone Drake
+1. Search Elemental
+1. Slumbering Waterways
+1. Teferi, Druid of Argoth
+1. Temur Elevator
+1. The Heron Moon
+1. Under-Construction Skyscraper
+1. Wrenn and One
+1. Wrath of Leknif
+1. Wowzer, the Aspirational
+1. Who's That Praetor?
+1. Wisedrafter's Will
 1. Jester's Sombrero - May be able to do this with RemoveFromMatch?
 1. Gallery of Legends - Similar to Killer Cosplay? (Attraction)
 1. Gunk Slug - Similar to Time Sidewalk and Bone Rattler?
 1. Problematic Volcano - Similar to Raging River?
+1. Patient Turtle - Player went first this game. Seen with Forsaken Crossroad.
+1. Alberix, the Trade Planet - Resources seem mostly equivalent to "card exiled by CARDNAME", barring linked ability issues.
+1. Bolshack Dragon - Dunno if strikethrough in oracle text would be formatted, but is functionally all possible.
+1. Lich's Duel Mastery - Like Alberix, Shields seem like another "card exiled by CARDNAME".
+1. Luxior, Ignited - Nothing in the rules says a Planeswalker can't be attached to a creature...
 
 #### Rerolling Dice (statically)
 (Difficult, but feature is needed for some legal UNF like Monitor Monitor and Xenosquirrels)
@@ -320,6 +365,10 @@ This document is subject to updates as challenges to implementing these cards ar
 (We have Booster Tutor. MakeCard can probably support these?)
 1. Summon the Pack
 1. Opening Ceremony
+
+#### Doesn't Actually Do Anything
+1. Abbot of the Sacred Meeple
+1. Spuzzem Strategist - Unless R&D's Secret Lair is implemented and they're playing Floral Spuzzem...
 
 
 ### Tier 2
@@ -344,19 +393,14 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Enroll in the Coalition - Player is a Flagbearer.
 1. Ruff, Underdog Champ - Count games lost this match. 
 1. Learned Learner - Maximum hand size other than 7. Does this include "no maximum hand size"?
-1. Squidnapper - Ransom keyword ability, a cost an opponent may pay statically to nullify an ongoing effect.
 1. Blood Poet - Spark abilities.
 1. Everlasting Lich - "Can't die."
-1. Spellmorph Raise Dead - Basically morph for instants and sorceries.
 1. Swarm of Locus - Creature with Land Type
 1. Witty Demon - Starting deck size compared to minimum, similar to Yorion.
-1. Motivate - Can't attack or block until one-time cost is paid.
+1. Lazier Goblin - Motivate keyword. Can't attack or block until one-time cost is paid.
 1. P-Red Herring - Swaps itself from the hand with a permanent in play, swapping targets on the original to itself.
 1. Trial and Error - Triggers when countered or fizzled. Elemental Card Type.
 1. Geometric Weird - "Greatest number of spells and abilities from different sources that were on the stack simultaneously this turn"
-1. Bear with Set's Mechanic - Aggressive keyword. Similar to Last Night Together? Could possibly do it through a unique effect like Gollum, Obsessed Stalker.
-1. Experiment Five - Mana from a source that could produce two or more colors of mana. Similar to snow costs, crossed with production awareness like Exotic Orchard?
-1. Patient Turtle - Player went first this game.
 1. Kaya, Ghost Haunter - Haunt target creature, target haunted creature.
 1. P-Pick Your Poison - Nearly identical to point value modal choices seen in Bloomburrow, but no icon and points must add up to exact value.
 1. Seek Bolas's Counsel - Planeswalk in a non-planechase game.
@@ -366,7 +410,49 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Heroes of Kamigawa - "Name printed in a Kamigawa expansion". Maybe a variation on Apocalypse Chime's set filter, to include reprints? Also booster pack, but of a specific type.
 1. Keeper of the Secret Lair - Another set filter like above, but matching the set of the current print.
 1. Princess Twilight Sparkle - Unclear if everybody winning is the same as a draw, but otherwise works fine within the rules. Shame the cards it depends on don't.
+1. Creepy Crawler - "Afraid" status. Needs to know about applicable cards even if they left play already.
+1. Catch of the Day - Multiple chosen modes to specify abilities and stats as it enters. May work as is?
+1. Don't Worry About It - Animate dead works. Dunno if a hidden zone does, though.
+1. Essence of Ajani - Emblem spell.
+1. Friarball - Coststorm keyword, count different mana values among spells and lands this turn.
+1. Knight of Lost Causes - "Way behind" state.
+1. Lifening Elemental - Creature that splices onto spell. Might work as-is?
+1. Liliana's Other Contract // Liliana's Undead Minion - Think it works in the rules, but may need some hack to display it face up when it transforms.
+1. Mothers Yamazaki - Might mostly work if just written as "Partners with Mothers Yamazaki", though will need a rule bend to allow 2 copies in singleton formats.
+1. Night of the Flying Merfolk - Bedtime Story, puts lore counters on only at end step.
+1. No-Regrets Egret - Serum Powder exists, but its implementation is hard-coded.
+1. Narod, the Beige Flower - Assign damage equal to mana value rather than power.
+1. Orb of Origin - Brings back Mono and Continuous artifact types and their functions. 
+1. Pokey, the Scallywagg - Replace coin flipping with dice rolling and vice versa. May be possible already?
+1. Subgoyf - Number of different non-creature subtypes in graveyards. 
+1. TL;DR - Check if card has non-keyword abilities.
+1. The Many Deeds of Belzenlok - Copy specific numbered chapter ability from a Saga.
+1. Toddler's Rage - Tantrum, like trample but for blocking.
+1. Wormehole Warp - Reveal cards from sideboard at random until...
+1. Your Wish is My Command - Choose an extra mode for a spell cast this way.
 
+#### Unique but Simple Keywords
+(These have custom keywords or named mechanics that could probably be reproduced within a card script. See "Keyword or Mechanic Recreated via Card Script", Tier 0.5)
+1. Squidnapper - Ransom keyword ability, a cost an opponent may pay statically to nullify an ongoing effect.
+1. Spellmorph Raise Dead - Basically morph for instants and sorceries.
+1. Bear with Set's Mechanic - Aggressive keyword. Similar to Last Night Together? Could possibly do it through a unique effect like Gollum, Obsessed Stalker.
+1. Avacyn's Collar, the Symbol of Her Church - Shackle keyword is just Equip for enemy creatures.
+1. Arcanum Things - Equipment swap keyword.
+1. Boltfire - Flashforward, flashback but card goes to bottom of library.
+1. Champion of the Hareish - Could possibly do "Buddy List" via noted creature types.
+1. Forbidden - Limit to 0 copies per deck. See current implementation of Gleemox, Tier 0.5.
+1. Dairy Cow - Grazing type is just an enters with counters RE.
+1. Flavor Disaster - Negamorph is megamorph with -1/-1 instead of +1/+1
+1. Immersturm Battlefield - Hosting creatures, should work via imprint.
+1. Kozilek, Compleated - Annihinfect: Annihilator equal to defending player's poison counters.
+1. Marchesa's Surprise Party - "Conspiracy - Secret Mission."
+1. Maestros' Totally Safe Hideout - Land casualty
+1. Pyromancy 101 - Teach
+1. Phyrexian Seedling - Proliferatelink, might work fine as a static ability?
+1. Plain Walker - Planeswalkerwalk
+1. Sliver of Hope - Hope, prevent damage to it while attacking.
+1. Vuzzle Spaceship - Spaceship and spaceship abilities.
+1. You Compleat Me - Maximum life total becomes 10 for the rest of the game. Emblem with activated ability?
 
 #### Flip Self
 (Doesn't care about where it lands, only whether it's face up or down. Essentially a coin flip.)
@@ -398,6 +484,7 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Baron Von Count - Doom Counter
 1. Loopy Lobster - Stages
 1. Bucket List - Check off card types
+1. Duelists' Convocation International - Check off digits of random 10-digit number.
 
 #### Panglacial Worm-likes
 1. Infernal Spawn of Infernal Spawn of Evil - (Also dialog as payment)
@@ -418,6 +505,7 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Centrifuge - (Attraction)
 1. Naughty // Nice
 1. Last-Minute Chopping
+1. All-Star Kicker - Via "Pass the Ball". Also Assist Kicker.
 
 #### Other Un-Games
 (It would be fun to include concurrent games running in other tabs. Aside from that, seeing only the current game misses the spirit of the card but technically works fine, and these would otherwise be in Tier 6 or 7.)
@@ -448,6 +536,14 @@ This document is subject to updates as challenges to implementing these cards ar
 (Needs some fleshing out of the Partner conformity checks and deckbuilder logic)
 1. Sol, Advocate Eternal - Partners with any creature.
 1. Wizard from Beyond - Background that partners with any nonlegendary creature.
+
+#### Mana from Particular Source
+(Similar to snow costs)
+1. Experiment Five - Mana from a source that could produce two or more colors of mana. Use some production awareness like Exotic Orchard?
+1. Keeper of the Crown // Coronation of the Wilds - {L}, one mana from a legendary source.
+1. Yawgmoth's Day Planner - Mana produced by abilities that caused you to lose life.
+
+
 
 #### Contraptions
 (With Attraction deck support, much of the groundwork is in place for these)
@@ -544,12 +640,24 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Zymm, Mesemeric Lord - Opponent orders their hand, reveals it one by one until you stop them.
 1. Weaponized Scrap - Upgrade. Similar to mutate for artifacts? Somewhat different merge rules though.
 1. Decorated Knight // Present Arms - Swap deck with one outside the game, while still being able to draw from it. Could possibly use the extra zones used by Backup Plan?
+1. A Girl and Her Dogs - Arbitrary names for tokens.
+1. Boulder Jockey - {D}, a cost that when paid, reduces your potential land drops for the turn. 
+1. Cleaver Blow - Multicleave.
+1. Defender of the Queue - Positioning keyword, orders battlefield from left to right and affects "adjacent" creatures.
+1. Heart of a Duelist - Could show the library zone face down and let player pick the card to be drawn?
+1. Plant a Sapling // Fully-Grown Treefolk - Transform while in library.
+1. Snap Judgment - Winning the game wins the match.
+1. Tax Taker - Whenever an opponent pays a cost imposed or increased by one of your cards.
+1. Two by Four - "Base power 4 counter" and "Base toughness 4 counter".
+1. Zone of Flame - Enchant any zone, shared or individual.
 
 
 #### Cast Cards as Other Cards
 (The latter rules that the Evoke cost may be paid. The former does not rule Alternative Costs either way.)
 1. Richard Garfield, Ph.D. - Any card with same mana cost.
 1. Form of the Mulldrifter - Specifically as Mulldrifter.
+1. Starting Town NPC - Adds Adventure onto card.
+1. The Colossal Dreadmaw - Specifically as Colossal Dreadmaw.
 
 #### Text Boxes
 (Usually just refers to all the abilities and keywords, and Exchange of Words does this in black border. But it has different rulings in Un-Games, where flavor text and watermarks also matter.)
@@ -562,17 +670,13 @@ This document is subject to updates as challenges to implementing these cards ar
 (Most split card logic currently assumes only two parts)
 1. Who // What // When // Where // Why
 1. Smelt // Herd // Saw
+1. There // They're // Their
 
 #### Phases out of Turn
 1. Clocknapper - Steal phase from opponent
 1. Throat Wolf - Create its own combat phase during opponent's turn (Also Firstest Strike)
 1. Chronobot - Switch upkeep steps with an opponent
-
-
-#### Animate Zone
-(Attaching an enchantment to a zone is a bit weird, but the resulting creature in these cases doesn't seem to be all that complicated to handle...)
-1. Animate Library
-1. Animate Graveyard
+1. Runed Terror - "Players take their phases sequentially"
 
 #### Last or Triple Strike
 (Might not be that difficult, but would want it to only show up in the phase UI when relevant)
@@ -596,17 +700,19 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Staying Power
 1. Grand Marshal Macie - Choose an ongoing effect, it lasts as long as this remains tapped.
 
-
 #### Permanently Mark Cards
 (Storing the markings with the deck would be ideal, though it will usually only matter in a non-constructed mode, when you're not free to replace the card with a fresh copy each match.)
-
 1. Inspirational Antelope - Same ballpark as Cryptic Spires.
 1. Gold Mine - Mark nodes during the game.
-1. Autograph Book - Collect signatures from opponents? Adventure enemies?
+1. Built Bear - Cryptic Spires marking with abilities and point values that also affect mana cost.
 
 #### Cards Outside the Battlefield become Copies
 1. Bombardment - Transform your into Missiles. 
 1. Transcantation - Transform spell on the stack.
+
+#### Card Becomes Another Card's Back Face
+1. Blurry Visionary - Turn two cards into MDFC.
+1. Werewhat - Makes another creature into its own back face, becomes TDFC.
 
 #### Augment
 (Could possibly use the groundwork laid by Mutate to do these)
@@ -648,6 +754,7 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Treizeci, Sun of Serra - Retro Frame
 1. Stet, Draconic Proofreader - First letter of card name, first letter of player's name, and can also delete letters from either.
 1. Topdeck the Halls - Premium, promos, alternate frames, and the vaguely defined "alternate art".
+1. Lutri, Pauper Otter - Color of expansion symbol. Unsure if this synonymous with rarity.
 
 ##### Artist Matters
 (Forge does keep track of this for most sets.)
@@ -717,6 +824,7 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Aardwolf's Advantage - Alpha strike
 1. Alpha Guard
 1. Angelic Harold - (Also Stickers)
+1. Chea, Friend to Maybe Too Many
 
 ##### Text Box Text Matters
 1. Tainted Monkey
@@ -761,7 +869,6 @@ This document is subject to updates as challenges to implementing these cards ar
 1. S.N.O.T. - Unclear what sticking them together means. Merging permanents perhaps?
 1. Graveyard Busybody - "All graveyards are also your graveyards." (Also Flavor Text Matters)
 1. Over My Dead Bodies - Creatures in graveyards can attack as though they were on the battlefield.
-1. Super-Duper Death Ray - Trample on an instant. Very similar to Flame Spill but nuances of it being a keyword need to be investigated. Option to assign more damage to target?
 1. Mary O'Kill - Switching places with another card. Conveys all statuses, like an advanced Ninjutsu? Gets a dozen times more complicated when someone drops Conspiracy and names Killbot.
 1. Proper Laboratory Attire - Identify cards that allow or require die rolls.
 1. Split Screen - Multiple Libraries, choose which one each time you interact with one.
@@ -781,6 +888,22 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Louvaq, the Aberrant - Different, more complicated definition of "Modified" in its reminder text. Unclear if this should be overwritten by game rules. If so, would fall into Tier 1.
 1. Pithing Spyglass - Remove ability words and their corresponding abilities. Could possibly search for them in a trigger or ability description?
 1. Elusen, the Giving - "Whenever a player donates a permanent to another player". Whenever a spell or ability they control would give a permanent they control to another player?
+1. Brigid, Who's Seen Some Stuff - Unsure if granting a keyword that grants keywords creates a dependency or layering issue. Also Nimble keyword.
+
+
+#### Waiting for FAQ
+(The Mystery Booster 2 FAQ is supposedly set to release around the time of the official set release)
+1. Glimpse, the Unthinkable - Scope of "Can't be chosen" is unclear. Probably tier 3 at best.
+1. Intangible Vibes - Reminder text suggests this would continue to apply to creatures as they leave the battlefield. Rules text is not written as such. Will likely end up alongside Claire D'Loon in tier 3.
+1. Murganda Eldrazi - "Counts as having no abilities." Also Primeval counter. Unclear if counter affects itself.
+1. Map to Lorthos's Temple - Unclear if this is "Trackers, Markers, and Unique Designations" (Tier 2), or "Permanently Mark Cards" (Tier 3).
+1. Naturalize 2 - Destroy gameplay trackers, clearing their associated effect or designation. Would like a complete list of these.
+1. Omnipresent Impostor - Can be found when searching library regardless of criteria. Probably not seek though.
+1. Oddric, Lunar Marquis - Probably gonna get a ruling for Devoid and Changeling, which don't work this way. Eater-of-Virtue-ing a specific triggered ability by text may push this to Tier 3 though.
+1. Panglacial Shinobi - "Library ninjutsu" - have to swap it with an attacking creature. Unclear if shuffling happens before searching completes. Also Panglacial Worm-likes, Tier 2.
+1. Planeswalkerificate - Creature becomes a planeswalker with loyalty and toughness tied together. Probably 3 at best, but unclear how it works with other toughness modifying effects.
+1. Toofer, Keeper of the Full Grip - Needs more detailed definition of "Card Advantage". Seems Tier 3 though.
+1. Terry Pin, Turboturtle - Unclear if this includes keywords like Equip, or just when those exact words are printed in the ability text. If so, might be Tier 2. Otherwise, might be either 3 or 5.
 
 
 #### Rerolling Dice (using the stack)
@@ -841,6 +964,19 @@ This document is subject to updates as challenges to implementing these cards ar
 #### Instant Creature
 1. Visitor from Planet Q
 1. Lightning Colt
+
+#### Animate Zone
+(Attaching an enchantment to a zone is a bit weird. The resulting creature in these cases doesn't seem to be all that complicated to handle in most cases, but some weird edge cases exist, especially with un-cards.)
+1. Animate Library
+1. Animate Graveyard
+
+#### Knock-on Effects
+(Cards that alter the existing game rules to work as written, and whose changes would influence black-border interactions. Could have a game flag to decide whether or not to use un-rules.)
+1. Super-Duper Death Ray - Trample on an instant. Very similar to Flame Spill but nuances of it being a keyword need to be investigated. Option to assign more damage to target?
+1. Glade of the Pump Spells - Land with mana cost. Do-able on its own, but may have a knock-on effect for other cards.
+1. Madlands - Land with Madness. Played as a land drop when madness cost is paid.
+1. Value Town // Take a Trip to... - Adventure on a Land. Unsure if there's a way to cast a land as an Adventure in black border.
+
 
 
 ### Tier 5
@@ -964,6 +1100,7 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Yule Ooze - Could change the cost from eating food to sacrificing a Food to keep the spirit of the card, but that is a rules change.
 1. Fluttershy - Stare down could be implemented as a designation. But even so, "creature with a tail" would make this at best a Tier 5.
 1. The Secret Lair - Can't implement accurately without knowing the secret word.
+1. Autograph Book - Collect signatures from opponents? Adventure enemies? Also Permanently Marking Cards, Tier 3.
 
 #### Dexterity; tossing cards at other cards
 1. Landfill
@@ -1103,8 +1240,3 @@ This document is subject to updates as challenges to implementing these cards ar
 1. Blue Ribbon
 1. Guess Your Fate - (Attraction)
 1. The Superlatorium - (Attraction)
-
-
-
-
-
