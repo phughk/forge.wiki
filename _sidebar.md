@@ -46,4 +46,5 @@
   - [File Formats](File-Formats)
 
 - [Missing Cards in Forge](Missing-Cards-in-Forge)
+  - [Un‐cards, Playtest Cards, and Other Funny Cards](Un‐cards,-Playtest-Cards,-and-Other-Funny-Cards)
 - [Credit and Thanks](Credit-and-Thanks)
