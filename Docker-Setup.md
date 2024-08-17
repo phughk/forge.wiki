@@ -21,9 +21,8 @@ And select number 1 to build image from Dockerfile.
 And select number 2 to spin up a container or 3 to run container in detached mode. 
   
 # To Access container
-After the container is running, access container at YOUR-IP:3002, localhost:3002 in your web browser.
-After accessing the container in your browser run one of the following commands:
-Using sudo run:
+After the container is running, access container at localhost:3002 in your web browser.
+After accessing the container in your browser using sudo run:
 ```
   - bash setup_forge_desktop.sh
 ```
@@ -39,7 +38,9 @@ Using sudo run:
   - Tiled - Map Editor
 
 # To run a containerized forge development environment you can clone or download the zip from:
-git clone https://github.com/xanxer6rB/forge-dev-env-full.git
+```
+  - git clone https://github.com/xanxer6rB/forge-dev-env-full.git
+```
 
 First you will need to download intellij-ce from their website and store it in the same folder as the Dockerfile.
 # To build docker image run:
