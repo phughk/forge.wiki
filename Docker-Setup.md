@@ -3,22 +3,28 @@ Directions here to use a docker container to play Forge:
 # FORGE-DESKTOP-SNAPSHOT
  
 First clone dockerized-forge-desktop-SNAPSHOT or download as a zip and extract it in a chosen location
-
+```
 - git clone https://github.com/xanxer6rB/dockerized-forge-desktop-SNAPSHOT
+```
 
 # To create the image run:
+```
 - bash build_image_start_container.sh
-and select number 1 to build image from Dockerfile.
+```
+And select number 1 to build image from Dockerfile.
 
 # To start container run:
+```
 - bash build_image_start_container.sh 
-and select number 2 to spin up a container or 3 to run container in detached mode. 
+```
+
+And select number 2 to spin up a container or 3 to run container in detached mode. 
   
 # To Access container
 After the container is running, access container at YOUR-IP:3002, localhost:3002 in your web browser.
 After accessing the container in your browser run one of the following commands:
+Using sudo run:
 ```
-using sudo run:
   - bash setup_forge_desktop.sh
 ```
 
@@ -27,7 +33,7 @@ using sudo run:
  - bash forge_game_selector.sh
 ```
 
-# FORGE DEV ENVIRONMENT WHICH INCLUDE:
+# FORGE DEV ENVIRONMENT WHICH INCLUDES:
   - intellij-ce
   - Magic Set Editor 2 - Advanced
   - Tiled - Map Editor
