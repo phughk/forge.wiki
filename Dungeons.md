@@ -51,6 +51,8 @@ Currently only the Temple of Chandra (red biome) and Temple of Liliana (black bi
 #### Location: Island Biome
 ### Forest of Garruk
 #### Location: Forest Biome
+### Hydra´s Lair
+#### Location: Forest Biome
 ### Outpost of Jace
 #### Location: Island Biome
 ### Unhallowed Abbey 
@@ -60,6 +62,7 @@ Currently only the Temple of Chandra (red biome) and Temple of Liliana (black bi
 ### Tibalt's Fortress
 #### Location: Mointain Biome
 ### City of Zedruu
+#### Location: Mountain Biome
 ### Old Sewers
 #### Location: Waste Biome
 ### Xira's Hive
@@ -67,6 +70,7 @@ Currently only the Temple of Chandra (red biome) and Temple of Liliana (black bi
 ### Slobads Factory
 #### Location: Waste Biome
 ### Grolnoks Bog
+#### Location: Swamp Biome
 ### Slimefoot's Swamp
 #### Location: Swamp Biome
 ### Teferi's Hideout
