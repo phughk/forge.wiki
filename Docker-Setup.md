@@ -20,16 +20,16 @@ using sudo run:
   - bash setup_forge_desktop.sh
 ```
 
-To play forge-desktop-SNAPSHOT or forge-adventure mode run:
+# To play forge-desktop-SNAPSHOT or forge-adventure mode run:
 ```
  - bash forge_game_selector.sh
 ```
 
-To run a containerized forge development environment you can clone or download the zip from:
+# To run a containerized forge development environment you can clone or download the zip from:
 git clone https://github.com/xanxer6rB/forge-dev-env-full.git
 
 First you will need to download intellij-ce from their website and store it in the same folder as the Dockerfile.
-To build docker image run:
+# To build docker image run:
 
 ```
   - bash build_image_start_container.sh
@@ -41,7 +41,7 @@ Options are:
     3 Run container in detached mode. Will retain data after exit
 choose: 1
 
-Once image is built run again
+# Once image is built run again
 
 ```
   - bash build_image_start_container.sh 
@@ -53,15 +53,15 @@ Options are:
     3 Run container in detached mode. Will retain data after exit
 choose: 3 (for persistance)
 
-Access container from your browser at:
+# Access container from your browser at:
   - localhost:3003
 
-Once inside the container run command (with sudo) to finish setup:
+# Once inside the container run command (with sudo) to finish setup:
 ```
   - bash intellij-ce_mse_tiled_setup.sh
 ```
 
-Once everything is installed run
+# Once everything is installed run
 ```
   - bash app_selector.sh
 ```
