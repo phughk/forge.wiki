@@ -27,7 +27,10 @@ using sudo run:
  - bash forge_game_selector.sh
 ```
 
-# FORGE DEV ENVIRONMENT
+# FORGE DEV ENVIRONMENT WHICH INCLUDE:
+  - intellij-ce
+  - Magic Set Editor 2 - Advanced
+  - Tiled - Map Editor
 
 # To run a containerized forge development environment you can clone or download the zip from:
 git clone https://github.com/xanxer6rB/forge-dev-env-full.git
