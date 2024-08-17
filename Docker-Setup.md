@@ -1,4 +1,6 @@
 Directions here to use a docker container to play Forge:
+
+# FORGE-DESKTOP-SNAPSHOT
  
 First clone dockerized-forge-desktop-SNAPSHOT or download as a zip and extract it in a chosen location
 
@@ -24,6 +26,8 @@ using sudo run:
 ```
  - bash forge_game_selector.sh
 ```
+
+# FORGE DEV ENVIRONMENT
 
 # To run a containerized forge development environment you can clone or download the zip from:
 git clone https://github.com/xanxer6rB/forge-dev-env-full.git
