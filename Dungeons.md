@@ -48,20 +48,33 @@ Currently only the Temple of Chandra (red biome) and Temple of Liliana (black bi
 ## Sidequest Dungeons
 
 ### The Skep
+#### Location: Island Biome
 ### Forest of Garruk
+#### Location: Forest Biome
 ### Outpost of Jace
+#### Location: Island Biome
 ### Unhallowed Abbey 
+#### Location: Plain Biome
 ### Kiora's Encampment
+#### Location: Island Biome
 ### Tibalt's Fortress
+#### Location: Mointain Biome
 ### City of Zedruu
 ### Old Sewers
+#### Location: Waste Biome
 ### Xira's Hive
+#### Location: Waste Biome
 ### Slobads Factory
+#### Location: Waste Biome
 ### Grolnoks Bog
 ### Slimefoot's Swamp
+#### Location: Swamp Biome
 ### Teferi's Hideout
+#### Location: Island Biome
 ### Scarecrow Farm
+#### Location: Waste Biome
 ### Kiora's Island
+#### Location: Island Biome
 ### Dream Halls
 ### Lich's Mirror
 ### Crawlspace
