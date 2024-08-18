@@ -20,6 +20,8 @@ Currently only the Temple of Chandra (red biome) and Temple of Liliana (black bi
 
 ### Aerie
 ### Barbarian Camp
+
+Comes in Goblin, Orc, Bandit and Kobold variaties 
 ### Cat Lair
 ### Caves
 ### Crypt
@@ -29,21 +31,20 @@ Currently only the Temple of Chandra (red biome) and Temple of Liliana (black bi
 ### Fort
 ### Graveyard
 ### Grove
+### Farm
 ### Hostile Towns
 ### Lavaforge
 ### Magetower
 ### Maze
 ### Merfolk Pool
 ### Monastery
-### Monster Lair
-### Nest
 ### Phyrexian Outposts
 ![image](https://github.com/Card-Forge/forge/assets/67333662/6ff4620f-e740-414b-9365-80c044cf884a)
 ### Plains Castles
 ### Skull Cave
 ### Snow Abbey
 ### Vampire Castle
-### Wurmpond
+### Demon Tower
 
 ## Sidequest Dungeons
 
@@ -57,8 +58,8 @@ Currently only the Temple of Chandra (red biome) and Temple of Liliana (black bi
 #### Location: Island Biome
 ### Unhallowed Abbey 
 #### Location: Plain Biome
-### Kiora's Encampment
-#### Location: Island Biome
+### Nahiri's Encampment
+#### Location: Mountain Biome
 ### Tibalt's Fortress
 #### Location: Mointain Biome
 ### City of Zedruu
@@ -75,10 +76,7 @@ Currently only the Temple of Chandra (red biome) and Temple of Liliana (black bi
 #### Location: Swamp Biome
 ### Teferi's Hideout
 #### Location: Island Biome
-### Scarecrow Farm
-#### Location: Waste Biome
 ### Kiora's Island
 #### Location: Island Biome
-### Dream Halls
-### Lich's Mirror
-### Crawlspace
+### Sorin's Dungeon
+#### Location: Swamp Biome
