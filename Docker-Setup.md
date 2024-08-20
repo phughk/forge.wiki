@@ -32,59 +32,31 @@ After accessing the container in your browser using sudo run:
  - bash forge_game_selector.sh
 ```
 
-# FORGE DEV ENVIRONMENT WHICH INCLUDES:
+# FORGE DEV ENVIRONMENT:
+Dockerized apps for a forge development environment
   - intellij-ce
   - Magic Set Editor 2 - Advanced
   - Tiled - Map Editor
 
 # To run a containerized forge development environment you can clone or download the zip from:
 ```
-  - git clone https://github.com/xanxer6rB/forge-dev-env-full.git
+  - git clone https://github.com/xanxer6rB/forge-dev-env-app.git
 ```
 
-First you will need to download intellij-ce from their website and store it in the same folder as the Dockerfile.
-# To build docker image run:
+You will also need to download intellij-ce from their website and store it in the intellij-ce folder with the Dockerfile.
 
-```
-  - bash build_image_start_container.sh
-```
+To build images or start containers run:
+  - bash app_build.sh
+    
+It will give a list of options to either:
+  - Build a docker image for Intellij-ce, Magic Set Editor 2 - Advanced, or Tiled - Map Editor
+  - Start a container from one of the built images
+  - Build images and start containers using docker-compose
 
-Options are:
-    1 Build from Dockerfile ONLY
-    2 Run container and remove container after exit
-    3 Run container in detached mode. Will retain data after exit
-choose: 1
+Access containers through browser with each port:
+  - Intellij-ce:                   localhost:3003
+  - Magic Set Editor 2 - Advanced: localhost:3004
+  - Tiled - Map Editor:            localhost:3005
 
-# Once image is built run again
 
-```
-  - bash build_image_start_container.sh 
-```
-
-Options are:
-    1 Build from Dockerfile ONLY
-    2 Run container and remove container after exit
-    3 Run container in detached mode. Will retain data after exit
-choose: 3 (for persistance)
-
-# Access container from your browser at:
-  - localhost:3003
-
-# Once inside the container run command (with sudo) to finish setup:
-```
-  - bash intellij-ce_mse_tiled_setup.sh
-```
-
-# Once everything is installed run
-```
-  - bash app_selector.sh
-```
-
-Options are:
-    1 intellij-ce
-    2 MagiceSetEditor2
-    3 Tiled - Map MagiceSetEditor2
-choose:
-
-TODO:
-    figure out a way to set up intellij-ce with forge defaults after container is setup.
+TODO: figure out a way to set up intellij-ce with forge defaults after container is setup.
