@@ -6,9 +6,9 @@
     * These are **NOW** automatically released daily.
     * If the snapshot isn't in the location below, it's because its in the middle of uploading a new snapshot. Come back later to grab it.
   * [_**CLICK HERE FOR DOWNLOAD LINKS - Forge SNAPSHOT Version (DESKTOP/ANDROID)**_](https://downloads.cardforge.org/dailysnapshots/)
-* **Android Update Extra Info**
-  * Using Auto update for Android snapshots (click Image for Video Tutorial): <br />
-  [![How to Install Forge Snapshot Android Version](https://img.youtube.com/vi/Bxvljuyp1Jo/0.jpg)](https://www.youtube.com/watch?v=Bxvljuyp1Jo)
+* **Android Installation Guide**
+  * Guide for installing Android Snapshots (click to play..): <br />
+  [![How to Install Forge Snapshot - Android Version](https://github.com/user-attachments/assets/a86b4cc3-65c4-458d-934e-8cd4d98021cc)](https://www.youtube.com/watch?v=Bxvljuyp1Jo)
 
 * **Releases**;
   * READ THESE NOTES BEFORE DOWNLOADING RELEASES: 
