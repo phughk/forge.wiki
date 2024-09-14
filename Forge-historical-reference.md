@@ -26,11 +26,21 @@ Mostly old-style interface with new age loading screen. Initial card scripting i
 
 Supports over 10,000 cards. We start using a reconstructed UI that allows for better theming. And makes things feel less like an "Application" and more like a "Game"
 
+## 2014-05 - Android app is published via Maven
 
+## 2015-04 - Network play is rudimentary but available
 
-## 2023-04-24 (Today-ish) - March of Machines release
+## 2018-04 - Focus on adding automation tooling
 
-Supports over 22,000 cards. 
+## 2021-12 - Adventure mode functional
+
+## 2024-07 - _All non-Un set cards have been added to Forge_
+
+## 2024-08 - Bloomburrow release
+
+## 2024-09 - Duskmouth Release 1.6.65 (**Last release that supports Java 1.8**)
+
+Supports over 28,500 cards. 
 
 ### Some significant events that need to be dated
 
@@ -40,8 +50,6 @@ Supports over 22,000 cards.
 * Creation of the Ability Factory/Scripting 2.0 system
 * Creation of costing system
 * Allowance of more than one player
-* Network play mostly functional
-* Adventure Mode
 
 # Legends
 
