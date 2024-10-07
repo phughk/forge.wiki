@@ -176,7 +176,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Phyrexian Adapter
 1. (Uk) Toothy and Zndrsplt
 1. (Uk) Welcome to Mini-apolis
-1- (Uk) Innistrad Charm
+1. (Uk) Innistrad Charm
 1. (Uk) Myojin of Night's Reach and Grim Betrayal
 1. (Uk) Tarkir Charm
 1. (Uk) Jeska and Kamahl
@@ -250,6 +250,9 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) Fetching Garden
 1. (P) Gobland
 1. (P) The Heron Moon
+1. Urza's Science Fair Project
+1. (P) Gorilla Tactics
+1. Ersta, Friend to All
 1. Cardboard Carapace - Counts copies in the sideboard. Not exactly as written but very little room for improvement. Adventure+Quest Inventories?
 1. Shoe Tree - Can't use actual shoes for counters sadly.
 1. "Ach! Hans, Run!" - Just have to name the card.
@@ -257,7 +260,6 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Urza, Academy Headmaster - Just chooses a random effect from his list, no internet connection required.
 1. B.O.B. (Bevy of Beebles) - Link between loyalty counters and beebles is implemented as a state based action and static trigger. Probably fine? May need an exception to implement Rules Lawyer.
 1. (P) Slivdrazi Monstrosity - Granting devoid made to work by actually removing their colors.
-1. War of the Spark - "from War of the Spark" is currently implemented as "originally printed in War of the Spark". Unclear if that's supposed to mean the same thing. (See also: "Set Matters", Tier 2)
 1. (Uk) Phila, Unsealed - Oracle replaced with the winning team's text rather than an always-on characteristic defining ability. Probably makes more sense this way.
 1. (Uk) Disguise Agent - Loses some of its flare when commanders are public knowledge. See "Face Down Commanders", Tier 3.
 1. (Uk) The Keeper of Dark Pacts - Done via Intesify. Unclear if this should affect other copies of the same card.
@@ -294,6 +296,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Mountain Mover - Cards stored "Underneath" Mountain Mover are put into exile instead.
 1. (P) (Uk) Anax and Cymede & Kynaios and Tiro - Was renamed from "and" to "&" for its MB2 reprint. Current implementation uses "and". Scryfall uses "&" for both now.
 1. 1996 World Champion - Activated ability in library is implemented as an emblem created at the start of the game.
+1. War of the Spark - "from War of the Spark" is currently implemented with City in a Bottle logic, which reportedly could use some revision. Unclear if card is meant to look at exact printing or original printing. (See also: "Set Matters", Tier 2)
 
 
 #### Banned and Restricted as an effect
@@ -344,7 +347,6 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Free-Range Chicken
 1. Gerrymandering
 1. Team Spirit
-1. Urza's Science Fair Project
 1. GO TO JAIL
 1. The Big Idea
 1. Krark's Other Thumb
@@ -354,11 +356,9 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) Innocuous Insect
 1. (P) Truth or Dare
 1. (P) Buried Ogre
-1. (P) Gorilla Tactics
 1. (P) A Good Thing
 1. (P) Barry's Land
 1. Gifts Given
-1. Ersta, Friend to All
 1. Svega, the Unconventional
 1. (P) Common Black Removal
 1. (P) Call from the Grave
