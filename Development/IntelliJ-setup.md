@@ -1,6 +1,16 @@
 ## Part 1
 
-  * install IntelliJ (beyond the scope of this documentation)
+### Install IntelliJ
+
+IntelliJ comes in two versions:
+
+- **Community Edition**: Free to download and sufficient for this project (it is not a trial version that expires).
+- **Ultimate Edition**: Paid version that has support for various frameworks (which we don't need).
+
+You can find versions for Windows, Linux, and macOS on the official website.
+
+No additional plugins are required for this project.
+
   * start IntelliJ
 
 ![01-01-initial-prompt](https://user-images.githubusercontent.com/9781539/205545985-349b97e4-3262-4501-a623-d8b2eac7a34f.png)
