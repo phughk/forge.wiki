@@ -578,6 +578,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Genevieve, Conniving Dragon - Party die. X-Math for number of sides on a regular die roll?
 1. (Uk) That Which Was Compleated - Gaining poison counters as a cost.
 1. (Uk) Artist Alley - (Plane) Choose card with favorite art. Would have to work on the honor system. AI can pick randomly.
+1. (Uk) Quest Compleated Beast - Fear of Sleep Paralysis brought some "can't remove counters" support, but doesn't yet include players.
 
 
 #### Unique but Simple Keywords
@@ -905,7 +906,6 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) Zone of Flame - Enchant any zone, shared or individual.
 1. (Uk) Sort of ____ and ____ - Assemble a combat trigger from two chosen modes.
 1. (Uk) Incubation Triformer - Transform a transformed phyrexian token to a "third side" which is a 3/3.
-1. (Uk) Quest Compleated Beast - Ironically, the trickiest part of this is "can't remove poison counters".
 1. (Uk) Polis the Planeshifter - Copies abilities from a random planechase plane, activates corresponding chaos effects and changes planes via activated ability.
 1. (Uk) Shahrazad and Sindbad - "If there haven't been any subgames this match"
 1. (Uk) Unicycling Atomaton - Hand Backup, gives abilities to card in hand until end of turn, and its +1/+1 counter when it "eventually" comes into play. 
