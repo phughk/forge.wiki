@@ -31,7 +31,16 @@
 
 Forge requires Java to run.
 
-_**Download and unpack all packages to their own new folder!**_
+_**Download and unpack /install the package to their own new folder!**_
+
+### Install Wizard (jar)
+* Run/Double click "**forge-installer**-VERSION.jar" where VERSION is the current release version and click next until the Target Path window appears. If double clicking the .jar file doesn't load the main interface you can run it via terminal/command line ```java -jar FILENAME.jar``` where FILENAME is the name of the installer.
+
+* Browse to your preferred install directory (create a new directory for clean installation) and click next until installation starts.
+
+![image](https://github.com/Card-Forge/forge/assets/9781539/b7575f49-f6b3-4933-a15f-726314547c4f)
+
+* After the installation finishes, close the installer. Run the executable forge|forge-adventure (.exe/.sh/.cmd)
 
 ### Manual Extraction (tar.bz2)
 
