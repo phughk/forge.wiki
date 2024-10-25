@@ -19,13 +19,11 @@
 
 # Java Requirement
 
-**Forge Requires Java** to run, please make sure you have Java installed on your machine prior to attempting to run. You're free to choose either version, some newer 'java features' are not available in JRE8, but it does not affect the game play or performance. "Its just a number, it doesn't mean it's better."
+**Forge Requires Java** to run, please make sure you have Java installed on your machine prior to attempting to run.
 
-* **Java Standard Edition (SE) 17, 19 or higher's Runtime Environment**; is "not for consumers", and can be acquired through the Standard Edition Development Kit (JDK) or the OpenJDK. Continued development provides new features in those editions, therefore you need the Java Development Kit to have those newer editions;
+* **Java 17** is required as minimum version and can be acquired through the Standard Edition Development Kit (JDK) or the OpenJDK. Continued development provides new features in those editions, therefore you need the Java Development Kit to have those newer editions;
   - Download - [https://jdk.java.net/](https://jdk.java.net/)
   - Source Code - [https://github.com/openjdk/jdk/](https://github.com/openjdk/jdk/)
-* **Java Runtime Environment 8 (JRE8)**; Oracle recommends JRE8 for consumers but we prefer using 11+
-  - Download - [https://www.java.com/download/ie_manual.jsp](https://www.java.com/download/ie_manual.jsp)
 
 # Install and Run
 
@@ -75,10 +73,10 @@ _**Download and unpack /install the package to their own new folder!**_
 
 Since Forge is written in Java, it is compatible on any Operating System
 that can run the Java Runtime Environment. Forge requires
-Java 8 (Forge is not backwards compatible with older versions of Java).
+Java 17 (Forge is not backwards compatible with older versions of Java).
 If you have difficulties with your System not working with Forge, 
 please come to the Discord so we can attempt to help.
-This program works best with a screen resolution of **1024 by 768** or
+This program works best with a screen resolution of **1280 by 720** or
 better. Forge can now have it's window minimized to **800 by 600**
 pixels but this may make the display area cramped and possibly limit
 your ability to play. (This means Forge may not compatible with some
@@ -97,7 +95,7 @@ We have created several scripts that will launch Forge with a greater
 allotment of system resources. (We do this by passing **-Xmx1024m** as
 an argument to the Java VM.) People using Windows OS should double click
 the **forge.exe** file. People using Apple's Mac OS X should use the Mac
-OS version and double click the Forge.app file. People using one of the
+OS version and double click the **forge.command** file. People using one of the
 other \*nix OS should double click the **forge.sh** file.
 
 
@@ -106,6 +104,6 @@ other \*nix OS should double click the **forge.sh** file.
 Sometimes double-clicking will open the jar file in a different program.
 In Windows, you may need to right-click and open the properties to
 change the launching program to Java. This might be different in OSX or
-Linux systems.
+Linux systems(file permission related).
 
 Check the [troubleshooting page.](Troubleshooting-FAQ)
