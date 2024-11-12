@@ -1438,7 +1438,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Yule Ooze - Could change the cost from eating food to sacrificing a Food to keep the spirit of the card, but that is a rules change.
 1. Fluttershy - Stare down could be implemented as a designation. But even so, "creature with a tail" would make this at best a Tier 5.
 1. The Secret Lair - Can't implement accurately without knowing the secret word.
-1. Autograph Book - Collect signatures from opponents? Adventure enemies? Also Permanently Marking Cards, Tier 3.
+1. Autograph Book - Collect signatures from opponents? Adventure enemies? (Also Legacy, Tier 3.)
 1. (Uk) The Clever Magician - Proposing a rule. Could cover a lot of ground functionally by just opening a text editor and letting them write their rule as a card script, to apply through an effect. UX for that implementation would be a lost cause though, and the AI would never be able to evaluate it.
 
 #### Dexterity; tossing cards at other cards
