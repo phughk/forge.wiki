@@ -982,15 +982,17 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Staying Power
 1. Grand Marshal Macie - Choose an ongoing effect, it lasts as long as this remains tapped.
 
-#### Permanently Mark Cards
-(Storing the markings with the deck would be ideal, though it will usually only matter in a non-constructed mode, when you're not free to replace the card with a fresh copy each match.)
-1. (P) Inspirational Antelope - Same ballpark as Cryptic Spires.
-1. (P) Gold Mine - Mark nodes during the game.
-1. (P) Built Bear - Cryptic Spires marking with abilities and point values that also affect mana cost.
-1. (Uk) Common Curve Filler - Cryptic Spires but sets power, toughness, and cost.
-1. (Uk) Awoken Nephilim - Not really permanent, but choice still needs to be stored with the deck before the game.
+#### Legacy
+(Effects that call for the player to make a choice before the game, which is stored with the card and affects its text or characteristics. This often involves marking the physical card. Once in-game, these choices or markings are copyable attributes.)
+1. (P) Inspirational Antelope - Also keyword or ability word matters.
+1. (P) Gold Mine - Mark nodes during the game, they stay marked in future games.
+1. (P) Built Bear - Spree-like effect where you mark abilities and characteristics with point values. Total points marked determines mana cost.
+1. (Uk) Common Curve Filler - Choose and write a number; chosen number sets power, toughness, and cost.
+1. (Uk) Awoken Nephilim - Choose a Nephilim, acts as a legendary copy of it.
 1. (Uk) Your Mana Rock - Cryptic Spires but an Artifact.
+1. (P) Convention Maro - Choose a trigger requirement and an X-math function. Also watermark matters, landscape matters, and artist matters.
 1. (See Also: "Cryptic Spires", Black Border)
+1. (See Also: "The Prismatic Piper", "Faceless One", and "Clara Oswald", Black Border)
 
 #### Cards Outside the Battlefield become Copies
 1. (P) Bombardment - Transform your into Missiles. 
