@@ -1,20 +1,16 @@
 ## Missing tournament legal cards
 
-Total number of unique cards in Forge (as of the release of Bloomburrow): 28,553
+Total number of unique cards in Forge (as of the release of Foundations Jumpstart): 29,222
 **For the latest updates during spoiler season** check out the "Projects" tab on Github for information which cards have been added. It takes some time to implement cards, and WotC doesn't send us spoilers ahead of time, so we barely have any time to implement new cards. Please be patient, and don't ask when cards will be ready. 
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 2,551 | 0 | 100 % |
-| Modern |  19,353 | 0 | 100 % |
-| Historic (including Alchemy cards) | 10,920 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 27,598 | 51 | 99.8 % |
+| Standard | 3,270 | 0 | 100 % |
+| Modern |  19,772 | 0 | 100 % |
+| Historic (including Alchemy cards) | 11,693 | 0 | 100 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 28,152 | 51 | 99.8 % |
 
 ### Unfinity (UNF) (October 2022) [51 Cards]
-
-Unfinity introduced around 125 new cards that are eternal-legal. Before we can implement these card we would need to implement the attraction and sticker mechanic. Both are somewhat tricky to code.
-
-Attraction break the "Same Card = same logic" Rule which having different cards with different Attraction Lights on.
 
 Legacy, Vintage and Pauper has banned all cards that put Stickers or Attractions into play but not actually the Stickers or Attractions themselves (or other things that reference them). Practically, all Sticker and Attraction cards are not legal in non-Commander formats. Given those changes, only the Dice Roll Changes below are legal in Vintage+
 
