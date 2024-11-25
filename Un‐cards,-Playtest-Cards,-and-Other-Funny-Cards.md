@@ -1481,10 +1481,8 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 ### Tier 7
 **Impossible in a rules engine, no good way to approximate it.**
 
-1. Ashnod's Coupon
 1. Blufferfish
 1. D00-DL, Caricaturist
-1. Thopter Pie Network
 1. Photo Op - Due to restrictions on Twitter's API, this sadly can't go in Tier 5.
 1. (Uk) Windy City Elemental
 1. (Uk) The Collector
@@ -1559,6 +1557,11 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Get Your Head in the Game
 1. Plate Spinning
 1. (Uk) Shrinking Plane - (Plane)
+
+#### Food and Drink
+1. Ashnod's Coupon
+1. Thopter Pie Network
+1. Eggnogger's 'Stache
 
 #### Player Characteristics
 1. Man of Measure
