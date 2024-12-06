@@ -7,8 +7,9 @@
     * If the snapshot isn't in the location below, it's because its in the middle of uploading a new snapshot. Come back later to grab it.
   * [_**CLICK HERE FOR DOWNLOAD LINKS - Forge SNAPSHOT Version (DESKTOP/ANDROID)**_](https://downloads.cardforge.org/dailysnapshots/)
 * **Android Installation Guide**
-  * Guide for installing Android Snapshots (click to play..): <br />
-  [![How to Install Forge Snapshot - Android Version](https://github.com/user-attachments/assets/a86b4cc3-65c4-458d-934e-8cd4d98021cc)](https://www.youtube.com/watch?v=Bxvljuyp1Jo)
+  * Quick Guide for installing Android Snapshots: <br />
+
+https://github.com/user-attachments/assets/970a1e3b-b2c9-46ce-a9e5-345150f225fc
 
 * **Releases**;
   * READ THESE NOTES BEFORE DOWNLOADING RELEASES: 
