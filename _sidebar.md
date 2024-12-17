@@ -16,7 +16,7 @@
       - [Dungeons](Dungeons)
       - [Equipments and Items](Equipments-and-Items)
 
-  - [Modding and Development](Modding-and-Development)
+  - Modding and Development
 
     - [Create Enemies](Create-Enemies)
     - [Create Rewards](Create-Rewards)
