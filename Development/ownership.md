@@ -3,25 +3,25 @@ The "Ancestors" column is basically there to list currently inactive developers 
 
 ## DevOps
 
-| Concept | Owners | Ancestors |
-| - | - | - |
-| PC Releases | friarsol | Agetian |
-| Android Releases | | kevlahnota |
-| Sentry | JaminCollins | |
+| Concept | Owners | Ancestors | Example tasks |
+| - | - | - | - |
+| PC Releases | friarsol | Agetian | - update Maven dependencies |
+| Android Releases | | kevlahnota | |
+| Sentry | JaminCollins | | - triage crashes |
 
 ## Ingame Engine
-| Concept | Owners | Ancestors |
-| - | - | - |
-| Ability Effects | friarsol, Hanmac, Northmoc, TRT | |
-| Adventure | TabletopGeneral | Grimm |
+| Concept | Owners | Ancestors | Example tasks |
+| - | - | - | - |
+| Ability Effects | friarsol, Hanmac, Northmoc, TRT | | - support new mechanics |
+| Adventure | TabletopGeneral | Grimm | |
 
 ## Magic Metadata
-| Concept | Owners | Ancestors |
-| - | - | - |
-| Deck generation | | Austinio |
-| Netdecks | churrufli | |
-| Editions | Snoops | friarsol |
-| Images | | kevlahnota |
+| Concept | Owners | Ancestors | Example tasks |
+| - | - | - | - |
+| Deck generation | | Austinio | |
+| Netdecks | churrufli | | |
+| Editions | Snoops | friarsol | |
+| Images | | kevlahnota | |
 
 ## User Interface
 | Concept | Owners | Ancestors | Example tasks |
@@ -31,31 +31,31 @@ The "Ancestors" column is basically there to list currently inactive developers 
 | Localization | | Alumi | - update card translation files<br>- update engine text (native speaker not required) |
 
 ## Forge Script DSL
-| Concept | Owners | Ancestors |
-| - | - | - |
-| [Card Scripting](cardscripting) | TRT, Northmoc, Simisays |
-| ForgeScribe | | Austinino |
+| Concept | Owners | Ancestors | Example tasks |
+| - | - | - | - |
+| [Card Scripting](cardscripting) | TRT, Northmoc, Simisays | |
+| ForgeScribe | | Austinino | |
 
 ## Modes
-| Concept | Owners | Ancestors |
-| - | - | - |
-| Quest | friarsol | |
-| [Network Play](network-play) | | JaminCollins |
-| Gauntlet | | |
-| Draft | | |
-| Planar Conquest | | DrDev |
-| Puzzle | Agetian | |
-| Headless | | |
-| Adventure (Content) | TabletopGeneral, Simisays | Grimm |
+| Concept | Owners | Ancestors | Example tasks |
+| - | - | - | - |
+| Quest | friarsol | | |
+| [Network Play](network-play) | | JaminCollins | |
+| Gauntlet | | | |
+| Draft | | | |
+| Planar Conquest | | DrDev | |
+| Puzzle | Agetian | | |
+| Headless | | | |
+| Adventure (Content) | TabletopGeneral, Simisays | Grimm | |
 
 ## Artificial Intelligence
-| Concept | Owners | Ancestors |
-| - | - | - |
-| Effect APIs | Hanmac, Agetian | |
-| Combat | Agetian, TRT | |
-| Limited | | |
-| Simulation | | Myrd |
+| Concept | Owners | Ancestors | Example tasks |
+| - | - | - | - |
+| Effect APIs | Hanmac, Agetian | | |
+| Combat | Agetian, TRT | | |
+| Limited | | | |
+| Simulation | | Myrd | |
 
 ## Miscellaneous
-| Concept | Owners | Ancestors |
-| - | - | - |
+| Concept | Owners | Ancestors | Example tasks |
+| - | - | - | - |
