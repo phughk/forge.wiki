@@ -24,10 +24,11 @@ The "Ancestors" column is basically there to list currently inactive developers 
 | Images | | kevlahnota |
 
 ## User Interface
-| Concept | Owners | Ancestors |
-| - | - | - |
-| Desktop | | |
-| Android | | DrDev, kevlahnota |
+| Concept | Owners | Ancestors | Example tasks |
+| - | - | - | - |
+| Desktop | | | |
+| Android | | DrDev, kevlahnota | |
+| Localization | | Alumi | - update card translation files<br>- update engine text (native speaker not required) |
 
 ## Forge Script DSL
 | Concept | Owners | Ancestors |
