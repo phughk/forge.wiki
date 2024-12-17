@@ -9,9 +9,9 @@
 
 - [Adventure Mode](Adventure-Mode)
 
-    - [Gameplay Guide](Gameplay-Guide)
+    - Gameplay Guide
 
-      - [Getting Started](Getting-Started)
+      - [Getting Started](Gameplay-Guide)
       - [Towns & Capitals](Towns-&-Capitals)
       - [Dungeons](Dungeons)
       - [Equipments and Items](Equipments-and-Items)
