@@ -6,7 +6,7 @@
     * These are **NOW** automatically released daily.
     * If the snapshot isn't in the location below, it's because its in the middle of uploading a new snapshot. Come back later to grab it.
   * [_**CLICK HERE FOR DOWNLOAD LINKS - Forge SNAPSHOT Version (DESKTOP/ANDROID)**_](https://downloads.cardforge.org/dailysnapshots/)
-    * For desktop, grab the installer file that ends in .java
+    * For desktop, grab the installer file that ends in .jar
     * For android, grab the android file that ends in .apk  
 * **Android Installation Guide**
   * Quick Guide for installing Android Snapshots: <br />
@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/970a1e3b-b2c9-46ce-a9e5-345150f225fc
     - If you are looking for newly spoiled cards as soon as possible, grab the snapshot instead.
     - The current release mechanism is failing unexpectedly for Android. So just stick with snapshots for Android users. 
   * [_**CLICK HERE FOR DOWNLOAD LINKS - RELEASE DESKTOP**_](https://github.com/Card-Forge/forge/releases)
-    - Grab the installer file that ends in .java
+    - Grab the installer file that ends in .jar
  
 
 # Java Requirement
