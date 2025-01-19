@@ -284,6 +284,79 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) You're in Command
 1. Champions of Archery // Join the Group
 
+#### Contraptions
+1. Accessories to Murder
+1. Applied Aeronautics
+1. Arms Depot
+1. Auto-Key
+1. Bee-Bee Gun
+1. Boomflinger
+1. Buzz Buggy
+1. Deadly Poison Sampler
+1. Dictation Quillograph
+1. Dispatch Dispensary
+1. Division Table
+1. Dogsnail Engine
+1. Dual Doomsuits
+1. Duplication Device
+1. Faerie Aerie
+1. Genetic Recombinator
+1. Gift Horse
+1. Gnomeball Machine
+1. Goblin Slingshot
+1. Guest List
+1. Hard Hat Area
+1. Head Banger
+1. Hypnotic Swirly Disc
+1. Inflation Station
+1. Insufferable Syphon
+1. Jamming Device
+1. Lackey Recycler
+1. Mandatory Friendship Shackles
+1. Neural Network
+1. Oaken Power Suit
+1. Optical Optimizer
+1. Pet Project
+1. Quick-Stick Lick Trick
+1. Rapid Prototyper
+1. Record Store
+1. Refibrillator
+1. Sundering Fork
+1. Targeting Rocket
+1. Thud-for-Duds
+1. Top-Secret Tunnel
+1. Tread Mill
+1. Turbo-Thwacking Auto-Hammer
+1. Twiddlestick Charger
+1. Widget Contraption
+1. Sap Sucker
+
+##### Contraption Support
+1. Jackknight
+1. Aerial Toastmaster
+1. Midlife Upgrade
+1. Riveting Rigger
+1. Chipper Chopper
+1. Incite Insight
+1. Spell Suck
+1. Suspicious Nanny
+1. Finders, Keepers
+1. Overt Operative
+1. Steady-Handed Mook
+1. Garbage Elemental B
+1. Steamflogger of the Month
+1. Steamflogger Temp
+1. Steamfloggery
+1. Work a Double
+1. Wrench-Rigger
+1. First Pick
+1. Joyride Rigger
+1. Steamflogger Service Rep
+1. Clock of DOOOOOOOOOOOOM!
+1. Cogmentor
+1. Contraption Cannon
+1. Steamflogger Boss - (Not an Un-card)
+
 
 ### Tier 0.5: Done*
 
@@ -297,6 +370,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) (Uk) Anax and Cymede & Kynaios and Tiro - Was renamed from "and" to "&" for its MB2 reprint. Current implementation uses "and". Scryfall uses "&" for both now.
 1. 1996 World Champion - Activated ability in library is implemented as an emblem created at the start of the game.
 1. War of the Spark - "from War of the Spark" is currently implemented with City in a Bottle logic, which reportedly could use some revision. Unclear if card is meant to look at exact printing or original printing. (See also: "Set Matters", Tier 2)
+1. (Uk) The Battle of Dragon Brothers // Fate Reforged - Notes choices by card name similar to a draft choice.
 
 
 #### Banned and Restricted as an effect
@@ -323,11 +397,6 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Gnome-Made Engine
 1. Labro Bot
 1. Voracious Vacuum
-
-#### Contraption Adjacent
-(These work fine on their own, but can't reach their full potential without Contraption cards)
-1. Jackknight
-1. Steamflogger Boss - (Not an Un-card)
 
 #### Keyword or Mechanic Recreated via Card Script
 (These cards have unique un-keywords or mechanics which haven't been implemented within the engine, but have been scripted such that they should work the same way for the most part. Edge case interactions may exist however, and a "keyword-matters" un-effect wouldn't be able to include them.)
@@ -418,6 +487,13 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) The Joiner of Cats
 1. (Uk) Bag of Stroopwafels
 1. (Uk) Famous Museum
+1. (Uk) Seer of the Bright Side
+1. (Uk) The Wiley Speedster
+1. (Uk) The Sixth Seraph
+1. (Uk) The Powerful Dragon
+1. (Uk) The Cobra King
+1. (Uk) Another Night in Vegas
+1. (Uk) First Stage of Magic Design
 1. Jester's Sombrero - May be able to do this with RemoveFromMatch?
 1. Gallery of Legends - (Attraction) Similar to Killer Cosplay?
 1. (P) Gunk Slug - Similar to Time Sidewalk and Bone Rattler?
@@ -439,7 +515,8 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) The Inspector Inspector - Should be possible with ETBReplacements...
 1. (Uk) The Zassacre Zirl - Removing a card's commander status is now totally do-able; (See "You're In Command", Tier 0)
 1. (Uk) The Keeper of Kaldra - Companion effect can be written out manually, should work fine.
-1. (Uk) The Battle of Dragon Brothers // Fate Reforged - PR is open at time of writing.
+1. (Uk) The Keeper of Four Scythes - Scythe tokens not defined in rules, but could just be scripted normally.
+1. (Uk) Hosting Season - Can ignore the date conditions since they'll never apply again.
 1. (Uk) The Bean - (Plane)
 1. (Uk) Black Lotus Lounge - (Plane)
 1. (Uk) City Hall - (Plane)
@@ -452,6 +529,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Oteclán - (Plane)
 1. (Uk) Probability Flux - (Plane)
 1. (Uk) Tarnation - (Plane)
+
 
 
 
@@ -517,7 +595,6 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Tug of War - Start subgame with 3 chosen cards in battlefield.
 1. (P) Ral's Vanguard - Vanguard with "Requirement"
 1. (P) Enroll in the Coalition - Player is a Flagbearer.
-1. (P) Ruff, Underdog Champ - Count games lost this match. 
 1. (P) Learned Learner - Maximum hand size other than 7. Does this include "no maximum hand size"?
 1. (P) Blood Poet - Spark abilities.
 1. (P) Everlasting Lich - "Can't die."
@@ -532,7 +609,6 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) Seek Bolas's Counsel - Planeswalk in a non-planechase game.
 1. (P) Rift - Can start in your opening hand.
 1. Snow Mercy - Cost of Tap, Untap, Tap, Untap, Tap. 
-1. Stocking Tiger - Comes with booster pack when it enters, opens it when it deals damage.
 1. Princess Twilight Sparkle - Unclear if everybody winning is the same as a draw, but otherwise works fine within the rules. Shame the cards it depends on don't.
 1. (P) Creepy Crawler - "Afraid" status. Needs to know about applicable cards even if they left play already.
 1. (P) Catch of the Day - Multiple chosen modes to specify abilities and stats as it enters. May work as is?
@@ -579,6 +655,10 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) That Which Was Compleated - Gaining poison counters as a cost.
 1. (Uk) Artist Alley - (Plane) Choose card with favorite art. Would have to work on the honor system. AI can pick randomly.
 1. (Uk) Quest Compleated Beast - Fear of Sleep Paralysis brought some "can't remove counters" support, but doesn't yet include players.
+1. (Uk) The Tokenator - Token's power and toughness is any combination that totals a certain value.
+1. (Uk) The Weekly Princess - "Stops being day or night" - shouldn't be tough but needs a couple tweaks to work.
+1. (Uk) Zimone's Homework - Similar to prime matters, but Fibonacci, lazy caterer's sequence, and square numbers matter instead.
+1. (Uk) The Archenemy's Charm - Set scheme in motion in non-archenemy game.
 
 
 #### Unique but Simple Keywords
@@ -608,6 +688,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Wistful Puppeteer - Animated Role
 1. (Uk) The Miniaturizer - "Soospect", granting First Strike and can't block. Designation never checked.
 1. (Uk) Urza's Hot Dog Stand - Food Crew
+1. (Uk) The Judge of Height - "Height", which is toughness plus mana value.
 
 ##### Mono-Eminence Cycle
 (Can probably be tested for with existing tools.)
@@ -653,6 +734,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Emcee
 1. Rod of Spanking
 1. Impounding Lot-Bot
+1. The Majestic Duo
 1. (See also: Magic Word, Tier 3)
 
 #### Compliments, Insults, Apologies
@@ -721,6 +803,8 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Magic Designer
 1. (Uk) Playtest Wish
 1. (Uk) Stika, Playtestress
+1. (Uk) The Unknown Wizard
+1. (Uk) Fear of the Unknown
 1. (See Also: The Companion of the Wilds, Tier 3)
 
 #### Set Matters
@@ -753,6 +837,18 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Ransack, the Lab
 1. (Uk) Lava, Axe
 1. (Uk) Rampant, Growth
+
+##### Ready to Run
+(Normal partner variant)
+1. (Uk) The Caffeinated Runner
+1. (Uk) The Milling Runner
+1. (Uk) The Bus Runner
+1. (Uk) The Gunky Runner - Also beginning of first upkeep trigger. (See also: "Fludge, Gunk Guardian", tier 1)
+1. (Uk) The Wheeling Runner - Also a Vintage-legal filter on random card creation.
+1. (Uk) The Highland Runner - Also beginning of first upkeep trigger.
+1. (Uk) The Bear Force Pilot Runner - Apparently this is an errata on an existing Unknown Event card?
+
+
 
 #### Mana from Particular Source
 (Similar to snow costs)
@@ -799,79 +895,16 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Tax Bolt
 1. (Uk) Tax Keeper
 
+#### Match Score matters
+1. (P) Ruff, Underdog Champ
+1. (Uk) Fear of Going 0-2 Drop
+
+#### Enters with Booster
+These both enter with a sealed booster "under" them, and open it upon dealing combat damage. Could do something like Mountain Mover - get a booster's cards, put all the cards from it face down in exile, then reveal them later.
+1. Stocking Tiger
+1. (Uk) The Chaos Keeper
 
 
-#### Contraptions
-(With Attraction deck support, much of the groundwork is in place for these)
-1. Accessories to Murder
-1. Applied Aeronautics
-1. Arms Depot
-1. Auto-Key
-1. Bee-Bee Gun
-1. Boomflinger
-1. Buzz Buggy
-1. Deadly Poison Sampler
-1. Dictation Quillograph
-1. Dispatch Dispensary
-1. Division Table
-1. Dogsnail Engine
-1. Dual Doomsuits
-1. Duplication Device
-1. Faerie Aerie
-1. Genetic Recombinator
-1. Gift Horse
-1. Gnomeball Machine
-1. Goblin Slingshot
-1. Guest List
-1. Hard Hat Area
-1. Head Banger
-1. Hypnotic Swirly Disc
-1. Inflation Station
-1. Insufferable Syphon
-1. Jamming Device
-1. Lackey Recycler
-1. Mandatory Friendship Shackles
-1. Neural Network
-1. Oaken Power Suit
-1. Optical Optimizer
-1. Pet Project
-1. Quick-Stick Lick Trick
-1. Rapid Prototyper
-1. Record Store
-1. Refibrillator
-1. Sundering Fork
-1. Targeting Rocket
-1. Thud-for-Duds
-1. Top-Secret Tunnel
-1. Tread Mill
-1. Turbo-Thwacking Auto-Hammer
-1. Twiddlestick Charger
-1. Widget Contraption
-1. Sap Sucker - Does color identity apply to contraption decks?
-
-##### Contraption Support
-1. Aerial Toastmaster
-1. Midlife Upgrade
-1. Riveting Rigger
-1. Chipper Chopper
-1. Incite Insight
-1. Spell Suck
-1. Suspicious Nanny
-1. Finders, Keepers
-1. Overt Operative
-1. Steady-Handed Mook
-1. Garbage Elemental B
-1. Steamflogger of the Month
-1. Steamflogger Temp
-1. Steamfloggery
-1. Work a Double
-1. Wrench-Rigger
-1. First Pick
-1. Joyride Rigger
-1. Steamflogger Service Rep
-1. Clock of DOOOOOOOOOOOOM!
-1. Cogmentor
-1. Contraption Cannon
 
 ### Tier 3
 **Possible to implement, but needs whole new features and/or substantial engine changes.**
@@ -925,20 +958,27 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Mad Labs - (Phenomenon) Choose a keyword counter.
 1. (P) Glimpse, the Unthinkable - "Can't be chosen" and name can't be chosen while in play. Also normalized name collision.
 1. (P) Muraganda Eldrazi - "Counts as having no abilities.", but still has them. Also Primeval Counter.
-1. (P) Naturalize 2 - Destroy monarch, city's blessing, dungeons, day, night, and the initiative. And any future ones.
 1. (P) Omnipresent Impostor - Can be found when searching library regardless of criteria. Has all names. Basic supertype.
 1. (P) Oddric, Lunar Marquis - Eater-of-Virtue-ing a specific triggered ability by text. Granting Devoid and Changeling will need special handling since that normally doesn't work due to layers. (See "Slivdrazi Monstrosity", Tier 0)
 1. (P) Panglacial Shinobi - "Library ninjutsu" - have to swap it with an attacking creature. Also Panglacial Worm-likes, Tier 2.
 1. (P) Toofer, Keeper of the Full Grip - "Card Advantage", the net change in relative hand size between you and all opponents when a spell resolves.
+1. (Uk) Second Stage of Magic Design - Looks for unique Keywords and Ability words.
+1. (Uk) Fear of Unsleeved Decks - Could look at the player's card back choice and see if it's the default?
+1. (Uk) The Fearsome Flock - Split second on the level up ability. Lets you activate abilities of opponents' cards.
+1. (Uk) Oozeavite - Keyword counters that also grant +1/+1
+1. (Uk) The Cosplayzer - Changes first letter of name (or adds letter onto beginning of name?). Also, "The first time each turn an ability of this creature is activated or triggered"
+1. (Uk) Seventh Stage of Magic Design - Can get most of the way there with existing spell, ability, and mana doublers, but mana abilities with side effects like Chromatic Sphere might be a leap.
+
 
 
 #### Cast Cards as Other Cards
 (The latter rules that the Evoke cost may be paid. The former does not rule Alternative Costs either way.)
-1. Richard Garfield, Ph.D. - Any card with same mana cost.
+1. Richard Garfield, Ph.D. - Any card with same mana cost. Also cast cards cannot be reused; it's been ruled that this persists even if it leaves and reenters.
 1. (P) Form of the Mulldrifter - Specifically as Mulldrifter.
 1. (P) Starting Town NPC - Adds Adventure onto card.
 1. (P) (Uk) The Colossal Dreadmaw - Specifically as Colossal Dreadmaw.
 1. (Uk) Elonc, Perfect Clone - As a copy of your commander. 
+1. (Uk) Fourth Stage of Magic Design - Same as Richard Garfield but only once per turn. Unclear if they share a list of chosen cards.
 
 #### Text Boxes
 (Usually just refers to all the abilities and keywords, and Exchange of Words does this in black border. But it has different rulings in Un-Games, where flavor text and watermarks also matter.)
@@ -991,6 +1031,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Awoken Nephilim - Choose a Nephilim, acts as a legendary copy of it.
 1. (Uk) Your Mana Rock - Cryptic Spires but an Artifact.
 1. (P) Convention Maro - Choose a trigger requirement and an X-math function. Also watermark matters, landscape matters, and artist matters.
+1. (Uk) The Fifth Alias - List of five other cards in your deck. Unclear what to do if you have multiple copies.
 1. (See Also: "Cryptic Spires", Black Border)
 1. (See Also: "The Prismatic Piper", "Faceless One", and "Clara Oswald", Black Border)
 
@@ -1007,11 +1048,13 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Your Favorite Character - Name of a Magic character. Probably best adapted as picking any string for the name, unless Vorthos (Tier 5) gets added. Rest of it seems possible to script, though complicated.
 
 #### Rulebreaker
-(If this is your commander, loosens color identity restrictions.)
+(If this is your commander, loosens color identity or deck building restrictions.)
 1. (Uk) Arvad of the Weatherlight
 1. (Uk) Daxiver, Izzet Electromancer
 1. (Uk) Hadran, Naya Sunseeder
 1. (Uk) Valko Indorian, Researcher
+1. (Uk) The Paradise Bird
+1. (Uk) The Covert Blue Mage
 
 #### Adjust validity for sacrifices
 1. (Uk) Slobad, Actually Just Fine - Make sacrifice creatures and artifacts interchangable.
@@ -1030,6 +1073,10 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 #### Change Game Piece Type
 1. Claire D'Loon, Joy Sculptor - Tokens become "Tokens that are also Cards", which count as tokens but can exist outside the battlefield. Mystery Booster apparently has "Token Cards" (See: Time Sidewalk); are those the same thing?
 1. (P) Intangible Vibes - Reminder text suggests this would continue to apply to creatures as they leave the battlefield. Rules text is not written as such. Cancelled out by Claire D'Loon?
+
+#### Affects Gameplay Trackers
+1. (P) Naturalize 2 - Destroy emblems, monarch, city's blessing, dungeons, day, night, and the initiative. And any future trackers.
+1. (Uk) Clear, Fair Magic - Destroys all of those, plus planes, schemes, vanguards, bounties and elite creatures (if those ever get added), or conspiracies.
 
 
 #### Augment
@@ -1059,7 +1106,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 
 ##### Host Cards
 1. Ordinary Pony
-1. Crafty Octopus - Also Contraptions
+1. Crafty Octopus
 1. Strutting Turkey
 
 #### Print Characteristics
@@ -1072,7 +1119,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Treizeci, Sun of Serra - Retro Frame
 1. Stet, Draconic Proofreader - First letter of card name, first letter of player's name, and can also delete letters from either.
 1. Topdeck the Halls - Premium, promos, alternate frames, and the vaguely defined "alternate art".
-1. (P) Lutri, Pauper Otter - Color of expansion symbol. Unsure if this synonymous with rarity.
+1. (P) Lutri, Pauper Otter - Color of expansion symbol. Not necessarily synonymous with rarity if counting playtest cards...
 
 ##### Artist Matters
 (Forge does keep track of this for most sets.)
@@ -1084,20 +1131,21 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Brushstroke Paintermage
 1. Bursting Beebles
 1. Framed
-1. Greater Morphling - (Also Expansion Stamp Matters)
+1. Greater Morphling - (Also Expansion Symbol Matters)
 1. Aesthetic Consultation
 1. Persecute Artist
 1. Zombie Fanboy
 1. Mana Flair
 1. Graphic Violence
 1. Remodel
-1. Very Cryptic Command A - (Also Contraptions)
+1. Very Cryptic Command A
 1. Ineffable Blessing B
 1. Greatest Show in the Multiverse
 
 ##### Expansion Symbol Matters
 1. Symbol Status
 1. World-Bottling Kit
+1. (Uk) Sixth Stage of Magic Design - Also color of symbol.
 
 ##### Rarity Matters
 (Currently tracked by Forge)
@@ -1154,6 +1202,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 ##### Rules Text Matters
 1. capital offense
 1. Nocturno of Myra's Marvels
+1. Third Stage of Magic Design - (Or type line)
 
 ##### Reminder Text Matters
 1. Duh
@@ -1196,7 +1245,6 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Trigger Happy - Trigger an ability. Sounds possible on paper, and rulings cover a lot of edge cases. May just have to try it and see if it breaks.
 1. Icing Manipulator - +1/+1 counters are also food tokens. Not even sure how the UI for this would even work. Summon in food tokens to represent them, then add or remove them in lockstep with the counters B.O.B. style?
 1. Log Flume - (Attraction) Creatures in a log together can't be blocked unless they're all blocked, and spells that target one of them target all of them.
-1. (P) Five Kids in a Trenchcoat - Counts as five creatures when counted.
 1. (P) Stack of Paperwork - Combat damage uses the stack.
 1. (P) Animate Spell - Enchants a spell on the stack, turns it into a creature.
 1. (P) Queue of Beetles - Turns Stack into a FIFO queue.
@@ -1210,6 +1258,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Chancellor of the Mulligan - Mulligan as an action mid-game. Unclear if this should be affected by format's mulligan rules, or its interaction with Serum Powder.
 1. (Uk) The Beleaguered Boxer - Would need special handling in the deck editor, turning a constructed deck into sealed, preventing future editing, then modifying it from in game. Complicated but not impossible.
 1. (P) Terry Pin, Turboturtle - Unclear if this includes keywords like Equip, or just when those exact words are printed in the ability text.
+1. (Uk) The Zonian Brawler - "Bite" effects matter. (Also Rulebreaker, Tier 3)
 
 
 #### Rerolling Dice (using the stack)
@@ -1242,6 +1291,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 #### Lookahead
 1. Ambiguity - Reacts to counterspells or permanents that would enter with counters.
 1. Mishra's Toy Workshop - Generates mana for token-creating abilities.
+1. (Uk) The Countering Runner - Discounts spells that would counter things. (Also "Psychic Damage") (Also "Ready to Run", Tier 2)
 
 #### Memory
 (The AI for "accidentally" forgetting certain bits of info is a bit weird conceptually but not impossible)
@@ -1251,6 +1301,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Memory
 1. Common Courtesy - Remembering to ask permission. Possibly implement "Asking" by clicking on Common Courtesy between casting and passing priority?
 1. (Uk) The Trivia Mastermind
+1. (Uk) The Actualizer
 
 #### Attack Active Player
 1. Party Crasher - Attacks during opponent's combat phase.
@@ -1293,6 +1344,10 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 #### Make things into Planeswalkers without Loyalty Counters
 1. (P) Abian, Luvion Usurper - You become a planeswalker, with your life as loyalty counters. B.O.B. style link again?
 1. (P) Planeswalkerificate - Creature becomes a planeswalker with loyalty and toughness tied together. Unclear how it works with other toughness modifying effects.
+
+#### Alters Counting
+1. (P) Five Kids in a Trenchcoat - Counts as five creatures when counting creatures.
+1. (Uk) The Multiplayer Nitpickers - Effects that count players see an extra one.
 
 ### Tier 5
 **Theoretically possible to do digitally, but in practice there is no good way to do these in Forge**
@@ -1440,6 +1495,8 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. The Secret Lair - Can't implement accurately without knowing the secret word.
 1. Autograph Book - Collect signatures from opponents? Adventure enemies? (Also Legacy, Tier 3.)
 1. (Uk) The Clever Magician - Proposing a rule. Could cover a lot of ground functionally by just opening a text editor and letting them write their rule as a card script, to apply through an effect. UX for that implementation would be a lost cause though, and the AI would never be able to evaluate it.
+1. (Uk) At Least It's a Dry Heat - Even without the geolocation needed to determine "sources on the east coast", tracking the causality of damage events through numbers would be Tier 4 at best.
+1. (Uk) Drive to Work - Sharing fun facts about cards.
 
 #### Dexterity; tossing cards at other cards
 1. Landfill
@@ -1485,7 +1542,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. D00-DL, Caricaturist
 1. Photo Op - Due to restrictions on Twitter's API, this sadly can't go in Tier 5.
 1. (Uk) Windy City Elemental
-1. (Uk) The Collector
+1. (Uk) Sharp Eraser
 
 #### Surrounding Room
 1. Sex Appeal
@@ -1580,6 +1637,10 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Handy Dandy Clone Machine
 1. A Real Handful
 
+#### Signatories Matter
+1. (Uk) The Collector
+1. (Uk) Mark Ritual
+
 #### People Outside the Game
 (Solutions involving ChatGPT are probably non-starters...)
 1. Gimme Five
@@ -1601,6 +1662,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Guess Your Fate - (Attraction)
 1. The Superlatorium - (Attraction)
 1. (Uk) The Knight of Commentary
+1. (Uk) Fifth Stage of Magic Design
 
 #### Commemorative Celebration Cards
 (The rules engine is not licensed to officiate marriages.)
