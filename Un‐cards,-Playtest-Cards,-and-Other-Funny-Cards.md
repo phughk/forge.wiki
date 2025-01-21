@@ -659,6 +659,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) The Weekly Princess - "Stops being day or night" - shouldn't be tough but needs a couple tweaks to work.
 1. (Uk) Zimone's Homework - Similar to prime matters, but Fibonacci, lazy caterer's sequence, and square numbers matter instead.
 1. (Uk) The Archenemy's Charm - Set scheme in motion in non-archenemy game.
+1. (P) Second City - "Spend this mana only to cast your second spell in a turn."
 
 
 #### Unique but Simple Keywords
@@ -972,7 +973,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 
 
 #### Cast Cards as Other Cards
-(The latter rules that the Evoke cost may be paid. The former does not rule Alternative Costs either way.)
+(Form of the Mulldrifter rules that the Evoke cost may be paid. Others do not rule Alternative Costs either way.)
 1. Richard Garfield, Ph.D. - Any card with same mana cost. Also cast cards cannot be reused; it's been ruled that this persists even if it leaves and reenters.
 1. (P) Form of the Mulldrifter - Specifically as Mulldrifter.
 1. (P) Starting Town NPC - Adds Adventure onto card.
@@ -1075,7 +1076,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (P) Intangible Vibes - Reminder text suggests this would continue to apply to creatures as they leave the battlefield. Rules text is not written as such. Cancelled out by Claire D'Loon?
 
 #### Affects Gameplay Trackers
-1. (P) Naturalize 2 - Destroy emblems, monarch, city's blessing, dungeons, day, night, and the initiative. And any future trackers.
+1. (P) Naturalize 2 - Destroy emblems, monarch, city's blessing, dungeons, day, night, and the initiative. And any future trackers, like Start your Engines.
 1. (Uk) Clear, Fair Magic - Destroys all of those, plus planes, schemes, vanguards, bounties and elite creatures (if those ever get added), or conspiracies.
 
 
