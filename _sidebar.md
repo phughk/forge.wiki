@@ -22,6 +22,7 @@
     - [Create Rewards](Create-Rewards)
     - [Create Maps](Create-new-Maps)
     - [Configure Planes](Configure-Planes)
+    - [Configure Starting Sets](Configure-Sets)
 
 - [Card Scripting API](Card-scripting-API)
   - [Ability effects](AbilityFactory)
