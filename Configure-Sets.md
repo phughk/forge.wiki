@@ -1,4 +1,4 @@
-In order to edit which sets will show up in random rewards and shop you will need to edit the config file. You can find it here "forgefolder"\res\adventure\common config.json.  Add the sets you want to have restricted to the "restricted edition" section
+In order to edit which sets will show up in random rewards and shop you will need to edit the config file. You can find it here "forgefolder"\res\adventure\common\config.json.  Add the sets you want to have restricted to the "restricted edition" section
 ![image](https://github.com/user-attachments/assets/24ad9686-8ec9-453b-a496-03b33c1719f2)
 
 
