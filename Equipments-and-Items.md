@@ -9,6 +9,12 @@
 1. [Ability 2 item slot](https://github.com/Card-Forge/forge/wiki/Equipments-and-Items#ability2)
 
 ## NECK
+
+#### Jeweled Amulet
+1. **Effect** : Extra card starting in your command zone.
+1. **Location** : Capital Cities
+1. **Price** : 1000 gold
+
 #### Phoenix Charm
 1. **Effect** : Extra card starting in your command zone. [Spellbook Content](https://scryfall.com/@Simidhimi/decks/9c917d2c-c30d-4638-92ff-2df40120599c)
 1. **Location** : Chandra's Temple
