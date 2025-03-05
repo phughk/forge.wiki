@@ -30,9 +30,11 @@ https://github.com/user-attachments/assets/970a1e3b-b2c9-46ce-a9e5-345150f225fc
   - Download - [https://jdk.java.net/](https://jdk.java.net/)
   - Source Code - [https://github.com/openjdk/jdk/](https://github.com/openjdk/jdk/)
 
+Most people who have problems setting up Forge, do not have Java setup properly. If you are having trouble, open your terminal/command line and run `java --version`. That number should be 17 or higher. 
+
 # Install and Run
 
-Forge requires Java to run. Most people who have problems setting up Forge, do not have Java setup properly. If you are having trouble, open your terminal/command line and run `java --version`. That number should be 17 or higher. 
+Forge requires Java to run. 
 
 _**Download and unpack /install the package to their own new folder!**_
 
