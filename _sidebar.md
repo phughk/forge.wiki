@@ -15,6 +15,7 @@
       - [Towns & Capitals](Towns-&-Capitals)
       - [Dungeons](Dungeons)
       - [Equipments and Items](Equipments-and-Items)
+      - [Keyboard Shortcuts](Keyboard-Shortcuts)
 
   - Modding and Development
 
