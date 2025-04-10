@@ -19,7 +19,7 @@ When you use this option, it is recommended that you create a 40-card deck (mini
 
 3. __Standard__. With this start, you will get three 20-card preconstructed jumpstart decks from the set you choose (or all of them). 
 
-4. __Constucted__. With this setting, you start with a custom preconstructed deck based on a popular theme that's easy to expand during your run. (**Recommended for new players**). Your starting color will determine which starter deck you will get
+4. __Constructed__. With this setting, you start with a custom preconstructed deck based on a popular theme that's easy to expand during your run. (**Recommended for new players**). Your starting color will determine which starter deck you will get
 
 ## General hints and tips 
 
