@@ -6,7 +6,7 @@ The "Ancestors" column is basically there to list currently inactive developers 
 | Concept | Owners | Ancestors | Example tasks |
 | - | - | - | - |
 | PC Releases | friarsol | Agetian | - update Maven dependencies |
-| Android Releases | | kevlahnota | - test new libGDX versions |
+| Android Releases | | kevlahnota | |
 | Sentry | JaminCollins | | - triage crashes |
 
 ## Ingame Engine
@@ -27,13 +27,13 @@ The "Ancestors" column is basically there to list currently inactive developers 
 | Concept | Owners | Ancestors | Example tasks |
 | - | - | - | - |
 | Desktop | | | |
-| Android | | DrDev, kevlahnota | |
+| Android | | DrDev, kevlahnota | - test new libGDX versions |
 | Localization | | Alumi | - update card translation files<br>- update engine text (native speaker not required) |
 
 ## Forge Script DSL
 | Concept | Owners | Ancestors | Example tasks |
 | - | - | - | - |
-| [Card Scripting](cardscripting) | TRT, Northmoc, Simisays, Fulgur14, Dracontes | | - implement new Sets<br>- clean up outdated elements<br>- apply Oracle updates |
+| [Card Scripting](cardscripting) | TRT, Northmoc, Simisays, Fulgur14, Dracontes | a lot | - implement new Sets<br>- clean up outdated elements<br>- apply Oracle updates |
 | ForgeScribe | | Austinino | |
 
 ## Modes
