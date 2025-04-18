@@ -33,7 +33,7 @@ The "Ancestors" column is basically there to list currently inactive developers 
 ## Forge Script DSL
 | Concept | Owners | Ancestors | Example tasks |
 | - | - | - | - |
-| [Card Scripting](cardscripting) | TRT, Northmoc, Simisays | |
+| [Card Scripting](cardscripting) | TRT, Northmoc, Simisays, Fulgur14, Dracontes | - implement new Sets<br>- clean up outdated elements<br>- apply Oracle updates |
 | ForgeScribe | | Austinino | |
 
 ## Modes
@@ -55,6 +55,7 @@ The "Ancestors" column is basically there to list currently inactive developers 
 | Combat | Agetian, TRT | | |
 | Limited | | | |
 | Simulation | | Myrd | |
+| DeckHints | | | |
 
 ## Miscellaneous
 | Concept | Owners | Ancestors | Example tasks |
