@@ -1,7 +1,6 @@
 ### [Forge Wiki Home](Home)
 - [User Guide](User-Guide)
   - [FAQ](Frequently-Asked-Questions)
-  - [Troubleshooting](Troubleshooting-FAQ)
   - [AI](ai)
   - [Network Play](network-play)
     - [Network FAQ](Network-FAQ)
