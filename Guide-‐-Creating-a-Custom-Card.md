@@ -105,7 +105,7 @@ Open your Card Images folder. Find the code for the set you added your new card 
 
 Add your card image in the folder. Ther are various online tools to create custom cards. For the purposes of the guide you can use this image:
 
-![Goblin Card Guide fullborder](https://github.com/user-attachments/assets/55363e68-0232-42e2-a1f7-8971686119e6)
+<img src="https://github.com/user-attachments/assets/55363e68-0232-42e2-a1f7-8971686119e6" width="250"/>
 
 5. Add a Triggered Ability
 
@@ -151,7 +151,7 @@ Finally since we createda new effect on our card, we need to update the image. C
 
 I used the same online card creator to make the change to our card:
 
-![Goblin Card Guide_update fullborder](https://github.com/user-attachments/assets/9c1df095-7d94-4a1a-a30f-9d0f64f6da38)
+<img src="https://github.com/user-attachments/assets/9c1df095-7d94-4a1a-a30f-9d0f64f6da38" width="250"/>
 
 Simply save and rename the image to "Goblin Card Guide.fullborder.jpg" then overwrite the previous file we used in:
 
