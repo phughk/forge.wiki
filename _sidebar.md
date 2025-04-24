@@ -31,6 +31,7 @@
   - [Costs](Costs)
   - [Affected / Targets](Targeting)
   - [Restrictions](Restrictions)
+  - [Guide ‐ Creating a Custom Card](Guide ‐ Creating a Custom Card)
 
 - [Development]((SM-autoconverted)-how-to-get-started-developing-forge)
   - [IntelliJ Setup](IntelliJ-setup)
