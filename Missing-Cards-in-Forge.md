@@ -8,7 +8,7 @@ Total number of unique cards in Forge (as of the release of Tarkir Dragonstorm):
 | Standard | 3,529 | 0 | 100 % |
 | Modern |  20,028  | 0 | 100 % |
 | Historic (including Alchemy cards) | 12,289 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 28,551 | 51 | 99.8 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 28,551 | 47 | 99.8 % |
 
 ### Exchanging Text Boxes [2 Cards]
 A complicated effect that touches on several nuanced systems. Has few relevant rules and rulings to use as guidance when implementing the many possible edge cases. It's possible the rules will be better fleshed out more with a more mainline release of a card that uses it. 
@@ -16,13 +16,6 @@ A complicated effect that touches on several nuanced systems. Has few relevant r
 1. [Deadpool, Trading Card](https://scryfall.com/card/sld/1753/deadpool-trading-card)
 1. [Exchange of Words](https://scryfall.com/card/unf/45/exchange-of-words)
 
-### Dice Roll Changes [4 Cards]
-These dice cards have decisions that need to be made while players are rolling dice, and the nature of these choices are heavily varied. They aren't triggers and they aren't exactly replacement effects. The interactions between them and other die-roll modifications are also sometimes unclear.
-
-1. [Xenosquirrels](https://scryfall.com/card/unf/96/xenosquirrels)
-1. [Monitor Monitor](https://scryfall.com/card/unf/52/monitor-monitor)
-1. [Vedalken Squirrel-Whacker](https://scryfall.com/card/unf/63/vedalken-squirrel-whacker)
-1. [Night Shift of the Living Dead](https://scryfall.com/card/unf/81/night-shift-of-the-living-dead)
 
 ### Stickers [46 Cards]
 
