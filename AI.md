@@ -58,13 +58,12 @@ To simulate a swiss tournament; best of three, all decks in a directory, 3 playe
 - Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t Swiss -p 3`
 - Linux: `./forge.sh sim -D /path/to/DecksFolder/ -m 3 -t Swiss -p 3`
 
+Additionally, it'll run in the background (not print to the command line) and outputs to the standard forge.log as it plays. 
 
 ***
 
 ## Original Text about AI, I wasn't comfortable removing.
 
 ~~It's not really setup to work in "first to X wins" matches right now, although since the AI doesn't sideboard running 3 games should give you what you're looking for.~~ I think this is wrong.
-
-~~Additionally, it'll run in the background (not print to the command line) and outputs to the standard forge.log as it plays.~~ I think this is wrong too, by default it outputs to stdout and to forge.log unless the `-q` switches is enabled.
 
 Each game ends with an announcement of the winner, and the current status of the match. 
