@@ -59,9 +59,9 @@ Comes in Goblin, Orc, Bandit and Kobold variaties
 ### Unhallowed Abbey 
 #### Location: Plain Biome
 ### Nahiri's Encampment
-#### Location: Mountain Biome
+#### Location: Plain Biome
 ### Tibalt's Fortress
-#### Location: Mointain Biome
+#### Location: Mountain Biome
 ### City of Zedruu
 #### Location: Mountain Biome
 ### Old Sewers
