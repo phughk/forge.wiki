@@ -35,8 +35,32 @@ Different towns have different buildings, but some of them are common to them. B
     ![Card Shop 2](https://github.com/user-attachments/assets/f6459859-c745-4e58-a17d-bef689a57c2b)
     ![Card Shop 3](https://github.com/user-attachments/assets/e80eedeb-7b25-4d57-a285-10f44a18a47d)
 
-    Card shops sells cards according to the biome and the shop itself. For example, shops in a green city will tend to sell green cards, while shops in a black city will focus on black cards.
-    Different shops sells different types of cards, and most of them can be deduced from their name. For example, the shop called "Control Magic" will sell blue cards used to control opponents (counter, tap, untap, etc), while a shop called "Swords, Plowshares, and Beyond" will sell cards that exile permanents. The shop information can be a found in [this user-friendly JSON](https://github.com/Card-Forge/forge/blob/master/forge-gui/res/adventure/Shandalar/world/shops.json).
+    Card shops sells cards according to the biome and the shop itself. For example, shops in a green city will tend to sell green cards, while shops in a black city will focus on black cards.  
+    Different shops sells different types of cards, and most of them can be deduced from their name. For example, the shop called "Control Magic" will sell blue cards used to control opponents (counter, tap, untap, etc), while a shop called "Swords, Plowshares, and Beyond" will sell cards that exile permanents. The shop information can be a found in [this user-friendly JSON](https://github.com/Card-Forge/forge/blob/master/forge-gui/res/adventure/Shandalar/world/shops.json).  
+  
+   Shop contents based on sign:
+
+<img width="360" alt="shop-icons" src="https://github.com/user-attachments/assets/20144079-c8c2-407e-b523-6e995e75d78c" />
+
+  
+| |A |B |C |D |E |F |G
+|---------------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|
+|1|-|Instants|Creatures|Green|Red|White|Pirates	
+|2|-|Basic Lands|Colorless|Black|Blue|Gold|-
+|3|-|Selesnya G/W|Azorius U/W|Dimir B/U|Rakdos B/R|Gruul G/R|-
+|4|-|Simic G/U|Orzhov B/W|Izzet R/U|Golgari B/G| Boros R/W|-
+|5|-|Goblins|Zombies|Humans|Elves|Merfolk|-
+|6|-|Item Shop|Artifacts|Angels|Golems|Slivers|Assassins
+|7|-|Mardu B/R/W|Jeskai R/W/U|Naya R/G/W|Enchantments|5 Color|Squirrels
+|8|Rogues|Non-Basic Land|Space Marines|Necrons|Chaos|Tyranids|Dragons
+|9|Assembly Workers/Constructs/Myr|Vampires|Vehicles|Grixis R/U/B|Jund R/G/B|Temur R/G/U|Minotars
+|10|Dinosaurs|Esper U/W/B|Sultai U/G/B|Bant B/W/G|Abzan G/W/B|Dwarfs|Devils
+|11|Orges|Item Shop|Equipment|Soldiers|Boosters|D&D|Demons
+|12|Rotating Stock|Druids|Artifacts|Birds|Wolves|Knights|Walls
+|13|Shard Shop|Plansewalkers|Skeletons|Birds|Shamans|Wizards|Sagas
+|14|Player Equipment|Phyrexian|Sphinx|Hydras|Spiders|Insects|Changelings
+|15|Cats|Eldrazi|Clerics|Mutants/Mutate|Horrors|Transform Cards|Universe Beyond
+|16|Battles|Sags|Nobles/Monarch|Giants|Sea Creatures|Snow|Boosters
 
 
 
