@@ -38,11 +38,13 @@ Different towns have different buildings, but some of them are common to them. B
     Card shops sells cards according to the biome and the shop itself. For example, shops in a green city will tend to sell green cards, while shops in a black city will focus on black cards.  
     Different shops sells different types of cards, and most of them can be deduced from their name. For example, the shop called "Control Magic" will sell blue cards used to control opponents (counter, tap, untap, etc), while a shop called "Swords, Plowshares, and Beyond" will sell cards that exile permanents. The shop information can be a found in [this user-friendly JSON](https://github.com/Card-Forge/forge/blob/master/forge-gui/res/adventure/Shandalar/world/shops.json).  
   
-   Shop contents based on sign:
-
-<img width="360" alt="shop-icons" src="https://github.com/user-attachments/assets/20144079-c8c2-407e-b523-6e995e75d78c" />
+    Shops with an Hour Glass sign change their stock daily. All other shops restock only using shards to reroll. 
+  
+    Shop contents based on sign:
 
   
+  <img width="360" alt="shop-icons" src="https://github.com/user-attachments/assets/20144079-c8c2-407e-b523-6e995e75d78c" />
+
 | |A |B |C |D |E |F |G
 |---------------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|
 |1|-|Instants|Creatures|Green|Red|White|Pirates	
