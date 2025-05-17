@@ -57,7 +57,7 @@ Different towns have different buildings, but some of them are common to them. B
 |8|Rogues|Non-Basic Land|Space Marines|Necrons|Chaos|Tyranids|Dragons
 |9|Assembly Workers/Constructs/Myr|Vampires|Vehicles|Grixis R/U/B|Jund R/G/B|Temur R/G/U|Minotaurs
 |10|Dinosaurs|Esper U/W/B|Sultai U/G/B|Bant B/W/G|Abzan G/W/B|Dwarfs|Devils
-|11|Orges|Item Shop|Equipment|Soldiers|Boosters|D&D|Demons
+|11|Ogres|Item Shop|Equipment|Soldiers|Boosters|D&D|Demons
 |12|Rotating Stock|Druids|Activated Artifacts|Birds|Wolves|Knights|Walls
 |13|Shard Shop|Planeswalkers|Skeletons|Birds|Shamans|Wizards|Sagas
 |14|Player Equipment|Phyrexian|Sphinx|Hydras|Spiders|Insects|Changelings
