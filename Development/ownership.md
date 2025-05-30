@@ -7,12 +7,12 @@ The "Ancestors" column is basically there to list currently inactive developers 
 | - | - | - | - |
 | PC Releases | friarsol | Agetian | - update Maven dependencies |
 | Android Releases | | kevlahnota | |
-| Sentry | JaminCollins | | - triage crashes |
+| Sentry | JaminCollins | | - watch for rare/unusual crashes |
 
 ## Ingame Engine
 | Concept | Owners | Ancestors | Example tasks |
 | - | - | - | - |
-| Ability Effects | friarsol, Hanmac, Northmoc, TRT | | - support new mechanics |
+| Ability Effects | friarsol, Hanmac, Northmoc, TRT | | - support new mechanics<br>- debug complicated reports<br>- improve stackdescriptions |
 | Adventure | TabletopGeneral | Grimm | |
 
 ## Magic Metadata
@@ -29,6 +29,7 @@ The "Ancestors" column is basically there to list currently inactive developers 
 | Desktop | | | |
 | Android | | DrDev, kevlahnota | - test new libGDX versions |
 | Localization | | Alumi | - update card translation files<br>- update engine text (native speaker not required) |
+| Sound effects | | | |
 
 ## Forge Script DSL
 | Concept | Owners | Ancestors | Example tasks |
@@ -46,7 +47,7 @@ The "Ancestors" column is basically there to list currently inactive developers 
 | Planar Conquest | | DrDev | |
 | Puzzle | Agetian | | |
 | Headless | | | |
-| Adventure (Content) | TabletopGeneral, Simisays | Grimm | |
+| Adventure (Content) | TabletopGeneral, Simisays | Grimm | - balancing |
 
 ## Artificial Intelligence
 | Concept | Owners | Ancestors | Example tasks |
@@ -60,4 +61,4 @@ The "Ancestors" column is basically there to list currently inactive developers 
 ## Miscellaneous
 | Concept | Owners | Ancestors | Example tasks |
 | - | - | - | - |
-| Documentation | | | |
+| Documentation | | | - update Wiki |
