@@ -41,22 +41,23 @@ Please understand, the AI is still the AI, and it's limitations exist even again
 - `-q` - Quiet Mode, only prints the result not the entire log.
 
 ## Examples:
+(In linux you must run java and call the jar, currently command line parameters are not passed to the script. `java -jar forge-whatever-version-youre-on.jar sim ...` I will truncate the jar file name in examples to forge.jar)
 
 To simulate a basic three games of two decks (deck1 and deck2 must be meta deck names of decks in `<userdata>\decks\constructed\`):
 - Windows: `.\forge.exe sim -d deck1 deck2 -n 3`
-- Linux: `./forge.sh sim -d deck1 deck2 -n 3`
+- Linux: `java -jar forge.jar sim -d deck1 deck2 -n 3`
 
 To simulate a single 3-player Commander game (deck1, deck2, and deck3 must be meta deck names of decks in `<userdata>\decks\commander\`):
 - Windows: `.\forge.exe sim -d deck1 deck2 deck3 -f commander`
-- Linux: `./forge.sh sim -d deck1 deck2 deck3 -f commander`
+- Linux: `java -jar forge.jar sim -d deck1 deck2 deck3 -f commander`
 
 To simulate a round robin tournament; best of three, with all decks in a directory:
 - Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t RoundRobin`
-- Linux: `./forge.sh sim -D /path/to/DecksFolder/ -m 3 -t RoundRobin`
+- Linux: `java -jar forge.jar sim -D /path/to/DecksFolder/ -m 3 -t RoundRobin`
 
 To simulate a swiss tournament; best of three, all decks in a directory, 3 player pairings:
 - Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t Swiss -p 3`
-- Linux: `./forge.sh sim -D /path/to/DecksFolder/ -m 3 -t Swiss -p 3`
+- Linux: `java -jar forge.jar sim -D /path/to/DecksFolder/ -m 3 -t Swiss -p 3`
 
 Additionally, it'll run in the background (not print to the command line) and outputs to the standard forge.log as it plays. 
 
