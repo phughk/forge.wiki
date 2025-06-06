@@ -18,6 +18,7 @@ Please understand, the AI is still the AI, and it's limitations exist even again
 ## Syntax 
 
 `forge.exe sim -d <deck1[.dck]> ... <deckX[.dck]> -D [path] -n [N] -f [F] -t [T] -p [P] -q`
+In linux and mac, command line arguments are not currently passed through the sh script, please call `java -jar` manually, instead of the exe.
 - `sim` - "Simulation Mode" forces Forge to not start the GUI and automatically runs the AI matches in command line. Enables all other switches for simulation mode.
 - `-d <deck1[.dck]> ... <deckX[.dck]>` - Space separated list of deck files, in `-f` game type path. (For example; If `-f` is set to Commander, decks from `<userdata>/decks/commander/` will be searched. If `-f` is not set then default is `<userdata>/decks/constructed/`.) Names must use quote marks when they contain spaces.
   - `deck1.dck` - Literal deck file name, when the value has ".dck" extension.
