@@ -43,7 +43,7 @@ In linux and mac, command line arguments are not currently passed through the sh
 - `-q` - Quiet Mode, only prints the result not the entire log.
 
 ## Examples:
-(In linux and macos you must run java and call the jar, currently command line parameters are not passed to the script. For example `java -jar forge-whatever-version-youre-on.jar sim ...` I will truncate the jar file name in examples to forge.jar)
+(In linux and macos you must run java and call the jar, currently command line parameters are not passed to the script. For example `java -jar forge-whatever-version-youre-on.jar sim ...` The forge filename is truncated in examples to "forge.jar".)
 
 To simulate a basic three games of two decks (deck1 and deck2 must be meta deck names of decks in `<userdata>\decks\constructed\`):
 - Windows: `.\forge.exe sim -d deck1 deck2 -n 3`
