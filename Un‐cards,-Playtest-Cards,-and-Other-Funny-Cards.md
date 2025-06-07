@@ -451,6 +451,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) Rule with an Even Hand
 1. (P) Stone Drake
 1. (P) Search Elemental
+1. (P) Value Town // Take a Trip to...
 1. (P) Wrath of Leknif
 1. (P) Wowzer, the Aspirational
 1. (Uk) Echoing Echo
@@ -1335,7 +1336,6 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Super-Duper Death Ray - Trample on an instant. Very similar to Flame Spill but nuances of it being a keyword need to be investigated. Option to assign more damage to target?
 1. (P) Glade of the Pump Spells - Land with mana cost. Do-able on its own, but may have a knock-on effect for other cards.
 1. (P) Madlands - Land with Madness. Played as a land drop when madness cost is paid.
-1. (P) Value Town // Take a Trip to... - Adventure on a Land. Unsure if there's a way to cast a land as an Adventure in black border.
 
 #### Share attachment effects
 (Could possibly get 90% there with a static ability meddling with EquippedBy or AttachedBy, but plenty of edge cases out there.)
