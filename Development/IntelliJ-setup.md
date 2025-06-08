@@ -119,6 +119,23 @@ If necessary browse to the JDK directory.
 
 If all goes well, you should eventually see the Forge splash screen followed by the main UI.
 
+### Adventure Mode debugging on Desktop
 
+Follow the same steps to create a Run Configuration, but use forge-gui-mobile-dev instead of forge-gui-desktop as the module and directory.
 
+  * select **Run** from the top menu
+  * select **Debug...** from the drop down
+  * select **Edit Configurations...**
+  * click the **+** in the upper left
+  * select "Application"
 
+  * set the **Name** to: Forge
+  * set the **Main class** to: forge.view.Main
+  * Latest IntelliJ Versions: click Modify options and check Add VM Options
+  * set the **VM options** to: 
+    * **(JAVA 17 and above)**
+      > -Xms768m -XX:+UseParallelGC -Dsun.java2d.xrender=false --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED --add-opens java.base/java.text=ALL-UNNAMED --add-opens java.desktop/java.awt.font=ALL-UNNAMED --add-opens java.base/jdk.internal.misc=ALL-UNNAMED --add-opens java.base/sun.nio.ch=ALL-UNNAMED --add-opens java.base/java.nio=ALL-UNNAMED --add-opens java.base/java.math=ALL-UNNAMED --add-opens java.base/java.util.concurrent=ALL-UNNAMED --add-opens java.desktop/java.awt=ALL-UNNAMED --add-opens java.base/java.net=ALL-UNNAMED --add-opens java.desktop/javax.swing=ALL-UNNAMED --add-opens java.desktop/java.beans=ALL-UNNAMED --add-opens java.desktop/javax.swing.border=ALL-UNNAMED -Dio.netty.tryReflectionSetAccessible=true
+
+  * set the **Working directory** to %MODULE_WORKING_DIR%
+  * set **Use classpath of module** to: forge-gui-mobile-dev
+  * click **Debug**
