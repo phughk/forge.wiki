@@ -130,7 +130,7 @@ Follow the same steps to create a Run Configuration, but use forge-gui-mobile-de
   * select "Application"
 
   * set the **Name** to: Forge
-  * set the **Main class** to: forge.view.Main
+  * set the **Main class** to: forge.app.Main
   * Latest IntelliJ Versions: click Modify options and check Add VM Options
   * set the **VM options** to: 
     * **(JAVA 17 and above)**
