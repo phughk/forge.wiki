@@ -10,22 +10,7 @@ Primarily there are two types of images you'll care about; cards, and tokens.
 
 # Downloading
 
-You have multiple options for downloading the card images in forge, and for now one external link where you can download as to not overload forge's FTP. When Forge finds missing images, it will check the Forge FTP server first, then scryfall database server. There is a timer per card to prevent forge's ftp and scryfall's database from being "attacked." (AustereGrim says: Please do not try to circumvent these timers, I have provided my website so you can download the bulk of images there.)
-
-## In Forge Downloaders:
-
-**High Quality Download - Button**
-- This is a large image file type that isn't terribly useful, it's not just high quality but it's just large and a memory hog. _Low Quality has been remastered and has high visual fidelity and resolution._ 
-- This downloads 1 image per card of the same name (to the /pics/cards directory) as a generic card, and will not care what "set" or edition they are from.
-
-**Low Quality Download - Button**
-- This is using the standard "Super LQ" rescaled images provided by Kevlahnota. 
-- This also downloads 1 image per card of the same name (to the /pics/cards directory) as a generic card, and will not care what "set" or edition they are from.
-
-**Low Quality Sets Download - Button**
-- If you're looking for **all the images** this is what you want to use in forge, but please use a bulk download source instead (see below) or prior to using this one, to keep your image cache up to date.
-- This is using the standard "Super LQ" rescaled images as above, but downloads every image for every "set" or edition (as subdirectories, labeled by their set code, in /pics/cards). 
-- This will take an extremely long time even on fast networks, due to card image download timing limits and large number of individual card images.
+Due to charges in Forges hosting and scryfall terms you can no longer predownload card images. Turn on auto download in forge to download card images when first viewed.
 
 ## In Forge Auto Download:
 
