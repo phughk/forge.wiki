@@ -10,12 +10,6 @@ Total number of unique cards in Forge (as of the release of Tarkir Dragonstorm):
 | Historic (including Alchemy cards) | 12,289 | 0 | 100 % |
 | Vintage/Legacy/Commander (including banned & restricted cards)| 28,551 | 47 | 99.8 % |
 
-### Exchanging Text Boxes [2 Cards]
-A complicated effect that touches on several nuanced systems. Has few relevant rules and rulings to use as guidance when implementing the many possible edge cases. It's possible the rules will be better fleshed out more with a more mainline release of a card that uses it. 
-
-1. [Deadpool, Trading Card](https://scryfall.com/card/sld/1753/deadpool-trading-card)
-1. [Exchange of Words](https://scryfall.com/card/unf/45/exchange-of-words)
-
 
 ### Stickers [46 Cards]
 
