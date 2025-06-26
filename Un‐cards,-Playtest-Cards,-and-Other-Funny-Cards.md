@@ -14,7 +14,7 @@ Potential alterations to keep the spirit of the card are considered, and the pos
 
 This page is subject to updates as challenges to implementing these cards are discovered or resolved.
 
-Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclusive to Unknown Events.
+Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclusive to Unknown Events. Cards prefixed with (HTR) are from the Heroes of the Realm series.
 
 
 ### Tier 0: Done
@@ -131,20 +131,20 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) Waste Land
 1. Fruitcake Elemental
 1. Season's Beatings
-1. Andrios, Roaming Explorer
-1. Arteeoh, Dread Scavenger
-1. Chandra, Gremlin Wrangler
-1. Diabolical Salvation
+1. (HTR) Andrios, Roaming Explorer
+1. (HTR) Arteeoh, Dread Scavenger
+1. (HTR) Chandra, Gremlin Wrangler
+1. (HTR) Diabolical Salvation
 1. Discord, Lord of Disharmony
-1. Dungeon Master
-1. Euroakus
-1. Inzerva, Master of Insights
-1. Kharis & the Beholder
-1. M'Odo, the Gnarled Oracle
-1. Nira, Hellkite Duelist
-1. The Cinematic Phoenix
-1. The Legend of Arena
-1. Fabled Path of Searo Point
+1. (HTR) Dungeon Master
+1. (HTR) Euroakus
+1. (HTR) Inzerva, Master of Insights
+1. (HTR) Kharis & the Beholder
+1. (HTR) M'Odo, the Gnarled Oracle
+1. (HTR) Nira, Hellkite Duelist
+1. (HTR) The Cinematic Phoenix
+1. (HTR) The Legend of Arena
+1. (HTR) Fabled Path of Searo Point
 1. (P) Slumbering Waterways
 1. (P) Temur Elevator
 1. (P) Under-Construction Skyscraper
@@ -252,7 +252,11 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) The Heron Moon
 1. Urza's Science Fair Project
 1. (P) Gorilla Tactics
-1. Ersta, Friend to All
+1. (HTR) Ersta, Friend to All
+1. (P) Value Town // Take a Trip to...
+1. (P) Stone Drake
+1. (P) Indicate
+1. (P) (Uk) Anax and Cymede & Kynaios and Tiro
 1. Cardboard Carapace - Counts copies in the sideboard. Not exactly as written but very little room for improvement. Adventure+Quest Inventories?
 1. Shoe Tree - Can't use actual shoes for counters sadly.
 1. "Ach! Hans, Run!" - Just have to name the card.
@@ -264,6 +268,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Disguise Agent - Loses some of its flare when commanders are public knowledge. See "Face Down Commanders", Tier 3.
 1. (Uk) The Keeper of Dark Pacts - Done via Intesify. Unclear if this should affect other copies of the same card.
 1. (Uk) The Rebellious Intelligence - Random card in sideboard. May need special attention if we ever rework Wish.
+1. (Uk) Sojourner's Enforcermite - Affinitycycling's reminder text comes out a bit weird, but the function is there.
 
 #### Functional Variants
 1. Sly Spy F
@@ -282,7 +287,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 
 #### Change Commanders
 1. (P) You're in Command
-1. Champions of Archery // Join the Group
+1. (HTR) Champions of Archery // Join the Group
 
 #### Contraptions
 1. Accessories to Murder
@@ -366,10 +371,9 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Border Guardian - Borders are only tracked on an edition level. Silver-bordered SLD cards and borderless prints won't behave correctly. (See also: "Border Color Matters", Tier 3)
 1. (P) Planequake - "Uncovered Cavern" plot booster still doesn't exist.
 1. Sword of Dungeons & Dragons - Dragon token is colorless, not gold. See "NonWUBRG Colors" in Tier 5.
-1. Mountain Mover - Cards stored "Underneath" Mountain Mover are put into exile instead.
-1. (P) (Uk) Anax and Cymede & Kynaios and Tiro - Was renamed from "and" to "&" for its MB2 reprint. Current implementation uses "and". Scryfall uses "&" for both now.
+1. (HTR) Mountain Mover - Cards stored "Underneath" Mountain Mover are put into exile instead.
 1. 1996 World Champion - Activated ability in library is implemented as an emblem created at the start of the game.
-1. War of the Spark - "from War of the Spark" is currently implemented with City in a Bottle logic, which reportedly could use some revision. Unclear if card is meant to look at exact printing or original printing. (See also: "Set Matters", Tier 2)
+1. (HTR) War of the Spark - "from War of the Spark" is currently implemented with City in a Bottle logic, which reportedly could use some revision. Unclear if card is meant to look at exact printing or original printing. (See also: "Set Matters", Tier 2)
 1. (Uk) The Battle of Dragon Brothers // Fate Reforged - Notes choices by card name similar to a draft choice.
 
 
@@ -436,7 +440,6 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) Fludge, Gunk Guardian
 1. (P) Flanking Licid
 1. (P) Hish of the Snake Cult
-1. (P) Indicate
 1. (P) Jeskai Baller
 1. (P) Jund 'Em Out
 1. (P) Lazotep Archway
@@ -449,9 +452,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) Penumbra Umbra
 1. (P) Rin and Seri, Inseparabler
 1. (P) Rule with an Even Hand
-1. (P) Stone Drake
 1. (P) Search Elemental
-1. (P) Value Town // Take a Trip to...
 1. (P) Wrath of Leknif
 1. (P) Wowzer, the Aspirational
 1. (Uk) Echoing Echo
@@ -495,6 +496,23 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) The Cobra King
 1. (Uk) Another Night in Vegas
 1. (Uk) First Stage of Magic Design
+1. (Uk) Moth Herb Elixir
+1. (Uk) Item Crate
+1. (Uk) Aetherflux Car
+1. (Uk) Char-Dog
+1. (Uk) Mijo, the Bull
+1. (Uk) Reflective Gate
+1. (Uk) Mana Max, Afterburner
+1. (Uk) Catch-Up Mechanic
+1. (Uk) The Good Time Sleuth
+1. (Uk) Kibo's Bananamobile
+1. (Uk) MagicConsecrated Sphinx
+1. (Uk) Establishing Shot
+1. (Uk) Would You Have Done the Same?
+1. (Uk) Where We're Going...
+1. (Uk) Peel Out
+1. (Uk) Davvol's Birthdaymobile
+1. (Uk) Fast // Furious
 1. Jester's Sombrero - May be able to do this with RemoveFromMatch?
 1. Gallery of Legends - (Attraction) Similar to Killer Cosplay?
 1. (P) Gunk Slug - Similar to Time Sidewalk and Bone Rattler?
@@ -518,18 +536,20 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) The Keeper of Kaldra - Companion effect can be written out manually, should work fine.
 1. (Uk) The Keeper of Four Scythes - Scythe tokens not defined in rules, but could just be scripted normally.
 1. (Uk) Hosting Season - Can ignore the date conditions since they'll never apply again.
-1. (Uk) The Bean - (Plane)
+1. (Uk) Year-End Review - Might be tricky to choose a card in different ways across three specific zones, but commander promotion is supported.
+1. (Uk) The Bean - (Plane) Altered for second printing. May be worth a variant print?
 1. (Uk) Black Lotus Lounge - (Plane)
 1. (Uk) City Hall - (Plane)
 1. (Uk) Shy Town - (Plane)
 1. (Uk) Sky Deck - (Plane)
-1. (Uk) The Windy City - (Plane)
+1. (Uk) The Windy City - (Plane) Significantly altered for second printing. May be worth a variant print?
 1. (Uk) Bicycle Rack - (Plane)
 1. (Uk) Event Horizon - (Plane)
 1. (Uk) The Food Court - (Plane)
 1. (Uk) Oteclán - (Plane)
 1. (Uk) Probability Flux - (Plane)
 1. (Uk) Tarnation - (Plane)
+1. (Uk) That's Enough Slices - (Phenomenon) Or rather, "Phenome-nom". Could potentially add support for "flavor type-lines". Functionally it's fine.
 
 
 
@@ -589,7 +609,6 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Socketed Sprocketer - Already have diceroll storage from Centaur of Attention, just need uninstall as a cost and the diceroll changes for Monitor Monitor
 1. Spike, Tournament Grinder - Wishes for banned cards.
 1. Squirrel-Powered Scheme - +2 to all dice rolls. Might be possible with current replacement effects?
-1. Standard Procedure - "currently legal in Standard"
 1. Far Out - Makes Modal Choices into "Choose one or more". Maybe just a replacement effect on Charm?
 1. Animate Object - Effect doesn't really care what the object is. Could just be a token. Might be fun to have a selection of images of random household items to represent the token. (But also Stickers)
 1. Pie-Eating Contest - Can't physically eat food to pay the X cost, but can still sacrifice food tokens.
@@ -661,6 +680,9 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Zimone's Homework - Similar to prime matters, but Fibonacci, lazy caterer's sequence, and square numbers matter instead.
 1. (Uk) The Archenemy's Charm - Set scheme in motion in non-archenemy game.
 1. (P) Second City - "Spend this mana only to cast your second spell in a turn."
+1. (Uk) Htbr, Racetrack Referee - Can't cast spells using alternative costs. Might be doable through CantBeCast.
+1. (Uk) Gomif, Fast Racer - Allow increasing speed beyond 4.
+1. (Uk) Ghirapur Grand Prix - (Plane) "All players start their engines!" as a keyword action.
 
 
 #### Unique but Simple Keywords
@@ -691,6 +713,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) The Miniaturizer - "Soospect", granting First Strike and can't block. Designation never checked.
 1. (Uk) Urza's Hot Dog Stand - Food Crew
 1. (Uk) The Judge of Height - "Height", which is toughness plus mana value.
+1. (Uk) Sue, Everlasting Dinosaur - "Fossilize", Unearth-like effect with a type change and finality counter.
 
 ##### Mono-Eminence Cycle
 (Can probably be tested for with existing tools.)
@@ -706,13 +729,13 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) Friarball - Coststorm keyword, count different mana values among spells and lands this turn.
 1. (Uk) Arcbound Mamba - Poison Modular, +1/+1 counters placed on players by it become poison counters.
 1. (Uk) Memnarchitect - Affinity for artifact creatures that weren't originally artifact creatures. Check changed types?
-1. (Uk) Sojourner's Enforcermite - Affinity for Affinity. Also Affinitycycling.
 1. (Uk) Shadowmoor Draw Spell - Untap Convoke. 
 1. (Uk) Farseeing Flockmate - Flying backup, variant of backup that gives flying counters.
 1. (Uk) Azra Matchthrower - Battlebond, soulbond except it pairs with Battles.
 1. (Uk) Merfolk Surveyor - Explore-clash, clash but also effects of explore using revealed cards.
 1. (Uk) Groaaaaag, Hungry Monster - Commander Suspend, Suspend from command zone with commander tax applied
 1. (Uk) The Companion of the Wilds - Old Companion (Also Set Matters and Playtest Cards matter, Tier 2).
+1. (Uk) The Multifaceted Phyrexian - Fixed commander ninjutsu.
 
 ##### Commander Enchantment
 (Enchant commander, but remains attached in all face up zones. Animate Dead seems like precedent.)
@@ -737,6 +760,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Rod of Spanking
 1. Impounding Lot-Bot
 1. The Majestic Duo
+1. (Uk) Game Knights Live - (Plane)
 1. (See also: Magic Word, Tier 3)
 
 #### Compliments, Insults, Apologies
@@ -760,6 +784,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 (Similar to noting things, but not just card IDs)
 1. (P) Champion of the Hareish - "Buddy List", noting creature types.
 1. (Uk) The Keeper of Favorite Cards - "Favorites List", noting card names.
+1. (Uk) Retto, Family Racer - "Family" - noting card names secretly. Also dialog as payment.
 
 #### Panglacial Worm-likes
 1. Infernal Spawn of Infernal Spawn of Evil - (Also dialog as payment)
@@ -782,6 +807,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. Last-Minute Chopping
 1. (P) All-Star Kicker - Via "Pass the Ball". Also Assist Kicker.
 1. (Uk) Trash Panda - Also "Opponent dredge".
+1. (Uk) X, Mystery Racer
 
 #### Other Un-Games
 (It would be fun to include concurrent games running in other tabs. Aside from that, seeing only the current game misses the spirit of the card but technically works fine, and these would otherwise be in Tier 6 or 7.)
@@ -792,7 +818,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 #### Turn Over Card
 (Transform if it's a DFC, becomes a 2/2 if it's a normal card, splits up melded cards...)
 1. Very Cryptic Command D - Also put card in controller's hand
-1. Optimus Prime, Inspiring Leader
+1. (HTR) Optimus Prime, Inspiring Leader
 
 #### Un-Cards
 (Looks for Silver Bordered or Acorn cards, but not playtest or Heroes cards. This category probably needs to be defined anyway.)
@@ -807,27 +833,36 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Stika, Playtestress
 1. (Uk) The Unknown Wizard
 1. (Uk) Fear of the Unknown
+1. (Uk) Rinta, Cousin of Sitka
+1. (Uk) The Mystery Raceway - Also event outcome matters.
 1. (See Also: The Companion of the Wilds, Tier 3)
 
 #### Set Matters
 (The wording of these often varies and it's sometimes unclear how reprints should be treated. Tempted to throw them all in tier 4.)
-1. Heroes of Kamigawa - "Name printed in a Kamigawa expansion". Maybe a variation on Apocalypse Chime's set filter, to include reprints? Also booster pack, but of a specific type. May also need future-proofing against new Kamigawa sets.
-1. Keeper of the Secret Lair - Another set filter like above, but matching the set of the current print.
+1. (HTR) Heroes of Kamigawa - "Name printed in a Kamigawa expansion". Maybe a variation on Apocalypse Chime's set filter, to include reprints? Also booster pack, but of a specific type. May also need future-proofing against new Kamigawa sets.
+1. (HTR) Keeper of the Secret Lair - Another set filter like above, but matching the set of the current print.
 1. (Uk) Across the Multiverse - Only includes the main set, no bonus sheets.
 1. (Uk) Must Be Knights - Specifically printings from Enchanting Tales (WOT).
 1. (See also: War of the Spark, Tier 0)
 1. (See also: "Apocalypse Chime" and "City in a Bottle", Black Border)
 1. (See also: "City in a Bottle Effect", Tier 1)
 
+#### Legality Matters
+1. Standard Procedure - "currently legal in Standard"
+1. (Uk) The Zabulous Cosplayer
+1. (Uk) The Pro Tour - (Plane) "Differently named Standard-legal cards".
+1. (See also, "The Wheeling Runner", tier 2)
+1. (See also, "The Mox Painter", tier 5)
+
 #### Extra Zones
 1. (P) Whammy Burn - Whammy deck.
-1. Myntasha, Honored One - Booster pile, Booster cascade, Open a Booster as a cost.
+1. (HTR) Myntasha, Honored One - Booster pile, Booster cascade, Open a Booster as a cost.
 1. (Uk) Royal Booster - (Phenomenon) Booster deck. Like booster pile but shared?
 
 #### Partner Variant
 (Needs some fleshing out of the Partner conformity checks and deckbuilder logic)
-1. Sol, Advocate Eternal - Partners with any creature.
-1. Wizard from Beyond - Background that partners with any nonlegendary creature.
+1. (HTR) Sol, Advocate Eternal - Partners with any creature.
+1. (HTR) Wizard from Beyond - Background that partners with any nonlegendary creature.
 1. (Uk) Barce, Friend Finder - Partner with any legendary creature with 0-1 colors in color identity.
 1. (Uk) The Knight of Land Drops - Partner with any legendary knight.
 1. (P) Mothers Yamazaki - Might mostly work if just written as "Partners with Mothers Yamazaki", though will need a rule bend to allow 2 copies in singleton formats.
@@ -846,7 +881,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) The Milling Runner
 1. (Uk) The Bus Runner
 1. (Uk) The Gunky Runner - Also beginning of first upkeep trigger. (See also: "Fludge, Gunk Guardian", tier 1)
-1. (Uk) The Wheeling Runner - Also a Vintage-legal filter on random card creation.
+1. (Uk) The Wheeling Runner - Also a Vintage-legal filter on random card creation. (See also: Legality Matters, tier 2)
 1. (Uk) The Highland Runner - Also beginning of first upkeep trigger.
 1. (Uk) The Bear Force Pilot Runner - Apparently this is an errata on an existing Unknown Event card?
 
@@ -859,7 +894,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (P) Yawgmoth's Day Planner - Mana produced by abilities that caused you to lose life.
 
 #### Unknown Event Team
-(During the Philadelphia 2023 Unknown Event, players were split into two teams. These cards changed behavior based on which team you were on. Could be imitated by having the player pick a team once then retain that for all cards.)
+(During the Philadelphia 2023 Unknown Event, players were split into two teams. These cards changed behavior based on which team you were on. Could be imitated by having the player pick a team once then retain that for all cards.) (They did it again in 2025.)
 1. (Uk) Unclaimed Cat
 1. (Uk) Unclaimed Bird
 1. (Uk) Unclaimed Blessing
@@ -867,6 +902,16 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Unclaimed Battle Axe
 1. (Uk) Furnace Oriflamme
 1. (Uk) Unclaimed Tanadon
+1. (Uk) Team Perseverance
+1. (Uk) Team Acceleration
+1. (Uk) Team Mage
+1. (Uk) Draw Team Lines
+1. (Uk) Now THIS Is Aether Racing
+
+##### Event Team Restriction
+(Can't be used by certain Unknown Event teams, but that doesn't matter outside of such an event.)
+1. (Uk) Winter's Demonmech
+1. (Uk) Chandra's Dragonmech
 
 #### Pledge Mechanic
 1. (Uk) Guildmark
@@ -913,7 +958,6 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 
 1. The Ultimate Nightmare of Wizards of the Coast® Customer Service - Y and Z costs. Comet Storm is functionally the same 99% of the time, but why implement this at all if you're not accounting for the other 1%?
 1. Collector Protector - Giving away a card. Could work similar to Ante. Only really meaningful in limited and adventure-like formats.
-1. Rocket-Powered Turbo Slug - Essentially a Pact, but as a keyword and the cost can be paid any time on the next turn. Unclear how this interacts with cost adjustments. FAQ also adamant that Super haste is not a form of Haste.
 1. Gleemax - Control all targets.
 1. Magic Word - Choose arbitrary word, whisper it as cost. Could make it another zero cost but loses spirit of card.
 1. The Grand Calcutron - Hands are all public, ordered, have to be played in order, and cards added to hand are put at a position chosen by the player.
@@ -970,6 +1014,9 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (Uk) Oozeavite - Keyword counters that also grant +1/+1
 1. (Uk) The Cosplayzer - Changes first letter of name (or adds letter onto beginning of name?). Also, "The first time each turn an ability of this creature is activated or triggered"
 1. (Uk) Seventh Stage of Magic Design - Can get most of the way there with existing spell, ability, and mana doublers, but mana abilities with side effects like Chromatic Sphere might be a leap.
+1. (Uk) Jiffy, Vehicle Repairer - Prevents Jump-start from exiling cards cast through it. Unsure if there's comparable precedent for suppressing a specific replacement effect.
+1. (Uk) Just a Li'l Guy - Preeminent stat modifier.
+1. (Uk) The Command Zone - (Plane) Unlike "Shedding Snake" (see above), explicitly resets the number of times a commander has been cast from the command zone.
 
 
 
@@ -981,6 +1028,11 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (P) (Uk) The Colossal Dreadmaw - Specifically as Colossal Dreadmaw.
 1. (Uk) Elonc, Perfect Clone - As a copy of your commander. 
 1. (Uk) Fourth Stage of Magic Design - Same as Richard Garfield but only once per turn. Unclear if they share a list of chosen cards.
+
+#### Super Haste
+(Essentially a Pact, but as a keyword and the cost can be paid any time on the next turn. Unclear how this interacts with cost adjustments. FAQ also adamant that Super haste is not a form of Haste.)
+1. Rocket-Powered Turbo Slug
+1. (Uk) Need for Speed (Not the Odyssey One)
 
 #### Text Boxes
 (Usually just refers to all the abilities and keywords, and Exchange of Words does this in black border. But it has different rulings in Un-Games, where flavor text and watermarks also matter.)
@@ -1048,6 +1100,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 #### Arbitrary Names
 1. (P) A Girl and Her Dogs - Name the tokens anything you want.
 1. (Uk) Your Favorite Character - Name of a Magic character. Probably best adapted as picking any string for the name, unless Vorthos (Tier 5) gets added. Rest of it seems possible to script, though complicated.
+1. (Uk) ______ - Perpetual name change built from two chosen types and the player's name. Also no name by default. Also name conflict (lack-of-name conflict??) with _____.
 
 #### Rulebreaker
 (If this is your commander, loosens color identity or deck building restrictions.)
@@ -1117,8 +1170,8 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Super Secret Tech - Premium
 1. Abstract Iguanart - First letter of artist's name
 1. Park Map - Art
-1. Collectigull // Only the Best - Booster Fun
-1. Treizeci, Sun of Serra - Retro Frame
+1. (HTR) Collectigull // Only the Best - Booster Fun
+1. (HTR) Treizeci, Sun of Serra - Retro Frame
 1. Stet, Draconic Proofreader - First letter of card name, first letter of player's name, and can also delete letters from either.
 1. Topdeck the Halls - Premium, promos, alternate frames, and the vaguely defined "alternate art".
 1. (P) Lutri, Pauper Otter - Color of expansion symbol. Not necessarily synonymous with rarity if counting playtest cards...
@@ -1194,6 +1247,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Angelic Harold - (Also Stickers)
 1. Chea, Friend to Maybe Too Many
 1. (Uk) The Water Maro
+1. (Uk) Chic // Ago
 
 ##### Text Box Text Matters
 1. Tainted Monkey
@@ -1247,7 +1301,6 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Trigger Happy - Trigger an ability. Sounds possible on paper, and rulings cover a lot of edge cases. May just have to try it and see if it breaks.
 1. Icing Manipulator - +1/+1 counters are also food tokens. Not even sure how the UI for this would even work. Summon in food tokens to represent them, then add or remove them in lockstep with the counters B.O.B. style?
 1. Log Flume - (Attraction) Creatures in a log together can't be blocked unless they're all blocked, and spells that target one of them target all of them.
-1. (P) Stack of Paperwork - Combat damage uses the stack.
 1. (P) Animate Spell - Enchants a spell on the stack, turns it into a creature.
 1. (P) Queue of Beetles - Turns Stack into a FIFO queue.
 1. (P) Seasoned Weaponsmith - Creature can be attacked directly
@@ -1255,7 +1308,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (P) Soulmates - "Enchant two creatures"
 1. (P) Louvaq, the Aberrant - Different, more complicated definition of "Modified" in its reminder text. Unclear if this should be overwritten by game rules. If so, would fall into Tier 1.
 1. (P) Pithing Spyglass - Remove ability words and their corresponding abilities. Could possibly search for them in a trigger or ability description?
-1. Elusen, the Giving - "Whenever a player donates a permanent to another player". Whenever a spell or ability they control would give a permanent they control to another player?
+1. (HTR) Elusen, the Giving - "Whenever a player donates a permanent to another player". Whenever a spell or ability they control would give a permanent they control to another player?
 1. (P) Brigid, Who's Seen Some Stuff - Unsure if granting a keyword that grants keywords creates a dependency or layering issue. Also Nimble keyword.
 1. (Uk) Chancellor of the Mulligan - Mulligan as an action mid-game. Unclear if this should be affected by format's mulligan rules, or its interaction with Serum Powder.
 1. (Uk) The Beleaguered Boxer - Would need special handling in the deck editor, turning a constructed deck into sealed, preventing future editing, then modifying it from in game. Complicated but not impossible.
@@ -1304,6 +1357,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Common Courtesy - Remembering to ask permission. Possibly implement "Asking" by clicking on Common Courtesy between casting and passing priority?
 1. (Uk) The Trivia Mastermind
 1. (Uk) The Actualizer
+1. (Uk) The Fact Checker - Also unclear scope for "If you would guess a card, instead just choose the outcome you want."
 
 #### Attack Active Player
 1. Party Crasher - Attacks during opponent's combat phase.
@@ -1312,6 +1366,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 #### In Multiple Zones at Once
 1. Yet Another Aether Vortex
 1. Masterful Ninja
+1. (P) All-You-Can-Eat Buffet - "The top card of your library is a Food token. It's still a card". The "card" part of the card isn't on the battlefield. Apparently meaning this is in two zones at once, with two separate sets of characteristics at once?
 
 #### Time
 (Can use the system clock, but the question is which player's clock to use when online)
@@ -1350,6 +1405,11 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (P) Five Kids in a Trenchcoat - Counts as five creatures when counting creatures.
 1. (Uk) The Multiplayer Nitpickers - Effects that count players see an extra one.
 
+#### Combat damage uses the stack.
+(Probably would first need support as a game rule.)
+1. (P) Stack of Paperwork
+1. (Uk) Rafi, Retro Racer - Also enables mana burn.
+
 ### Tier 5
 **Theoretically possible to do digitally, but in practice there is no good way to do these in Forge**
 
@@ -1359,6 +1419,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (Uk) Hero's Uncle - Tutors legendary team up cards. List is short enough to hard code but having to maintain it would not be ideal.
 1. (Uk) Minnea, Planar Tourist - Choose a plane, affects cards from chosen plane. Tagger has planes for artwork and character origins. That might cover enough?
 1. (Uk) Command From The Shadows - Conspiracy that keeps commanders hidden until first played. Problem is we show commanders in the lobby before the game even starts. Could be its own separate game mode.
+1. (Uk) The Mox Painter - Tournament legal moxen. Reminder text gives a fixed list, but not future proof. Also depends on a card in this tier (See: "Mox Lotus").
 
 #### Noninteger Numbers
 1. Bosom Buddy
@@ -1399,6 +1460,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Very Cryptic Command F
 1. Truss, Chief Engineer
 1. (Uk) You, Magic Playtester
+1. (Uk) You, Iterative Playtester
 
 #### Count Lines of Text
 (Scryfall doesn't seem to carry this info.)
@@ -1430,6 +1492,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Bar Entry - Head above the bar in Bar Entry's art.
 1. Jermane, Pride of the Circus - Four or more legs.
 1. Assembled Ensemble - "artifact creature in its art"; could possibly cross together a bunch of other tags for artificial creature types.
+1. (Uk) Unstickerify - The card that a playtest card is stickered onto. Might also consider Unfinity stickers?
 
 #### Hat Wearing
 (Tagger's "Hat" tag doesn't exactly fit this. Per ruling: "The creature that the card represents must be wearing a hat to have menace. A background character or a scale bird wearing a hat wouldn’t count." Could ignore that caveat and have it fit for the majority of cases though.)
@@ -1454,13 +1517,14 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Trivia Contest - (Attraction)
 
 #### Unknown Event Scoring
-(At the Philadelphia 2023 Unknown Event, players were split into two teams. These cards, when played, scored points for your team. The whole event would have to be recreated for these to be relevant.)
+(At the Philadelphia 2023 Unknown Event, players were split into two teams. These cards, when played, scored points for your team. The whole event would have to be recreated for these to be relevant.) (They did more of this in 2025, too.)
 1. (Uk) Good Knight
 1. (Uk) Point to the Scoreboard
 1. (Uk) Bad Knight
 1. (Uk) Join the Winning Team
 1. (Uk) Snapsail Rider - Affects point value for the surrounding match
 1. (Uk) Take the High Ground
+1. (Uk) Underdog Racer - Could be adapted per reminder text, but kinda loses the point of the card.
 
 #### Unknown Event Meta-game Planes
 (At the Minneapolis 2023 Unknown Event, Planechase-like planes were in effect across all games in the event. Some of these could be implemented as normal Planechase cards, but the ones here would not translate well.) (These currently aren't on Scryfall)
@@ -1471,7 +1535,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 
 #### Universes Beyond Setting
 (Think tagger tags could support this)
-1. Byode, Inverse Sun
+1. (HTR) Byode, Inverse Sun
 1. (Uk) Multiversal High Council - (Plane) Number of unique universes
 
 
@@ -1493,11 +1557,12 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Phone a Friend - Could just be randomly chosen and/or let the opponent choose?
 1. Yule Ooze - Could change the cost from eating food to sacrificing a Food to keep the spirit of the card, but that is a rules change.
 1. Fluttershy - Stare down could be implemented as a designation. But even so, "creature with a tail" would make this at best a Tier 5.
-1. The Secret Lair - Can't implement accurately without knowing the secret word.
+1. (HTR) The Secret Lair - Can't implement accurately without knowing the secret word.
 1. Autograph Book - Collect signatures from opponents? Adventure enemies? (Also Legacy, Tier 3.)
 1. (Uk) The Clever Magician - Proposing a rule. Could cover a lot of ground functionally by just opening a text editor and letting them write their rule as a card script, to apply through an effect. UX for that implementation would be a lost cause though, and the AI would never be able to evaluate it.
 1. (Uk) At Least It's a Dry Heat - Even without the geolocation needed to determine "sources on the east coast", tracking the causality of damage events through numbers would be Tier 4 at best.
 1. (Uk) Drive to Work - Sharing fun facts about cards.
+1. (Uk) Sorin's Remastered Manor - (Plane) Would need some combination of tags and types to form a criteria for "could be a horror movie monster".
 
 #### Dexterity; tossing cards at other cards
 1. Landfill
@@ -1542,7 +1607,6 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Blufferfish
 1. D00-DL, Caricaturist
 1. Photo Op - Due to restrictions on Twitter's API, this sadly can't go in Tier 5.
-1. (Uk) Windy City Elemental
 1. (Uk) Sharp Eraser
 
 #### Surrounding Room
@@ -1627,6 +1691,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Moniker Mage
 1. Granny's Payback
 1. Blurry Beeble
+1. (Uk) New Player's Journey - (Plane) (Also core set matters)
 
 #### Physical Hands Matter
 1. Deadhead
@@ -1641,6 +1706,10 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 #### Signatories Matter
 1. (Uk) The Collector
 1. (Uk) Mark Ritual
+
+#### Prior Event Attendance
+1. (Uk) Windy City Elemental
+1. (Uk) Windy City Aven
 
 #### People Outside the Game
 (Solutions involving ChatGPT are probably non-starters...)
