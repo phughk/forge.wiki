@@ -11,7 +11,10 @@
 * **Android Installation Guide**
   * Quick Guide for installing Android Snapshots: <br />
 
-https://github.com/user-attachments/assets/970a1e3b-b2c9-46ce-a9e5-345150f225fc
+
+https://github.com/user-attachments/assets/7a0c7bb8-7cf9-4800-8091-bcc30ff2f4d8
+
+
 
 * **Releases**;
   * READ THESE NOTES BEFORE DOWNLOADING RELEASES: 
