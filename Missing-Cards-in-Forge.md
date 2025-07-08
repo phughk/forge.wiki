@@ -1,14 +1,14 @@
 ## Missing tournament legal cards
 
-Total number of unique cards in Forge (as of the release of Tarkir Dragonstorm): 29,850
+Total number of unique cards in Forge (as of the release of Final Fantasy): 30,331
 **For the latest updates during spoiler season** check out the "Projects" tab on Github for information which cards have been added. It takes some time to implement cards, and WotC doesn't send us spoilers ahead of time, so we barely have any time to implement new cards. Please be patient, and don't ask when cards will be ready. 
 
 | Format  | Total Cards  | Missing Cards | % Completed |
 | --------------- | --------------- | --------------- | --------------- |
-| Standard | 3,529 | 0 | 100 % |
-| Modern |  20,028  | 0 | 100 % |
-| Historic (including Alchemy cards) | 12,289 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 28,551 | 47 | 99.8 % |
+| Standard | 4,088 | 0 | 100 % |
+| Modern |  20,584  | 0 | 100 % |
+| Historic (including Alchemy cards) | 12,921 | 0 | 100 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 29,185 | 47 | 99.8 % |
 
 
 ### Stickers [46 Cards]
