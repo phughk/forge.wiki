@@ -8,7 +8,7 @@ Total number of unique cards in Forge (as of the release of Final Fantasy): 30,3
 | Standard | 4,088 | 0 | 100 % |
 | Modern |  20,584  | 0 | 100 % |
 | Historic (including Alchemy cards) | 12,921 | 0 | 100 % |
-| Vintage/Legacy/Commander (including banned & restricted cards)| 29,185 | 47 | 99.8 % |
+| Vintage/Legacy/Commander (including banned & restricted cards)| 29,185 | 46 | 99.8 % |
 
 
 ### Stickers [46 Cards]
