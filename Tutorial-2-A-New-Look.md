@@ -2,9 +2,9 @@
 
 Okay, you've got a new plane, now let's make that plane our own. This tutorial is going to teach you how to make a very basic map and get it into the game in your plane. This is a much lengthier tutorial, so we are going to split it up into parts.
 
-Part 1: Setting up Tiled
-Part 2: Building a basic map
-Part 3: Adding the map to your plane
+[Part 1: Setting up Tiled](https://github.com/Card-Forge/forge/wiki/Tutorial-2-A-New-Look#part-1-setting-up-tiled)
+[part 2: Building a Basic Map](https://github.com/Card-Forge/forge/wiki/Tutorial-2-A-New-Look#part-1-setting-up-tiled)
+[part 3: Adding the Map to your Plane](https://github.com/Card-Forge/forge/wiki/Tutorial-2-A-New-Look#part-1-setting-up-tiled)
 Part 4: Put it to the test!
 
 ### Part 1: Setting up Tiled
@@ -19,7 +19,7 @@ Voila! That is the minimum work necessary to prepare your project for adding, or
 
 
 
-### Part 2: Building a basic Map
+### Part 2: Building a Basic Map
 
 Alright, so you've got your fancy project, and while this gray screen with a view of multiple folders on the left is cool and all. We know you really came here because you wanted to actually _make a new map_. (Well, technically, you may want to just slightly modify an existing map. But to have it unique to your plane, it will still be effectively a new map in the eyes of IntelliJ.) So let's get to it, let's make a very basic map for Forge. Step one, click the fancy, tempting, "New Map..." button I know you've been staring at. (And possibly already clicked, then came back here to see what you need to do on that next window.) This will bring up a new dialog box, with a bunch of options. 
 
@@ -51,4 +51,4 @@ Alright, we got some gold on our map, but that's a bit boring. let's spice it up
 
 Alright, we got a map, we got a reward, and we got an enemy to protect that reward. All good, except, Forge has no idea where to spawn a player who enters the map, and no idea where the exit to the map is. So, go and drag an "entry_up.tx" object to the little entrance of our sandbar, and resize it so that the arrow takes up the majority of the entry space. Congratulations, your map is made, don't forget to **_SAVE_**.
 
-### Part 3: Adding the map to your plane
+### Part 3: Adding the Map to your Plane
