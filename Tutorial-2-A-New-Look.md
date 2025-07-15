@@ -1,4 +1,4 @@
-## Tutorial 2: A New Look
+## Tutorial 2: A New Look  (Creating your first map)
 
 Okay, you've got a new plane, now let's make that plane our own. This tutorial is going to teach you how to make a very basic map and get it into the game in your plane. This is a much lengthier tutorial, so we are going to split it up into parts.
 
