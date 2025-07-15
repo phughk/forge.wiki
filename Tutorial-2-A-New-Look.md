@@ -8,7 +8,7 @@ Okay, you've got a new plane, now let's make that plane our own. This tutorial i
 
 3. [Part 3: Adding the Map to your Plane](https://github.com/Card-Forge/forge/wiki/Tutorial-2-A-New-Look#part-3-adding-the-map-to-your-plane)
 
-4. Part 4: Put it to the test!
+4. [Part 4: Put it to the Test!](https://github.com/Card-Forge/forge/wiki/Tutorial-2-A-New-Look#part-4-put-it-to-the-test)
 
 ### Part 1: Setting up Tiled
 
