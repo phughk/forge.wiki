@@ -21,4 +21,6 @@ The following pages on this Wiki contain some basic tutorials on various facets 
 
 [Tutorial 1, Create your First Plane](https://github.com/Card-Forge/forge/wiki/Tutorial-1-Create-your-First-Plane)
 
+[Tutorial 2, A New Look (creating your first map.)](https://github.com/Card-Forge/forge/wiki/Tutorial-2-A-New-Look)
+
 UNDER CONSTRUCTION, STAY TUNED
