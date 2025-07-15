@@ -19,4 +19,6 @@ The following additional tools can also be very useful, or even mandatory, to ha
 
 The following pages on this Wiki contain some basic tutorials on various facets of modding Adventure mode, to help get you started.
 
+[Tutorial 1, Create your First Plane](https://github.com/Card-Forge/forge/wiki/Tutorial-1-Create-your-First-Plane)
+
 UNDER CONSTRUCTION, STAY TUNED
