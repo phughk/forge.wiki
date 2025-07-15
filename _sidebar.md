@@ -24,6 +24,10 @@
     - [Configure Planes](Configure-Planes)
     - [Configure Starting Sets](Configure-Sets)
 
+  - Tutorials
+    - [Tutorial 1, Create your first Plane](https://github.com/Card-Forge/forge/wiki/Tutorial-1-Create-your-First-Plane)
+
+
 - [Card Scripting API](Card-scripting-API)
   - [Ability effects](AbilityFactory)
   - [Triggers](Triggers)
