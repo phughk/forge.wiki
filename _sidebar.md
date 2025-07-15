@@ -16,7 +16,7 @@
       - [Equipments and Items](Equipments-and-Items)
       - [Keyboard Shortcuts](Keyboard-Shortcuts)
 
-  - Modding and Development
+  - [Modding and Development](https://github.com/Card-Forge/forge/wiki/Modding-and-Development)
 
     - [Create Enemies](Create-Enemies)
     - [Create Rewards](Create-Rewards)
