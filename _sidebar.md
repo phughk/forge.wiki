@@ -27,6 +27,7 @@
   - Tutorials
     - [Tutorial 1, Create your first Plane](https://github.com/Card-Forge/forge/wiki/Tutorial-1-Create-your-First-Plane)
     - [Tutorial 2, A New Look (creating your first map.)](https://github.com/Card-Forge/forge/wiki/Tutorial-2-A-New-Look)
+    - [Tutorial 3, Configuration (Configuring your Plane)](https://github.com/Card-Forge/forge/wiki/Tutorial-3-Configuration)
 
 
 - [Card Scripting API](Card-scripting-API)
