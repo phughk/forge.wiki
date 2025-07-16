@@ -154,3 +154,68 @@ Now, since we want to play our new map, we still need to make sure it spawns in 
 ### Part 4: Put it to the test!
 
 Alright, time for the fun part. If you've come this far, everything is ready to go. Tell IntelliJ to fire up Forge, go into Adventure mode. If you hadn't previously, set your plane to your custom plane, (and restart Forge in that case.) You'll still have the tutorial quest prompts and spawn to work through. But when done, when you leave the portal, things will immediately be visibly different. If you don't see a dungeon right away, bring up the Map, track down your dungeon icon in the Wastes biome, and walk on over. (You may need to avoid a few spawns along the way.) Enter, and, assuming you following perfectly, you'll show up in your new map. If you have questions or run into any problems, reach out to me (shenshinoman) on the Forge discord and I will be happy to help.
+
+After you've done that, you may notice the entire world is devoid of any map except the overworld, the spawn to the old man, and the map you just built. While this is nice for testing a new map, we should probably add a city back in, that way we actually have a place to heal up and test other changes to the plane. To make life really easy, we are just going to add a basic town back to the "Wastes". Navigate to ``...\YourIntelliJProjectFolder\forge-gui\res\adventure\common\world' and open up the "points_of_interest.json" file. Towards the bottom we will find the code block for "Waste Town Generic", select it, and copy it into the "points_of_interest.json" inside your plane's 'world' directory. So, if you've followed along precisely, your "points_of_interest.json" should look like this.
+
+```
+[
+	{
+		"name": "Test",
+		"displayName": "Fanciest Beach",
+		"type": "dungeon",
+		"count": 30,
+		"spriteAtlas": "../common/maps/tileset/buildings.atlas",
+		"sprite": "Aerie",
+		"map": "../Test/maps/map/beach/test.tmx",
+		"radiusFactor": 0.8,
+		"questTags": [
+			"Hostile",
+			"Nest",
+			"Dungeon",
+			"Sidequest"
+		]
+	},
+	{
+		"name": "Spawn",
+		"displayName": "Secluded Encampment",
+		"type": "town",
+		"count": 1,
+		"spriteAtlas": "../common/maps/tileset/buildings.atlas",
+		"sprite": "Spawn",
+		"map": "../common/maps/map/main_story/spawn.tmx",
+		"questTags": [
+			"Story",
+			"Spawn",
+			"BiomeColorless"
+		]
+	},
+	{
+		"name": "Waste Town Generic",
+		"type": "town",
+		"count": 30,
+		"spriteAtlas": "../common/maps/tileset/buildings.atlas",
+		"sprite": "WasteTown",
+		"map": "../common/maps/map/towns/waste_town_generic.tmx",
+		"radiusFactor": 0.8,
+		"questTags": [
+			"Town",
+			"TownGeneric",
+			"BiomeColorless",
+			"Sidequest",
+			"QuestSource"
+		]
+	}
+]
+```
+
+Now we need to go and tell the game to actually spawn this town. Inside your plane's "world\biomes" directory, open back up the "colorless.json" file, and add "Waste Town Generic" to the `"pointsOfInterest"` array. If you followed along, that array should now look like this.
+
+```
+pointsOfInterest": [
+		"Spawn",
+		"Test",
+		"Waste Town Generic"
+	],
+```
+
+Now if you open up your plane, you have a bunch of dungeons and a bunch of towns. Congratulations, you have completed this tutorial. Pat yourself on the back, cus it was a long one. (Also, don't forget to save if your system doesn't auto-save.)
