@@ -1,8 +1,8 @@
 # Creating a custom set
 
-This is a tutorial to start creating your own custom set, or implementing an existing one. We'll take you step by step into implementing a few cards from [MSEM Champions](https://msem-instigator.herokuapp.com/set/MPS_MSE). It is a very basic guide to help you get started.
+This is a tutorial to start creating your own custom set, or implementing an existing one. We'll take you step by step into implementing a few cards from [MSEM Champions](https://msem-instigator.herokuapp.com/set/MPS_MSE). This is a basic guide to help you get started.
 
-This tutorial is only for Windows (for now).
+**Note:** This tutorial is currently for **Windows only**.
 
 ## Where do the files go?
 
@@ -104,7 +104,7 @@ Each line is as follow: `CollectorNumber Rarity CardName @ArtistName`.
   > Note: While it generally doesn't matter what collector number you use, avoid using the collector number F followed by only digits (ie. `F001`) as it represents a "Funny" card inside a normal edition. (Think of Funny cards as Un- sets cards)
 * The rarity is a one letter representation. It can be L (Basic Land), C (Common), U (Uncommon), R (Rare), M (Mythic Rare), S (Special).
 * The card name is self-explanatory. It should match the name of the corresponding card rule. (More of that later)
-* The artist is optional, but it should be `@Artist Name` if present. We'll omit it in this guide.
+* The artist is optional, but it should be `@Artist Name` if present. We'll omit it in this tutorial.
 
 > Note: You can put the cards in the list even if they aren't scripted yet. Forge will skip over them.
 
@@ -135,7 +135,7 @@ Save your file, and let's move onto another step.
 As mentioned earlier, your custom card rules need to be located inside `%appdata%/Forge/custom/cards`. I recommend creating subfolders for each starting letter (`Forge/custom/cards/a`, `Forge/custom/cards/b`, etc.) to quickly find if a card has a duplicate name.
 
 Now, you might remember than Unearth was an existing MTG card so we do not need to create a custom card rule for it. Let's create a few others.
-> This guide will not teach you to script your cards, and they might not be perfect. Please check out [Creating a Custom Card](https://github.com/Card-Forge/forge/wiki/Creating-a-Custom-Card) if you want more info, or look at the existing cards to learn more complex scripting.
+> This tutorial will not teach you to script your cards, and they might not be perfect. Please check out [Creating a Custom Card](https://github.com/Card-Forge/forge/wiki/Creating-a-Custom-Card) if you want more info, or look at the existing cards to learn more complex scripting.
 
 Let's create the following files:
 
@@ -196,7 +196,7 @@ Oh no! If you play with Inked Summoner now, you will crash when summoning a toke
 The token scripts are located at `%appdata%/Forge/custom/tokens`.
 
 Let's add the new tokens we need to make Inked Summoner work!
-> Just like for card scripting, this guide will not teach you about scripting them.
+> Just like for card scripting, this tutorial will not teach you about scripting them.
 
 b_1_1_bird.flying.txt
 ```
