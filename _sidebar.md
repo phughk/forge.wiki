@@ -52,6 +52,7 @@
   - Music & Sounds
   - [Card Images](Card-Images)
   - [File Formats](File-Formats)
+  - [Creating your first custom set](Creating-a-custom-set)
 
 - [Missing Cards in Forge](Missing-Cards-in-Forge)
   - [Un‐cards, Playtest Cards, and Other Funny Cards](Un‐cards,-Playtest-Cards,-and-Other-Funny-Cards)
