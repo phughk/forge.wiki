@@ -77,7 +77,7 @@ The **[metadata]** section contains the information about your edition.
 * **Code** is an **unique** identifier for your edition.
 * **Name** is the name of your edition.
 * **Date** is the date the set was first released/created.
-* **Type** should be Custom as Forge go things differently, including but not limited to skipping the automatic download of the images.
+* **Type** should be Custom as Forge do things differently for them, including but not limited to skipping the automatic download of the images.
 
 ```
 [cards]
