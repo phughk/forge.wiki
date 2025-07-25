@@ -866,6 +866,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Barce, Friend Finder - Partner with any legendary creature with 0-1 colors in color identity.
 1. (Uk) The Knight of Land Drops - Partner with any legendary knight.
 1. (P) Mothers Yamazaki - Might mostly work if just written as "Partners with Mothers Yamazaki", though will need a rule bend to allow 2 copies in singleton formats.
+1. (HTR) Ormacar, Relic Wraith - Partners with a legendary noncreature artifact.
 
 ##### Spell Commander
 (From the Unknown Event in Barcelona, 2023. These are meant to use the ruling that mono-color legendaries all have Partner in Limited Commander events, which isn't currently implemented. Also they all have normalized name collisions.)
