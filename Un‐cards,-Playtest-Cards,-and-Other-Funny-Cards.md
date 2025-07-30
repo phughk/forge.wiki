@@ -415,11 +415,7 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 ### Tier 1
 **Either works within the rules, or could be scripted without engine changes.**
 
-1. Burning Cinder Fury of Crimson Chaos Fire
-1. Ricochet
-1. Free-Range Chicken
 1. Gerrymandering
-1. Team Spirit
 1. GO TO JAIL
 1. The Big Idea
 1. Krark's Other Thumb
@@ -513,6 +509,19 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Peel Out
 1. (Uk) Davvol's Birthdaymobile
 1. (Uk) Fast // Furious
+1. (Uk) Tarkir Omenpath
+1. (Uk) Dialogue Tree
+1. (Uk) Save Point
+1. (Uk) Red and Black Legac
+1. (Uk) The Herald of Numot
+1. (Uk) The River Warlock
+1. (Uk) The Mysterious Sphere
+1. (Uk) The Misty Stepper
+1. (Uk) Tarkiran Towelsbane
+1. (Uk) Stormscale Wurm
+1. (Uk) Tragda, the Burner
+1. (Uk) Color Pie
+1. (Uk) Brutal COmmand
 1. Jester's Sombrero - May be able to do this with RemoveFromMatch?
 1. Gallery of Legends - (Attraction) Similar to Killer Cosplay?
 1. (P) Gunk Slug - Similar to Time Sidewalk and Bone Rattler?
@@ -537,6 +546,8 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) The Keeper of Four Scythes - Scythe tokens not defined in rules, but could just be scripted normally.
 1. (Uk) Hosting Season - Can ignore the date conditions since they'll never apply again.
 1. (Uk) Year-End Review - Might be tricky to choose a card in different ways across three specific zones, but commander promotion is supported.
+1. (Uk) Higher Level Zone Monster - Three ETB replacements in one, but should all be possible?
+1. (Uk) Rideable Mantis - Unsure if you can use SaddledThisTurn in an xCount.
 1. (Uk) The Bean - (Plane) Altered for second printing. May be worth a variant print?
 1. (Uk) Black Lotus Lounge - (Plane)
 1. (Uk) City Hall - (Plane)
@@ -599,6 +610,10 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 ### Tier 2
 **Spiritually works within rules, new variations on existing features, and/or minor engine changes needed.**
 
+1. Burning Cinder Fury of Crimson Chaos Fire - Taps trigger needs a way to reference the tapping player that triggered it.
+1. Ricochet - Dice roll needs a "RememberLowestPlayer$" flag, plus one to make players reroll until ties are broken.
+1. Free-Range Chicken - Might be possible to use YouRolledThisTurn with a ResultSVar? Unsure of the exact syntax.
+1. Team Spirit - Defined player logic needs something like TargetedAndTeam.
 1. Psychic Network - Top cards of decks visible to all opponents. Maybe not by holding it against the player's head but revealing it would work fine.
 1. Get a Life - Exchange life with teammates. Unclear how this exchange works with more than 2 players on a team, but could probably dig that info up somewhere.
 1. Curse of the Fire Penguin - Enchantment that replaces typeline, stats, and textbox. Unsure if this is a different layer than normal.
@@ -606,12 +621,12 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. By Gnome Means - "Choose any kind of counter a printed card refers to"
 1. Rules Lawyer - Think there are a few complications to just skipping over SBA's, but seemed doable.
 1. Kindly Cognician - Text matters, but only the Oracle text, not the printed text like most Un-cards.
-1. Socketed Sprocketer - Already have diceroll storage from Centaur of Attention, just need uninstall as a cost and the diceroll changes for Monitor Monitor
+1. Socketed Sprocketer - Already have diceroll storage from Centaur of Attention; need uninstall as a cost and a Monitor Monitor-esque dice replacement that uses the uninstalled die as the replacement value.
 1. Spike, Tournament Grinder - Wishes for banned cards.
 1. Squirrel-Powered Scheme - +2 to all dice rolls. Might be possible with current replacement effects?
 1. Far Out - Makes Modal Choices into "Choose one or more". Maybe just a replacement effect on Charm?
 1. Animate Object - Effect doesn't really care what the object is. Could just be a token. Might be fun to have a selection of images of random household items to represent the token. (But also Stickers)
-1. Pie-Eating Contest - Can't physically eat food to pay the X cost, but can still sacrifice food tokens.
+1. Pie-Eating Contest - Can't physically eat food to pay the X-cost, but can still sacrifice food tokens.
 1. Tug of War - Start subgame with 3 chosen cards in battlefield.
 1. (P) Ral's Vanguard - Vanguard with "Requirement"
 1. (P) Enroll in the Coalition - Player is a Flagbearer.
@@ -672,7 +687,6 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) The Pleasant Taxer - Taxes searching a library.
 1. (Uk) The Karst, Enchanted - Different toughness and different card types while searching.
 1. (Uk) Genevieve, Conniving Dragon - Party die. X-Math for number of sides on a regular die roll?
-1. (Uk) That Which Was Compleated - Gaining poison counters as a cost.
 1. (Uk) Artist Alley - (Plane) Choose card with favorite art. Would have to work on the honor system. AI can pick randomly.
 1. (Uk) Quest Compleated Beast - Fear of Sleep Paralysis brought some "can't remove counters" support, but doesn't yet include players.
 1. (Uk) The Tokenator - Token's power and toughness is any combination that totals a certain value.
@@ -683,6 +697,10 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Htbr, Racetrack Referee - Can't cast spells using alternative costs. Might be doable through CantBeCast.
 1. (Uk) Gomif, Fast Racer - Allow increasing speed beyond 4.
 1. (Uk) Ghirapur Grand Prix - (Plane) "All players start their engines!" as a keyword action.
+1. (Uk) Yet Another Night in Vegas - Reset chosen charm modes.
+1. (Uk) You and Ooze Army? - Count creature types across all non-changelings. Similar to Embiggen?
+1. (Uk) New Magic Game Plus - Needs a way to leave itself in exile after restarting the game. (Currently can only ignore cards in one zone at a time.)
+1. (Uk) Out of Town - Unsure if there's an easy way to refer to the owner of an exiled card in a later trigger.
 
 
 #### Unique but Simple Keywords
@@ -714,6 +732,9 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Urza's Hot Dog Stand - Food Crew
 1. (Uk) The Judge of Height - "Height", which is toughness plus mana value.
 1. (Uk) Sue, Everlasting Dinosaur - "Fossilize", Unearth-like effect with a type change and finality counter.
+1. (Uk) The Vegetable Car - "Onionfect", generates food tokens instead of dealing damage.
+1. (Uk) Shen, Wish Granter - "Scatter the Dragonstorm Globes" keyword action is trivial except for the need to track it globally. Could use an emblem maybe?
+1. (Uk) You're Toast - "Manifest Bread", like Manifest Dread except the manifested card becomes a food and can't be turned face up.
 
 ##### Mono-Eminence Cycle
 (Can probably be tested for with existing tools.)
@@ -736,6 +757,20 @@ Cards prefixed with (P) are playtest cards. Cards prefixed with (Uk) were exclus
 1. (Uk) Groaaaaag, Hungry Monster - Commander Suspend, Suspend from command zone with commander tax applied
 1. (Uk) The Companion of the Wilds - Old Companion (Also Set Matters and Playtest Cards matter, Tier 2).
 1. (Uk) The Multifaceted Phyrexian - Fixed commander ninjutsu.
+1. (Uk) Reverse Ninja - "Ustujnin", like Ninjutsu but for blockers.
+
+#### Three-color Devotion.
+(Currently only supports two. These are also written as "Devotion to Abzan" instead of "Devotion to White, Black, and Green")
+1. (Uk) Devoted Abzan
+1. (Uk) Devoted Sultai
+1. (Uk) Devoted Temur
+1. (Uk) Devoted Jeskai
+1. (Uk) Devoted Mardu
+
+#### Unique but Simple Costs
+(Needs engine support since costs can't be custom-scripted, but the behavior for these should be straightforward.)
+1. (Uk) That Which Was Compleated - Gaining poison counters as a cost.
+1. (Uk) Chicago Loop - Reduce speed as an X-cost.
 
 ##### Commander Enchantment
 (Enchant commander, but remains attached in all face up zones. Animate Dead seems like precedent.)
@@ -1018,6 +1053,11 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (Uk) Jiffy, Vehicle Repairer - Prevents Jump-start from exiling cards cast through it. Unsure if there's comparable precedent for suppressing a specific replacement effect.
 1. (Uk) Just a Li'l Guy - Preeminent stat modifier.
 1. (Uk) The Command Zone - (Plane) Unlike "Shedding Snake" (see above), explicitly resets the number of times a commander has been cast from the command zone.
+1. (Uk) Twenty Lessons - Casts spell without paying mana cost, but specifies the value of X if the spell has an X-cost.
+1. (Uk) Vamping Vampire - ETB looks back at the number of counters on a card before it was cast from exile (i.e. LKI after two zone changes not one). Might be able to hack something with a cast trigger?
+1. (Uk) Blu, Mansion Prince - Create a token that's a copy of half of a randomly chosen room card.
+1. (Uk) Fear of Forgetting Names - Remove name from a permanent. 
+1. (Uk) Surprise, Nerd - Replace pump effects.
 
 
 
@@ -1087,6 +1127,8 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (Uk) Your Mana Rock - Cryptic Spires but an Artifact.
 1. (P) Convention Maro - Choose a trigger requirement and an X-math function. Also watermark matters, landscape matters, and artist matters.
 1. (Uk) The Fifth Alias - List of five other cards in your deck. Unclear what to do if you have multiple copies.
+1. (Uk) The Faction Dragon - "Choose a faction" meaning clan, guild, etc. Mana cost is the faction's mana colors. Also the chosen faction's watermark matters.
+1. (Uk) Your Favorite Missing Character - Any two colors, up to three creature types, an arbitrary name, and one of four listed abilities.
 1. (See Also: "Cryptic Spires", Black Border)
 1. (See Also: "The Prismatic Piper", "Faceless One", and "Clara Oswald", Black Border)
 
@@ -1102,6 +1144,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (P) A Girl and Her Dogs - Name the tokens anything you want.
 1. (Uk) Your Favorite Character - Name of a Magic character. Probably best adapted as picking any string for the name, unless Vorthos (Tier 5) gets added. Rest of it seems possible to script, though complicated.
 1. (Uk) ______ - Perpetual name change built from two chosen types and the player's name. Also no name by default. Also name conflict (lack-of-name conflict??) with _____.
+1. (Uk) Naming Screen - Arbitrary four-letter names for tokens.
 
 #### Rulebreaker
 (If this is your commander, loosens color identity or deck building restrictions.)
@@ -1111,6 +1154,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (Uk) Valko Indorian, Researcher
 1. (Uk) The Paradise Bird
 1. (Uk) The Covert Blue Mage
+1. (Uk) Mister Cheddar, Cheese Sliver - Exempts Slivers from singleton rules. Also "Ratmanship" keyword.
 
 #### Adjust validity for sacrifices
 1. (Uk) Slobad, Actually Just Fine - Make sacrifice creatures and artifacts interchangable.
@@ -1296,7 +1340,6 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Graveyard Busybody - "All graveyards are also your graveyards." (Also Flavor Text Matters)
 1. Over My Dead Bodies - Creatures in graveyards can attack as though they were on the battlefield.
 1. Mary O'Kill - Switching places with another card. Conveys all statuses, like an advanced Ninjutsu? Gets a dozen times more complicated when someone drops Conspiracy and names Killbot.
-1. Proper Laboratory Attire - Identify cards that allow or require die rolls.
 1. Split Screen - Multiple Libraries, choose which one each time you interact with one.
 1. Mobile Clone - Copying the physically visible characteristics and modifiers of a card and baking them into the copy.
 1. Trigger Happy - Trigger an ability. Sounds possible on paper, and rulings cover a lot of edge cases. May just have to try it and see if it breaks.
@@ -1315,6 +1358,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (Uk) The Beleaguered Boxer - Would need special handling in the deck editor, turning a constructed deck into sealed, preventing future editing, then modifying it from in game. Complicated but not impossible.
 1. (P) Terry Pin, Turboturtle - Unclear if this includes keywords like Equip, or just when those exact words are printed in the ability text.
 1. (Uk) The Zonian Brawler - "Bite" effects matter. (Also Rulebreaker, Tier 3)
+1. (Uk) The Game-Changing Host - "Anything that could have changed The Game-Changing Host on the turn it enters applies retroactively." Also game-changer matters.
 
 
 #### Rerolling Dice (using the stack)
@@ -1345,9 +1389,12 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Everythingamajig F
 
 #### Lookahead
+(Effects that classify cards, spells, or abilities based on what effects they could or would have upon resolution.)
 1. Ambiguity - Reacts to counterspells or permanents that would enter with counters.
+1. Proper Laboratory Attire - Identify cards that allow or require die rolls.
 1. Mishra's Toy Workshop - Generates mana for token-creating abilities.
 1. (Uk) The Countering Runner - Discounts spells that would counter things. (Also "Psychic Damage") (Also "Ready to Run", Tier 2)
+1. (Uk) The Brewing Chef - "card that creates a token".
 
 #### Memory
 (The AI for "accidentally" forgetting certain bits of info is a bit weird conceptually but not impossible)
@@ -1378,9 +1425,10 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Some Disassembly Required - "If it's December", also distributing keyword abilities.
 1. (Uk) May of the Machine - Checks if today is May 6th or May 7th.
 
-#### Instant Creature
+#### Instant Permanent
 1. (P) Visitor from Planet Q
 1. (P) Lightning Colt
+1. (See also: Blue Screen of Death, Tier 5)
 
 #### Animate Zone
 (Attaching an enchantment to a zone is a bit weird. The resulting creature in these cases doesn't seem to be all that complicated to handle in most cases, but some weird edge cases exist, especially with un-cards.)
@@ -1421,6 +1469,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. (Uk) Minnea, Planar Tourist - Choose a plane, affects cards from chosen plane. Tagger has planes for artwork and character origins. That might cover enough?
 1. (Uk) Command From The Shadows - Conspiracy that keeps commanders hidden until first played. Problem is we show commanders in the lobby before the game even starts. Could be its own separate game mode.
 1. (Uk) The Mox Painter - Tournament legal moxen. Reminder text gives a fixed list, but not future proof. Also depends on a card in this tier (See: "Mox Lotus").
+1. (Uk) Advanced Tactics - Puts all creatures onto a 5x5 grid and lets their controllers move them around. Unclear what happens when there's more than 25 creatures in play. Biggest hurdle would be the UI overhaul needed to actually display the grid.
 
 #### Noninteger Numbers
 1. Bosom Buddy
@@ -1516,6 +1565,7 @@ These both enter with a sealed booster "under" them, and open it upon dealing co
 1. Modular Monstrosity
 1. Scavenger Hunt - (Attraction)
 1. Trivia Contest - (Attraction)
+1. (Uk) Blue Screen of Death
 
 #### Unknown Event Scoring
 (At the Philadelphia 2023 Unknown Event, players were split into two teams. These cards, when played, scored points for your team. The whole event would have to be recreated for these to be relevant.) (They did more of this in 2025, too.)
