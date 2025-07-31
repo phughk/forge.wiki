@@ -1,7 +1,12 @@
 All Enemies are stored under `res/<AdventureName>/world/enemies.json`
 
 Enemies spawned on the overworld map or on map stages will use this exact template to define their base behavior. These values can be modified or added to with additional settings on an individual enemy basis, details of which can be found within [map instance](Create-new-Maps).
-  
+
+Some ideas for custom enemy cards:
+- basic (CR or at least Alchemy conform) effects for normal mobs to add flavor
+- advanced  + all UN stuff. but their mechanics could be combined in new ways not seen in print
+- boss/rare ones that are balanced around meta mechanics (=quests)
+
 The Json file contains an Array of Objects and each Object is one enemy.  
 EnemyObject:  
 
