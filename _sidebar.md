@@ -11,6 +11,7 @@
     - Gameplay Guide
 
       - [Getting Started](Gameplay-Guide)
+      - [Different Planes](Different-Planes)
       - [Towns & Capitals](Towns-&-Capitals)
       - [Dungeons](Dungeons)
       - [Equipments and Items](Equipments-and-Items)
