@@ -17,7 +17,7 @@ Please understand, the AI is still the AI, and it's limitations exist even again
 
 ## Syntax 
 
-`forge.exe sim -d <deck1[.dck]> ... <deckX[.dck]> -D [path] -n [N] -f [F] -t [T] -p [P] -q`
+`sim -d <deck1[.dck]> ... <deckX[.dck]> -D [path] -n [N] -f [F] -t [T] -p [P] -q`
 
 In linux and mac, command line arguments are not currently passed through the sh script, please call `java -jar` manually, instead of the exe.
 - `sim` - "Simulation Mode" forces Forge to not start the GUI and automatically runs the AI matches in command line. Enables all other switches for simulation mode.
@@ -43,30 +43,25 @@ In linux and mac, command line arguments are not currently passed through the sh
 - `-q` - Quiet Mode, only prints the result not the entire log.
 
 ## Examples:
-(In linux and macos you must run java and call the jar, currently command line parameters are not passed to the script. For example `java -jar forge-whatever-version-youre-on.jar sim ...` The forge filename is truncated in examples to "forge.jar".)
+In linux and macos you must run forge by evoking java and calling the jar, currently command line parameters are not passed through the script. The forge jar filename is truncated in these examples from `forge-whatever-version-youre-on.jar` to "forge.jar".
+In Windows, if you use the EXE file as described below, the simulation runs in the background and output is sent to the forge log file only. If you want to have output to the console, please use the `java -jar` evocation of forge.
 
 To simulate a basic three games of two decks (deck1 and deck2 must be meta deck names of decks in `<userdata>\decks\constructed\`):
+- Windows/Linux/MacOS: `java -jar forge.jar sim -d deck1 deck2 -n 3`
 - Windows: `.\forge.exe sim -d deck1 deck2 -n 3`
-- Linux/MacOS: `java -jar forge.jar sim -d deck1 deck2 -n 3`
 
 To simulate a single 3-player Commander game (deck1, deck2, and deck3 must be meta deck names of decks in `<userdata>\decks\commander\`):
+- Windows/Linux/MacOS: `java -jar forge.jar sim -d deck1 deck2 deck3 -f commander`
 - Windows: `.\forge.exe sim -d deck1 deck2 deck3 -f commander`
-- Linux/MacOS: `java -jar forge.jar sim -d deck1 deck2 deck3 -f commander`
 
 To simulate a round robin tournament; best of three, with all decks in a directory:
+- Windows/Linux/MacOS: `java -jar forge.jar sim -D /path/to/DecksFolder/ -m 3 -t RoundRobin`
 - Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t RoundRobin`
-- Linux/MacOS: `java -jar forge.jar sim -D /path/to/DecksFolder/ -m 3 -t RoundRobin`
 
 To simulate a swiss tournament; best of three, all decks in a directory, 3 player pairings:
+- Windows/Linux/MacOS: `java -jar forge.jar sim -D /path/to/DecksFolder/ -m 3 -t Swiss -p 3`
 - Windows: `.\forge.exe sim -D C:\DecksFolder\ -m 3 -t Swiss -p 3`
-- Linux/MacOS: `java -jar forge.jar sim -D /path/to/DecksFolder/ -m 3 -t Swiss -p 3`
-
-Additionally, it'll run in the background (not print to the command line) and outputs to the standard forge.log as it plays. 
 
 ***
-
-## Original Text about AI, I wasn't comfortable removing.
-
-~~It's not really setup to work in "first to X wins" matches right now, although since the AI doesn't sideboard running 3 games should give you what you're looking for.~~ I think this is wrong.
 
 Each game ends with an announcement of the winner, and the current status of the match. 
