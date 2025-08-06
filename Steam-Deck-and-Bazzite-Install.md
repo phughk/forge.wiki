@@ -35,13 +35,14 @@ Once you've installed Waydroid, you can follow the same steps you would in any A
 
 My understanding is that Waydroid calling specific Android apps doesn't work at the moment, so the best way to run Forge is to start Waydroid itself from Steam Gamemode and then start Forge. To do this you will need to add Waydroid to Steam as a non-Steam Game. Controller support should be natively supported this way.
 
-## Installing Forge Desktop Natively
+## Installing Forge Desktop Natively (Not Recommended)
 
-Barring a flatpack (and packing Java with forge), the correct way to install Forge Desktop Natively (installer JAR or BZ2 archive) would be to install Java SDK in the OS Globally. **This is against Steam and Bazzite Dev Recommendations**, however is doable; 
+Barring a flatpack (and packing Java with forge), the correct way to install Forge Desktop Natively (installer JAR or BZ2 archive) would be to install Java OpenJDK in the OS Globally. **This is against Steam and Bazzite Dev recommendations**, however is doable; 
 
-* For Bazzite: simply use `rpm-ostree install java-21-opendk`
+* For Bazzite: simply use `rpm-ostree install java-21-openjdk`
 
 > You can then install forge as you would in any Linux OS, following the [user guide](user-guide).
+> Again, this is against Bazzite devs recommendations, and they will likely belittle you and tell you you can't ask for support, if you tell them you did this like a normal Linux user would.
 
 * For SteamOS: I believe you need to unlock the OS, install java from the package repo, then lock the OS again. 
 
@@ -49,7 +50,7 @@ Barring a flatpack (and packing Java with forge), the correct way to install For
 
 ## Installing Forge in a Container/VM (Boxes or Other)
 
-Another option is to install Forge in a Container or VM, where you can download and install Java SDK into the Container, and download Forge into the container and run Forge. This is not recommended as it can be confusing to a novice user, adds system overhead and likely UI problems, and would be difficult to perform on a handheld device. 
+Another option is to install Forge in a Container or VM, where you can download and install Java SDK into the Container, and download Forge into the container and run Forge. This is not recommended as it can be confusing to a novice Linux user, adds system overhead, likely UI problems, and would be difficult to perform on a handheld device.
 
 > This Wiki will not provide instructions for this, if you feel you can do this you can probably look up guides to help you.
 
