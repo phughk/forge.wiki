@@ -24,6 +24,7 @@ Adventure is baked into the Android/Mobile release of Forge, and as a separate e
 # Download and Install
 
 Please see the [User Guide.](User-Guide)
+For SteamDeck Installation See [Steam Deck Install](Steam-Deck-Install)
 
 # Support
 [Basic Troubleshooting](Troubleshooting-FAQ) - Check here first.
