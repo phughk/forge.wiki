@@ -1,6 +1,7 @@
 ### [Forge Wiki Home](Home)
 - [User Guide](User-Guide)
   - [FAQ](Frequently-Asked-Questions)
+  - [SteamDeck](Steam-Deck-Install)
   - [AI](ai)
   - [Network Play](network-play)
     - [Network FAQ](Network-FAQ)
