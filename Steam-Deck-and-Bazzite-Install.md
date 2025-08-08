@@ -33,7 +33,17 @@ Once you've installed Waydroid, you can follow the same steps you would in any A
 
 ### Running Forge Android in Steam GameMode
 
-My understanding is that Waydroid calling specific Android apps doesn't work at the moment, so the best way to run Forge is to start Waydroid itself from Steam Gamemode and then start Forge. To do this you will need to add Waydroid to Steam as a non-Steam Game. Controller support should be natively supported this way.
+My understanding is that Waydroid running detached Android apps doesn't work at the moment, so the best way to run Forge is to start Waydroid itself from Steam Gamemode and then start the Forge App. To do this you will need to add Waydroid to Steam as a non-Steam Game, controller support should be natively supported this way, you should also enable touch screen pass-through in the Steam Controller configuration if you didn't already during install of Waydroid.
+
+1. Add Waydroid as Non-steam game.
+
+1. Configure/Enable controller support with touchscreen.
+
+1. Start Waydroid from Steam GameMode.
+
+1. Let Waydroid Android OS boot.
+
+1. Start Forge
 
 ## Forge Desktop (JAR or BZ2 File)
 
