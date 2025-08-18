@@ -29,7 +29,7 @@ To customize the music in adventure mode, simply [add to -OR- replace] the exist
 
 In the `res/music` folder resides all the music that is played in regular Forge if you have music enabled.
 
- * `match` - Tracks that are played outside of any game (ie. menus)
- * `menus` - Tracks that are played inside a game
+ * `match` - Tracks that are played inside a game
+ * `menus` - Tracks that are played outside of any game (ie. menus)
 
 All the same playback rules apply. The process for customizing the music here is the same as adventure mode.
