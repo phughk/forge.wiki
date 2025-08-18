@@ -51,7 +51,8 @@
 
 - [Customization and Themes](Themes)
   - Skins
-  - Music & Sounds
+  - Sounds
+  - [Music](Custom-Music)
   - [Card Images](Card-Images)
   - [File Formats](File-Formats)
   - [Creating your first custom set](Creating-a-custom-set)
