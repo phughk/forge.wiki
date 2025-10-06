@@ -427,6 +427,11 @@ Opponent starting life -2
 1. **Effect** : Movement speed + 15%.
 1. **Location** : Starting item on Easy and Medium difficulty
 
+#### Lightbringers Boots
+1. **Effect** : Extra card starting in your battlefield zone (Ajani's Mantra).
+Opponent starting life +5
+1. **Location** : Forgotten Cave
+
 #### Mithril Boots
 1. **Effect** : Movement speed + 30%. +2 starting life total
 1. **Location** : Island Capital Arena 
