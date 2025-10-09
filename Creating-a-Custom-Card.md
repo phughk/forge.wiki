@@ -45,7 +45,7 @@ Windows:
 > C:/Users/<your username>/Application Data/Local/Forge/Cache/pics/cards
 
 Mac/Linux:
-> TODO Add filepath
+> ~/.cache/forge/pics/cards
 
 
 
