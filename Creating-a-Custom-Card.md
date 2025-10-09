@@ -44,10 +44,11 @@ Mac:
 Windows:
 > C:/Users/<your username>/Application Data/Local/Forge/Cache/pics/cards
 
-Mac/Linux:
+Linux:
 > ~/.cache/forge/pics/cards
 
-
+Mac:
+> TODO Add filepath
 
 ## Creating a New Card
 
