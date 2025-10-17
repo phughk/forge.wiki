@@ -9,14 +9,17 @@
 
 - [Adventure Mode](Adventure-Mode)
 
-    - Gameplay Guide
+    - [Gameplay Guide](Gameplay-Guide)
 
       - [Getting Started](Gameplay-Guide)
       - [Different Planes](Different-Planes)
+      - [Currency](Currency)
+      - [Deck Building Tips](Deck-Building-Tips)
       - [Towns & Capitals](Towns-&-Capitals)
       - [Dungeons](Dungeons)
       - [Equipments and Items](Equipments-and-Items)
       - [Keyboard Shortcuts](Keyboard-Shortcuts)
+      - [Console and Cheats](Console-and-Cheats)
 
   - [Modding and Development](https://github.com/Card-Forge/forge/wiki/Modding-and-Development)
 
