@@ -9,7 +9,7 @@
 
 - [Adventure Mode](Adventure-Mode)
 
-    - Gameplay Guide
+    - [Gameplay Guide](Gameplay Guide)
 
       - [Getting Started](Gameplay-Guide)
       - [Different Planes](Different-Planes)
